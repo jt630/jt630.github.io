@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-22T20:58:07.709507+00:00",
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
+  "generated_at": "2026-11-29T21:13:17.376010+00:00",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
   "weights": {
     "schedule": 0.4,
     "pitcher": 0.3,
@@ -470,7 +470,7 @@
     {
       "rank": 23,
       "name": "Jazz Chisholm Jr",
-      "team": "New York Yankees",
+      "team": "Toronto Blue Jays",
       "team_abbr": "NYY",
       "overall_score": 30.0,
       "schedule_score": 0.0,
@@ -770,7 +770,7 @@
     {
       "rank": 38,
       "name": "Alec Bohm",
-      "team": "Philadelphia Phillies",
+      "team": "Kansas City Royals",
       "team_abbr": "PHI",
       "overall_score": 30.0,
       "schedule_score": 0.0,
@@ -1750,7 +1750,7 @@
     {
       "rank": 87,
       "name": "Paul Goldschmidt",
-      "team": "New York Yankees",
+      "team": "New York Mets",
       "team_abbr": "NYY",
       "overall_score": 30.0,
       "schedule_score": 0.0,
