@@ -3,6 +3,7 @@ title: "Fermentation Press"
 date: 2026-04-15
 author: ""
 description: "Design spec for a home fermentation vessel combining a French press plunger with an integrated one-way airlock."
+status: "idea"
 tags: ["invention", "fermentation", "design"]
 ---
 

@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="page-wrap">
+  <div class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </div>
+  {{ with .Content }}
+    <div style="margin-bottom: 2rem;">{{ . }}</div>
+  {{ end }}
+  <div class="gadget-grid">
+    {{ range .Pages.ByDate.Reverse }}
+      {{ $status := .Params.status | default "idea" }}
+      <article class="gadget-card">
+        <span class="gadget-status gadget-status--{{ $status | urlize }}">{{ $status }}</span>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p class="gadget-desc">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</p>
+        {{ with .Params.tags }}
+        <div class="post-card-tags">
+          {{ range . }}<a href="/tags/{{ . | urlize }}/" class="tag-pill">#{{ . }}</a>{{ end }}
+        </div>
+        {{ end }}
+      </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

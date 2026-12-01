@@ -3662,3 +3662,55 @@ img {
   }
 }
 .api-tooltip-hint  { color: var(--gold); font-size: 0.65rem; display: block; margin-top: 0.25rem; opacity: 0.7; }
+
+/* ---- GADGETS GRID ---- */
+.gadget-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.gadget-card {
+  position: relative;
+  background: var(--black-card);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  transition: all 0.35s;
+}
+
+.gadget-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+  box-shadow: var(--shadow-pink);
+}
+
+.gadget-card h3 {
+  font-style: italic;
+  margin: 0.6rem 0 0.4rem;
+}
+
+.gadget-card h3 a { color: var(--white); }
+.gadget-card h3 a:hover { color: var(--pink); }
+
+.gadget-desc {
+  font-size: 0.9rem;
+  color: var(--white-dim);
+  margin-bottom: 0.75rem;
+}
+
+.gadget-status {
+  display: inline-block;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.68rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1px 8px;
+  border-radius: 2px;
+  border: 1px solid var(--white-faint);
+  color: var(--white-dim);
+}
+
+.gadget-status--building { color: var(--gold); border-color: var(--gold); }
+.gadget-status--working  { color: var(--acid); border-color: var(--acid); }
