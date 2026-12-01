@@ -19,6 +19,7 @@ spots:
     lon: -115.4775
     nws: {office: BOI, grid_x: 156, grid_y: 70}
     drive: "~1 hr 20 from Boise"
+    regs: {agency: idfg, waters: [70008]}   # IDFG Fishing Planner water ids; see scripts/fish_regs.py
     species: Rainbows, browns, whitefish
     # cfs: below `min` = skinny, above `max` = blown out / unwadeable.
     flow: {min: 150, ideal_lo: 250, ideal_hi: 700, max: 1500}
@@ -34,6 +35,7 @@ spots:
     lon: -115.3081
     nws: {office: BOI, grid_x: 162, grid_y: 76}
     drive: "~1 hr 50 from Boise"
+    regs: {agency: idfg, waters: [72032, 72033], note: "Two stretches meet at Featherville; confirm which side you are fishing"}
     species: Rainbows, some browns, whitefish
     flow: {min: 60, ideal_lo: 120, ideal_hi: 400, max: 1000}
     # Jan..Dec, deg F. Rough guess for a gauge with no temp sensor.
@@ -49,6 +51,7 @@ spots:
     lon: -116.2792
     nws: {office: BOI, grid_x: 131, grid_y: 88}
     drive: "In town"
+    regs: {agency: idfg, waters: [72028, 72029], note: "Glenwood Bridge sits near the Strawberry Glen boundary; confirm which stretch you are on"}
     species: Rainbows, whitefish, browns (bass/carp when it's warm)
     flow: {min: 150, ideal_lo: 250, ideal_hi: 800, max: 2000}
     water_f_by_month: [38, 40, 44, 49, 52, 56, 62, 64, 60, 54, 45, 40]
@@ -63,6 +66,7 @@ spots:
     lon: -114.1084
     nws: {office: PIH, grid_x: 54, grid_y: 76}
     drive: "~2 hr 30 from Boise"
+    regs: {agency: idfg, waters: [1140111432006], note: "Silver Creek has seasonal closures and fly-only stretches; read the stretch you will fish"}
     species: Rainbows, browns
     flow: {min: 35, ideal_lo: 55, ideal_hi: 140, max: 300}
     water_f_by_month: null
@@ -77,6 +81,7 @@ spots:
     lon: -117.2556
     nws: {office: BOI, grid_x: 99, grid_y: 93}
     drive: "~2 hr from Boise"
+    regs: {agency: OR}   # Oregon water: ODFW rules, not IDFG
     species: Brown trout (big), some rainbows
     flow: {min: 60, ideal_lo: 100, ideal_hi: 400, max: 1200}
     water_f_by_month: [42, 43, 45, 47, 49, 52, 55, 57, 56, 53, 48, 44]

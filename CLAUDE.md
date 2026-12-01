@@ -200,6 +200,7 @@ The owner **deletes branches immediately after merging**. This means:
 |---------|-------------|
 | `/new-post` | Scaffolds a new Hugo post — asks for section, title, description |
 | `/campsites` | Find campsites via the recreation.gov API, including walk-up sites the website hides (`scripts/campsite_finder.py`, notes in `docs/RECREATION-API.md`) |
+| `/fish-regs` | Check official IDFG fishing rules (closures, gear, limits) for any water and date via `scripts/fish_regs.py`. The `/fishing/` rating knows conditions, **not legality**: run this before committing to a spot |
 | `/refine-search` | Turn what you want (e.g. a profile from another AI chat) into **tested** Auction Watch keywords: checks drafts against thousands of real Musick titles for false positives before editing `data/auction_watchlist.yaml`, and saves the *why* in `data/search_profiles/` |
 | `/mint` | Mint a monkey coin — picks language, runs generation, commits *(planned)* |
 | `/plan` | **TODO (general Claude files)** — Pre-flight parallelization planner. Reads a task spec, maps file dependencies, estimates output size per subtask, and produces a chunked execution graph with parallel lanes before any code is written. Prevents oversized single-agent tasks that timeout. |
