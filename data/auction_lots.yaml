@@ -1,19 +1,18 @@
-generated: '2026-12-02'
+generated: '2026-12-03'
 lots:
 - platform: musick
-  title: MERIDIAN - 959 - BRILLIANT GEMS & RARE FINDS! CARS, HIGH END JEWELRY, GUNS,
-    COINS, COW HIDE RUG, TRAINS, MOOSE ANTLER MOUNT, WATCHES, KNIVES, ANTIQUES AND
-    MORE!!  **DECEMBER 2, 2026 - 6PM**
-  url: https://bid.musickauction.com/auctions/catalog/id/955
-  image_url: https://bid.musickauction.com/images/auction/922_m.jpg?ts=1795134037
-  current_bid: null
-  num_bids: null
-  close_time: Wednesday - Dec 2, 2026  6:00pm
-  category: Vehicles
-  description: Musick Auction event in Meridian, ID
-  agency: Musick Auction Co. (Meridian, ID)
-  watchlist_matches:
-  - Old Coins
+  title: 'Lot #7002: Kawachi Easy Steam Bath HealthSaver Portable Steam Sauna Tent
+    with 1100W Generator, Red, 2L Tank'
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541742/Kawachi-Easy-Steam-Bath-HealthSaver-Portable-Steam-Sauna-Tent-with-1100W-Generator-Red-2L-Tank?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228173_m.jpg?ts=1795821513
+  current_bid: 9
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $10 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
   rare: false
   estimated_value_low: null
   estimated_value_high: null
@@ -25,7 +24,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-02'
+  fetched_at: '2026-12-03'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -36,18 +35,39 @@ lots:
   comp_span_days: null
   comp_note: null
 - platform: musick
-  title: MERIDIAN - 960 - TRUCKS, CARS, GUNS, AMMO, AMAZON OVER STOCK,COINS, POKEMON,
-    SMART WATCH, JEWELRY AND MORE!! **DECEMBER 7, 2026 - 1PM**
-  url: https://bid.musickauction.com/auctions/catalog/id/959
-  image_url: https://bid.musickauction.com/images/auction/926_m.jpg?ts=1796155778
-  current_bid: null
-  num_bids: null
-  close_time: Monday - Dec 7, 2026  1:00pm
+  title: 'Lot #7017: YEBOKSI Front & Rear Motorcycle Stand Set, 882 lb Capacity, Adjustable,
+    Black, U & L Adapters'
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541763/YEBOKSI-Front-Rear-Motorcycle-Stand-Set-882-lb-Capacity-Adjustable-Black-U-L-Adapters?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228299_m.jpg?ts=1795822122
+  current_bid: 11
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
   category: Vehicles
-  description: Musick Auction event in Meridian, ID
-  agency: Musick Auction Co. (Meridian, ID)
+  description: 'Asking bid $12 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: YEBOKSI Front & Rear Motorcycle Stand Set, supports up to 882 lbs,
+    adjustable for 9"–14.4" tires, includes U and L adapters, sturdy steel construction,
+    double caster wheels, ergonomic handle, anti-slip pads, compatible with a range
+    of motorcycle sizes, easy assembly, boxed and new, package weight 22 lbs, package
+    size 18.1" x 5.3" x 23.6". Made in China.
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
   watchlist_matches:
-  - Old Coins
+  - Motorcycle
   rare: false
   estimated_value_low: null
   estimated_value_high: null
@@ -59,7 +79,1101 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-02'
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #3003: SCCY CPX-2 9mm Pistol, Stainless Slide, 10+1 Capacity, With Magazine,
+    C526294, Quad-Lock'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542261/SCCY-CPX-2-9mm-Pistol-Stainless-Slide-10-1-Capacity-With-Magazine-C526294-Quad-Lock?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232716_m.jpg?ts=1796090479
+  current_bid: 60
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $65 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 8
+  comp_median: 160
+  comp_wavg: 175
+  comp_low: 152
+  comp_high: 205
+  comp_30d: 158
+  comp_90d: 160
+  comp_span_days: 120
+  comp_note: 8 past closes since Aug 4 · median $160
+- platform: musick
+  title: 'Lot #2003: Ruger LC9s 9mm Luger Semi-Auto Pistol, 3.12" Barrel, Serial 451-13397'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543035/Ruger-LC9s-9mm-Luger-Semi-Auto-Pistol-3-12-Barrel-Serial-451-13397?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238497_m.jpg?ts=1796177460
+  current_bid: 60
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Firearms
+  description: 'Asking bid $65 · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 21
+  comp_median: 205
+  comp_wavg: 240
+  comp_low: 175
+  comp_high: 260
+  comp_30d: 170
+  comp_90d: 195
+  comp_span_days: 125
+  comp_note: 21 past closes since Jul 31 · median $205
+- platform: musick
+  title: 'Lot #7027: OPENROAD 6000 lbs ATV/UTV Electric Winch with Wireless Remote
+    and Synthetic Rope'
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541775/OPENROAD-6000-lbs-ATV-UTV-Electric-Winch-with-Wireless-Remote-and-Synthetic-Rope?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228371_m.jpg?ts=1795822470
+  current_bid: 60
+  num_bids: 24
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $65 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: OPENROAD 6000 lbs ATV/UTV Electric Winch featuring a 2.9 HP permanent
+    magnet DC motor, 3-stage planetary gear system with a 192:1 ratio, 1/4" x 50 ft
+    synthetic rope, wireless and wired controls, aluminum fairlead, clevis hook, winch
+    stopper, handlebar switch/solenoids, dust plugs, mounting plate, and manual. ATV/UTV
+    Electric Winch
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: OPENROAD 6000 lbs ATV/UTV Electric Winch with Synthetic Rope and Wireless
+    Remotes
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541758/OPENROAD-6000-lbs-ATV-UTV-Electric-Winch-with-Synthetic-Rope-and-Wireless-Remotes?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228279_m.jpg?ts=1795822033
+  current_bid: 65
+  num_bids: 17
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $70 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: 'OPENROAD 6000 lbs ATV/UTV Electric Winch featuring a 12V DC 2.9
+    HP pure copper motor, 1/4" x 50 ft synthetic rope, two wireless remotes with a
+    100 ft range, wired switch, 192:1 gear ratio, hawse fairlead, free spooling clutch,
+    automatic dynamic braking system, IP67 waterproof rating, mounting plate, and
+    complete accessory kit. Serial Number: FBA19FBWGTLU00048I. Packaging is torn/damaged;
+    the winch itself is not shown out of the box and its precise condition is unknown.'
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #3000: Ruger Security-9 Semi-Automatic Handgun, 9mm Luger, 15-Round
+    Capacity, 4.0" Barrel'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542258/Ruger-Security-9-Semi-Automatic-Handgun-9mm-Luger-15-Round-Capacity-4-0-Barrel?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232690_m.jpg?ts=1796090301
+  current_bid: 70
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $75 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 22
+  comp_median: 205
+  comp_wavg: 249
+  comp_low: 175
+  comp_high: 258
+  comp_30d: 170
+  comp_90d: 188
+  comp_span_days: 125
+  comp_note: 22 past closes since Jul 31 · median $205
+- platform: musick
+  title: OPENROAD 6000 lbs ATV/UTV Electric Winch with Synthetic Rope and Wireless
+    Remotes
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541752/OPENROAD-6000-lbs-ATV-UTV-Electric-Winch-with-Synthetic-Rope-and-Wireless-Remotes?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228239_m.jpg?ts=1795821781
+  current_bid: 70
+  num_bids: 21
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $75 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: 'OPENROAD 6000 lbs ATV/UTV Electric Winch featuring a 12V DC 2.9
+    HP pure copper motor, 1/4" x 50 ft synthetic rope, two wireless remotes with a
+    100 ft range, wired switch, 192:1 gear ratio, hawse fairlead, free spooling clutch,
+    automatic dynamic braking system, IP67 waterproof rating, mounting plate, and
+    complete accessory kit. Serial Number: FBA19FBWGTLU00048I. Packaging is torn/damaged;
+    the winch itself is not shown out of the box and its precise condition is unknown.'
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: OPENROAD 6000 lbs ATV/UTV Electric Winch with Synthetic Rope and Wireless
+    Remotes
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541767/OPENROAD-6000-lbs-ATV-UTV-Electric-Winch-with-Synthetic-Rope-and-Wireless-Remotes?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228320_m.jpg?ts=1795822261
+  current_bid: 70
+  num_bids: 20
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $75 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: 'OPENROAD 6000 lbs ATV/UTV Electric Winch featuring a 12V DC 2.9
+    HP pure copper motor, 1/4" x 50 ft synthetic rope, two wireless remotes with a
+    100 ft range, wired switch, 192:1 gear ratio, hawse fairlead, free spooling clutch,
+    automatic dynamic braking system, IP67 waterproof rating, mounting plate, and
+    complete accessory kit. Serial Number: FBA19FBWGTLU00048I. Packaging is torn/damaged;
+    the winch itself is not shown out of the box and its precise condition is unknown.'
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #3002: Heritage Rough Rider .22 Mag/.22 LR Revolver, 9" Barrel, 6-Shot,
+    Serial Y37251'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542260/Heritage-Rough-Rider-22-Mag-22-LR-Revolver-9-Barrel-6-Shot-Serial-Y37251?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232708_m.jpg?ts=1796090474
+  current_bid: 80
+  num_bids: 7
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $85 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 4
+  comp_median: 110
+  comp_wavg: 114
+  comp_low: 104
+  comp_high: 126
+  comp_30d: null
+  comp_90d: 105
+  comp_span_days: 125
+  comp_note: 4 past closes since Jul 31 · median $110
+- platform: musick
+  title: GreenPan Chatham 10 Piece Hard Anodized Ceramic Nonstick Cookware Set, PFAS-Free,
+    Dishwasher Safe
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541748/GreenPan-Chatham-10-Piece-Hard-Anodized-Ceramic-Nonstick-Cookware-Set-PFAS-Free-Dishwasher-Safe?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228215_m.jpg?ts=1795821626
+  current_bid: 80
+  num_bids: 10
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $85 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 3
+  comp_median: 70
+  comp_wavg: 68
+  comp_low: 68
+  comp_high: 70
+  comp_30d: 70
+  comp_90d: 70
+  comp_span_days: 23
+  comp_note: 3 past closes since Nov 10 · median $70
+- platform: musick
+  title: 'Lot #3004: Taurus PT111 Millennium G2 9mm Pistol, Serial Number TJY99176,
+    12+1 Capacity, 3.2" Barrel'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542262/Taurus-PT111-Millennium-G2-9mm-Pistol-Serial-Number-TJY99176-12-1-Capacity-3-2-Barrel?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232728_m.jpg?ts=1796090578
+  current_bid: 95
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $100 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 24
+  comp_median: 188
+  comp_wavg: 207
+  comp_low: 160
+  comp_high: 252
+  comp_30d: 175
+  comp_90d: 175
+  comp_span_days: 105
+  comp_note: 24 past closes since Aug 20 · median $188
+- platform: musick
+  title: 'Lot #7004: OPENROAD 6000 lbs ATV/UTV Electric Winch with Wireless Remote
+    and Synthetic Rope'
+  url: https://bid.musickauction.com/lot-details/index/catalog/958/lot/541744/OPENROAD-6000-lbs-ATV-UTV-Electric-Winch-with-Wireless-Remote-and-Synthetic-Rope?url=%2Fauctions%2Fcatalog%2Fid%2F958
+  image_url: https://bid.musickauction.com/images/lot/3228/3228187_m.jpg?ts=1795821522
+  current_bid: 105
+  num_bids: 35
+  close_time: null
+  auction_ends_at: '2026-12-11T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $110 · Time left: 7d 9h 20m 10s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: OPENROAD 6000 lbs ATV/UTV Electric Winch featuring a 2.9 HP permanent
+    magnet DC motor, 3-stage planetary gear system with a 192:1 ratio, 1/4" x 50 ft
+    synthetic rope, wireless and wired controls, aluminum fairlead, clevis hook, winch
+    stopper, handlebar switch/solenoids, dust plugs, mounting plate, and manual. ATV/UTV
+    Electric Winch
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #2001: Taurus G2C 9mm Semi-Auto Pistol, Stainless/Black, 3.2" Barrel,
+    Serial# ABE568093'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543033/Taurus-G2C-9mm-Semi-Auto-Pistol-Stainless-Black-3-2-Barrel-Serial-ABE568093?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238478_m.jpg?ts=1796177332
+  current_bid: 120
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Firearms
+  description: 'Asking bid $125 · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 24
+  comp_median: 188
+  comp_wavg: 212
+  comp_low: 160
+  comp_high: 252
+  comp_30d: 175
+  comp_90d: 175
+  comp_span_days: 105
+  comp_note: 24 past closes since Aug 20 · median $188
+- platform: musick
+  title: 'Lot #3001: Glock 43 9mm Pistol, Austria, Aftermarket Sights, Magazine Extension,
+    Serial 14461LAV'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542259/Glock-43-9mm-Pistol-Austria-Aftermarket-Sights-Magazine-Extension-Serial-14461LAV?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232699_m.jpg?ts=1796090467
+  current_bid: 160
+  num_bids: 13
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $165 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 11
+  comp_median: 360
+  comp_wavg: 350
+  comp_low: 320
+  comp_high: 400
+  comp_30d: null
+  comp_90d: 365
+  comp_span_days: 125
+  comp_note: 11 past closes since Jul 31 · median $360
+- platform: musick
+  title: 'Lot #217: 2001 TOYOTA CAMRY -'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543026/2001-TOYOTA-CAMRY?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238346_m.jpg?ts=1796176732
+  current_bid: 500
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $550 · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5-Mile Test Drive:'
+  vin: JT2BG22KX10566241
+  mileage: null
+  title_status: Clear
+  year: 2000
+  make: TOYOTA
+  model: CAMRY
+  color: DARK BLUE
+  engine: Gas
+  cylinders: null
+  transmission: Auto
+  drivetrain: 2WD
+  body: Sedans
+  clean_title: true
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 2
+  comp_median: 2150
+  comp_wavg: 2154
+  comp_low: 1975
+  comp_high: 2325
+  comp_30d: null
+  comp_90d: 1800
+  comp_span_days: 99
+  comp_note: 2 past closes since Aug 25 · median $2,150
+- platform: musick
+  title: 'Lot #308: 2016 NISSAN ALTIMA - REARVIEW CAMERA!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542237/2016-NISSAN-ALTIMA-REARVIEW-CAMERA?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232014_m.jpg?ts=1796087088
+  current_bid: 550
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $600 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: STARTS, RUNS, DRIVES, AND SHIFTS, (Noticeable
+    engine misfire, and the driver''s window does not roll up.), 2.5L 4-CYLINDER,
+    Front-Wheel Drive (FWD) ,INTERIOR: Black / Charcoal Cloth Seats, Adjustable Front
+    Bucket Seats, Front and Rear Passenger Seating Steering-Wheel Audio and Phone
+    Controls, Push-Button Engine Start / Stop, Automatic Transmission Floor Shifter
+    Center Console with Cup Holders ,Front Center Armrest ,Power Window Controls,
+    INFOTAINMENT: AM/FM Audio , CD Audio Function, Radio Preset Buttons, Manual Climate
+    Control System, Rearview Camera , TIRE: P215/60R16. PREVIEW / PHYSICAL INSPECTION
+    IS STRONGLY RECOMMENDED BEFORE BIDDING.'
+  vin: 1N4AL3AP1GN317930
+  mileage: 140143
+  title_status: Clear
+  year: 2016
+  make: NISSAN
+  model: ALTIMA
+  color: BLACK
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 14014
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 3
+  comp_median: 2250
+  comp_wavg: 2130
+  comp_low: 2050
+  comp_high: 2525
+  comp_30d: null
+  comp_90d: 2325
+  comp_span_days: 114
+  comp_note: 3 past closes since Aug 10 · median $2,250
+- platform: musick
+  title: 'Lot #316: 2013 NISSAN ALTIMA - REARVIEW CAMERA!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542245/2013-NISSAN-ALTIMA-REARVIEW-CAMERA?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232325_m.jpg?ts=1796088659
+  current_bid: 550
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $600 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Start ,Runs & Shifts ,2.5L 4 Cylinders, Front-Wheel
+    Drive (FWD) , Light beige/tan interior , Five-passenger seating, Power-adjustable
+    driver''s seat, Dual-zone automatic climate control , Power windows and power
+    door locks , Cruise control, Factory audio system with 5-inch color display, Bluetooth
+    hands-free telephone connectivity, Bluetooth audio streaming capability, AM/FM
+    audio system with CD playback. Rearview backup camera for parking assistance.
+    Push-button ignition system .Tinted Windows. Tires: 215/55R17-Alloy Wheels. DUAL
+    EXHAUST. THE HOOD CANNOT OPENED BY ONE PERSON IT REQUIRES TWO PERSON WORKING TOGETHER
+    : ONE PULLING THE HOOD RELEASE LATCH WHILE OTHER LIFTS THE HOOD. PREVIEW / PHYSICAL
+    INSPECTION IS STRONGLY RECOMMENDED BEFORE BIDDING.'
+  vin: 1N4AL3AP5DN414611
+  mileage: 112713
+  title_status: Clear
+  year: 2013
+  make: NISSAN
+  model: ALTIMA
+  color: TAN
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 8670
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 4
+  comp_median: 2050
+  comp_wavg: 1762
+  comp_low: 1675
+  comp_high: 2388
+  comp_30d: null
+  comp_90d: 1850
+  comp_span_days: 114
+  comp_note: 4 past closes since Aug 10 · median $2,050
+- platform: musick
+  title: 'Lot #321: 2012 FORD FUSION SEL - CRUISE CONTROL!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542250/2012-FORD-FUSION-SEL-CRUISE-CONTROL?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232487_m.jpg?ts=1796089389
+  current_bid: 550
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $600 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: . Runs, drives and shifts. 3.0L, V6Cylinders
+    ,Front-Wheel Drive (FWD) ,Black Leather Upholstery, 5-Passenger Seating , Infotainment:
+    Factory AM/FM Stereo, CD Player, Sirius Satellite Radio Capability, AUX Input
+    , Dual-Zone Automatic Climate Control, Power Front Seats, Center Console Armrest
+    and Cupholders, Convenience: Power Windows, Power Door Locks, Power Mirrors, Cruise
+    Control Tires: 225/50R17-Alloy Wheels . PREVIEW / PHYSICAL INSPECTION IS STRONGLY
+    RECOMMENDED BEFORE BIDDING.'
+  vin: 3FAHP0JG0CR307835
+  mileage: 202871
+  title_status: Clear
+  year: 2012
+  make: FORD
+  model: FUSION SEL
+  color: GRAY
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 14491
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 5
+  comp_median: 2000
+  comp_wavg: 2379
+  comp_low: 1900
+  comp_high: 2800
+  comp_30d: 1950
+  comp_90d: 2000
+  comp_span_days: 114
+  comp_note: 5 past closes since Aug 10 · median $2,000
+- platform: musick
+  title: 'Lot #317: 2013 SUBARU LEGACY - AWD! LOW MILEAGE!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542246/2013-SUBARU-LEGACY-AWD-LOW-MILEAGE?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232357_m.jpg?ts=1796088741
+  current_bid: 700
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $750 · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts Runs Drives Shifts,2.5 L , 4 Cylinder''s,
+    All-Wheel Drive (AWD), 5 passengers, Light beige cloth upholstery, adjustable
+    front seating, power driver seat controls, automatic floor shifter, factory digital
+    audio receiver, AM/FM/CD controls, manual climate control, power windows, front
+    center console, cupholders, overhead sunglasses storage, and three-passenger rear
+    bench seating. Tire : 215/50R17- Alloy Wheels. PREVIEW / PHYSICAL INSPECTION IS
+    STRONGLY RECOMMENDED BEFORE BIDDING.'
+  vin: 4S3BMBC61D3045381
+  mileage: 160388
+  title_status: Clear
+  year: 2013
+  make: SUBARU
+  model: LEGACY
+  color: BLUE
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: AWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 12338
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 3
+  comp_median: 2050
+  comp_wavg: 2601
+  comp_low: 1750
+  comp_high: 2475
+  comp_30d: null
+  comp_90d: 2175
+  comp_span_days: 114
+  comp_note: 3 past closes since Aug 10 · median $2,050
+- platform: musick
+  title: 'Lot #220: 2013 POLARIS RZR MULTI PASS'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543030/2013-POLARIS-RZR-MULTI-PASS?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238434_m.jpg?ts=1796177117
+  current_bid: 1050
+  num_bids: 12
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Other
+  description: 'Asking bid $1,100 · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - ATV/UTV
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #315: 2013 CHEVROLET MALIBU - CRUISE CONTROL!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/959/lot/542244/2013-CHEVROLET-MALIBU-CRUISE-CONTROL?url=%2Fauctions%2Fcatalog%2Fid%2F959
+  image_url: https://bid.musickauction.com/images/lot/3232/3232293_m.jpg?ts=1796088386
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-07T20:00:01Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 4d 4h 22m 22s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.5l 4-Cylinder
+    Engine, Black and Grey Interior with Chrome Accents, Black Cloth Seats, Good Fuel
+    Mileage, Cruise Control'
+  vin: 1G11C5SA9DF309413
+  mileage: 196353
+  title_status: Clear
+  year: 2013
+  make: CHEVROLET
+  model: MALIBU
+  color: Blue
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: 2WD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 15104
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 4
+  comp_median: 2425
+  comp_wavg: 2229
+  comp_low: 2288
+  comp_high: 2488
+  comp_30d: 2175
+  comp_90d: 2425
+  comp_span_days: 56
+  comp_note: 4 past closes since Oct 8 · median $2,425
+- platform: musick
+  title: 'Lot #210: 2013 CHEVROLET IMPALA'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543014/2013-CHEVROLET-IMPALA?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3237/3237977_m.jpg?ts=1796174902
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts Correctly, Slow Leak
+    In Rear Driver Side Tire, 3.6L 6 Cylinder, FWD, Automatic Transmission, Grey Cloth
+    Interior, Decent Tire Tread, Runs Good.'
+  vin: 2G1WF5E32D1140773
+  mileage: 198321
+  title_status: Salvage
+  year: 2012
+  make: Chevrolet
+  model: Impala
+  color: Red
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: false
+  miles_per_year: 14166
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 6
+  comp_median: 2600
+  comp_wavg: 2784
+  comp_low: 2525
+  comp_high: 3500
+  comp_30d: 2600
+  comp_90d: 2600
+  comp_span_days: 128
+  comp_note: 6 past closes since Jul 27 · median $2,600
+- platform: musick
+  title: 'Lot #215: 2008 TOYOTA CAMRY LE - AFTERMARKET WHEELS!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543023/2008-TOYOTA-CAMRY-LE-AFTERMARKET-WHEELS?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238260_m.jpg?ts=1796176223
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5-MILE TEST DRIVE: Runs, Drives, & Shifts. Had Power Steering Issue,
+    2.4L 4 Cylinder, FWD, Automatic Transmission, Beige Cloth Interior, Aftermarket
+    Wheels.'
+  vin: 4T1BE46K78U204160
+  mileage: 217245
+  title_status: Clear
+  year: 2008
+  make: TOYOTA
+  model: CAMRY LE
+  color: BLACK
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 12069
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 1
+  comp_median: 4500
+  comp_wavg: 4500
+  comp_low: 4500
+  comp_high: 4500
+  comp_30d: 4500
+  comp_90d: 4500
+  comp_span_days: 15
+  comp_note: 1 past close since Nov 18 · median $4,500
+- platform: musick
+  title: 'Lot #2004: Hi-Point JCP .40 S&W Semi-Automatic Pistol, 4.5" Barrel'
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543036/Hi-Point-JCP-40-S-W-Semi-Automatic-Pistol-4-5-Barrel?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238507_m.jpg?ts=1796177472
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Firearms
+  description: 'Starting bid $50 · no bids yet · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
+  comp_n: 6
+  comp_median: 110
+  comp_wavg: 108
+  comp_low: 85
+  comp_high: 142
+  comp_30d: 100
+  comp_90d: 110
+  comp_span_days: 85
+  comp_note: 6 past closes since Sep 8 · median $110
+- platform: musick
+  title: S/R Industries Series 1900 Spring-Powered Airsoft Pistol, Transparent Body,
+    6mm BBs
+  url: https://bid.musickauction.com/lot-details/index/catalog/961/lot/543051/S-R-Industries-Series-1900-Spring-Powered-Airsoft-Pistol-Transparent-Body-6mm-BBs?url=%2Fauctions%2Fcatalog%2Fid%2F961
+  image_url: https://bid.musickauction.com/images/lot/3238/3238594_m.jpg?ts=1796177906
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-08T20:00:00Z'
+  category: Firearms
+  description: 'Starting bid $5 · no bids yet · Time left: 5d 4h 21m 24s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-03'
   comp_n: null
   comp_median: null
   comp_wavg: null
