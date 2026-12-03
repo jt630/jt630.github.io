@@ -1,3 +1,33 @@
 # Committed fishing trips. Appended by /fishing-log from exports of the /fishing/ page log.
 # Never hand-edit predicted/conditions: they are the page's record at the time.
-trips: []
+trips:
+  # Entered from the Claude session of 2026-12-01 (not exported from the page's saved log).
+  # predicted/conditions are the page's own numbers as rendered for "Today" that morning;
+  # air_f and pressure_delta6 were not captured, so they are null, not guessed.
+  - id: "202612011230-sf-boise-dam"
+    when: "2026-12-01T12:30"
+    spot: "sf-boise-dam"
+    source: "claude-session-2026-12-01"
+    field:
+      water_f: null
+      air_f: 45
+      clarity: null
+      wading: "didn't wade (forgot waders), fished from the bank"
+      bugs: "midge hatch first, then BWOs (gray); fish keyed on size #22-24"
+      worked: "full-winged BWO dun (14 in rainbow), zebra midge (8 in rainbow). Refused #20s, black elk hair caddis, BWO emerger, half-sunk emerger"
+      caught: 2
+      biggest_in: 14
+      rating: 4
+      notes: "Fished 12:30-3:30, mid-40s air, overcast, little wind. Fish rising hard and refusing at the last second; both hook-ups on casts ~45 degrees upstream into the current (drag-free). Arrived after the 11-2 window. Flies in the box were mostly #20, too big. Next time: waders, #22-24 BWO/midge, 6X-7X tippet, more emergers."
+    predicted: {score: 98, band: "Prime", confidence: "High"}
+    conditions:
+      flow_cfs: 304
+      flow_pct24: -2.0
+      water_f: 49.0
+      water_src: "gauge sensor"
+      air_f: null
+      cloud: 81
+      wind_mph: 4
+      pop: 37
+      pressure_hpa: 1009
+      pressure_delta6: null
