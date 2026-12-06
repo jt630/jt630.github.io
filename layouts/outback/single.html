@@ -1,0 +1,81 @@
+{{ define "head-extra" }}
+<style>
+.fst-page { max-width: 1080px; margin: 0 auto; padding: 0 24px 100px; }
+.fst-hero { text-align: center; padding: 48px 16px 8px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 40px; }
+.fst-hero h1 {
+  font-family: 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
+  font-size: clamp(48px, 10vw, 100px); line-height: 0.9; margin: 0 0 12px;
+  color: var(--gold); text-transform: uppercase; letter-spacing: 0.02em;
+  text-shadow: 4px 4px 0 var(--black), 8px 8px 0 var(--pink);
+}
+.fst-badge { display: inline-block; background: var(--pink); color: var(--black); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 12px; margin-top: 10px; }
+.fst-page h2 { font-family: 'Impact', 'Arial Narrow Bold', sans-serif; text-transform: uppercase; font-size: 26px; letter-spacing: 0.03em; color: var(--gold); border-bottom: 2px solid var(--pink); padding-bottom: 6px; margin: 52px 0 18px; }
+.fst-page .prose { color: var(--white-dim); line-height: 1.65; }
+.fst-page a { color: var(--pink); }
+.fst-vitals { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 20px 0; }
+.fst-vital { border: 2px outset rgba(255,255,255,0.15); background: rgba(255,255,255,0.03); padding: 10px 14px; }
+.fst-vital .k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--white-faint); }
+.fst-vital .v { font-size: 15px; color: var(--white); margin-top: 2px; }
+.fst-table-wrap { overflow-x: auto; margin: 16px 0; border: 2px outset rgba(255,255,255,0.15); }
+table.fst-tbl { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 520px; }
+table.fst-tbl th, table.fst-tbl td { padding: 8px 12px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+table.fst-tbl th { background: var(--black); color: var(--gold); text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; }
+.fst-note { font-size: 12px; color: var(--white-faint); font-style: italic; }
+.fst-callout { border: 2px solid var(--gold); background: rgba(212,175,55,0.06); padding: 12px 16px; margin: 16px 0; font-size: 14px; color: var(--white-dim); }
+.fst-callout strong { color: var(--gold); }
+</style>
+{{ end }}
+
+{{ define "main" }}
+{{ $h := .Site.Data.outback_history }}
+
+<div class="fst-page">
+
+  <div class="fst-hero">
+    <h1>The Outback</h1>
+    <span class="fst-badge">{{ $h.year }} · {{ $h.model }} · 5EAT</span>
+  </div>
+
+  <div class="prose">{{ .Content }}</div>
+
+  <h2>Vitals</h2>
+  <div class="fst-vitals">
+    {{ with $h.trim }}<div class="fst-vital"><div class="k">Trim</div><div class="v">{{ . }}</div></div>{{ end }}
+    {{ with $h.vin }}<div class="fst-vital"><div class="k">VIN</div><div class="v">{{ . }}</div></div>{{ end }}
+    <div class="fst-vital"><div class="k">Engine</div><div class="v">{{ $h.engine }}</div></div>
+    <div class="fst-vital"><div class="k">Transmission</div><div class="v">{{ $h.transmission }}</div></div>
+    <div class="fst-vital"><div class="k">Drivetrain</div><div class="v">{{ $h.drivetrain }}</div></div>
+    <div class="fst-vital"><div class="k">Timing</div><div class="v">{{ $h.timing }}</div></div>
+    <div class="fst-vital"><div class="k">Bolt pattern</div><div class="v">{{ $h.wheel_bolt_pattern }}</div></div>
+    <div class="fst-vital"><div class="k">Tire size</div><div class="v">{{ $h.tire_size }}</div></div>
+    <div class="fst-vital"><div class="k">Odometer (approx.)</div><div class="v">{{ lang.FormatNumberCustom 0 $h.last_odometer }} mi ({{ $h.last_odometer_date }})</div></div>
+    <div class="fst-vital"><div class="k">Status</div><div class="v">{{ $h.status }}</div></div>
+  </div>
+  <p class="prose">{{ $h.owner_notes }}</p>
+
+  <h2>What to watch at 267k</h2>
+  <div class="fst-table-wrap">
+    <table class="fst-tbl">
+      <thead><tr><th>Item</th><th>Note</th></tr></thead>
+      <tbody>
+        {{ range $h.watch_list }}
+        <tr><td>{{ .item }}</td><td>{{ .note }}</td></tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <p class="fst-note">General notes on a high-mileage Subaru H6, not a diagnosis of this car &mdash; verify against the owner's manual and a mechanic.</p>
+
+  <h2>Tires: Outback vs. Forester</h2>
+  <div class="fst-callout">
+    <strong>Buy for the Forester.</strong> {{ $h.tire_note }}
+  </div>
+
+  <p class="prose">Next car in the lineup: <a href="/forester/">The Forester</a>.</p>
+  <p class="fst-note">
+    Data behind this page: <code>data/outback_history.yaml</code> &mdash; edit that, not this template.
+    Fields set to <code>null</code> (trim, VIN) are hidden until filled in.
+  </p>
+
+</div>
+{{ end }}
