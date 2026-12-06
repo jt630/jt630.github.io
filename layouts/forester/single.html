@@ -116,11 +116,12 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
     </table>
   </div>
   <div class="fst-callout">
-    <strong>The one thing that matters most:</strong> the CVT fluid. Subaru's "Normal" schedule
-    calls it lifetime; their own "Severe" schedule (which covers exactly the driving this car
-    will see — Boise gravel, mountain trips, short commutes) says every 30,000 miles. There's no
-    record of it ever being changed. At 35k miles, do it now — it's the cheapest insurance
-    against the one failure mode that actually ends a Subaru.
+    <strong>CVT fluid &mdash; a judgment call, not an emergency.</strong> Subaru's US "Normal"
+    schedule is inspection only, and the dealer said it doesn't need changing yet. Subaru Canada
+    and many independent shops recommend a drain-and-fill around 60,000 miles, and the Severe
+    schedule (short trips, gravel, mountains) points the same way. There's no record of it ever
+    being done, so plan it for around 60k, or sooner if the driving gets harder. It's a
+    $150&ndash;300 service.
   </div>
 
   <!-- ─────────── MIN-MAX CHECKLIST ─────────── -->
@@ -201,6 +202,24 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
     worth opening the source thread yourself in a browser before fully trusting one.
   </p>
 
+  <!-- ─────────── PLANNED MODS ─────────── -->
+  <h2>Planned mods</h2>
+  <p class="prose">
+    Nothing crazy: no lift, no power mods. Just protection, tires and a camera.
+    Roof rack is already on the car (factory Subaru).
+  </p>
+  <div class="fst-table-wrap">
+    <table class="fst-tbl">
+      <thead><tr><th>Mod</th><th>Status</th><th>Rough cost</th><th>Note</th></tr></thead>
+      <tbody>
+        {{ range .Site.Data.forester_mods.mods }}
+        <tr><td>{{ .item }}</td><td>{{ .status }}</td><td>{{ .cost }}</td><td>{{ with .note }}{{ . }}{{ else }}&mdash;{{ end }}</td></tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <p class="fst-note">Costs are rough US estimates, not quotes. Verify fitment for the 2019 (SK) Forester before ordering.</p>
+
   <!-- ─────────── MAKE IT TERRIFIC ─────────── -->
   <h2>Making it terrific — where to spend time</h2>
   <p class="prose">
@@ -229,7 +248,7 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
   </p>
   <p class="fst-note">
     Data behind this page: <code>data/forester_history.yaml</code> and
-    <code>data/forester_maintenance.yaml</code> &mdash; edit those, not this template, to update it.
+    <code>data/forester_maintenance.yaml</code>, <code>data/forester_mods.yaml</code> &mdash; edit those, not this template, to update it.
   </p>
 
 </div>
