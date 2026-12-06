@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T22:05:01.932971+00:00",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "generated_at": "2026-12-06T21:10:35.653653+00:00",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
   "weights": {
     "schedule": 0.4,
     "pitcher": 0.3,
@@ -870,7 +870,7 @@
     {
       "rank": 43,
       "name": "Jarren Duran",
-      "team": "Boston Red Sox",
+      "team": "San Diego Padres",
       "team_abbr": "BOS",
       "overall_score": 30.0,
       "schedule_score": 0.0,
