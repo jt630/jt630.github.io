@@ -71,7 +71,7 @@ class CollisionGuardTests(unittest.TestCase):
 class WatchlistTestToolTests(unittest.TestCase):
     def test_tool_runs_offline_and_every_group_loads(self):
         self.assertEqual(wt.main([]), 0)
-        self.assertTrue(all(g.get("id") and (g.get("keywords") or g.get("regex") or g.get("year_ranges")) for g in af.WATCHLIST))
+        self.assertTrue(all(g.get("id") and (g.get("keywords") or g.get("regex") or g.get("year_ranges") or g.get("transmission")) for g in af.WATCHLIST))
 
 
 if __name__ == "__main__":

@@ -290,12 +290,13 @@ def load_watchlist():
         sys.stderr.write(f"  [watchlist] couldn't load {WATCHLIST_PATH}: {e}\n")
         return []
     # A group needs something to match on: keywords, regex, or (for a
-    # vehicles_only group) a year_ranges rule such as "anything classic".
+    # vehicles_only group) a year_ranges rule such as "anything classic" or a
+    # transmission rule such as "any manual".
     return [
         g for g in groups
         if g.get("label") and (
             g.get("keywords") or g.get("regex")
-            or (g.get("vehicles_only") and g.get("year_ranges"))
+            or (g.get("vehicles_only") and (g.get("year_ranges") or g.get("transmission")))
         )
     ]
 

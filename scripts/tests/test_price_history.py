@@ -133,8 +133,11 @@ class ClosedLotParseTests(unittest.TestCase):
     def test_build_row_schema_and_key_order(self):
         parsed = next(r for r in self.rows if r["lot_id"] == 511357)
         row = ph.build_row(parsed, "2026-09-24T03:22:00Z", "2026-09-28T12:00:00Z")
+        # `watchlist_matches` is optional (present only when a watchlist group
+        # hits, e.g. the any-manual-car group on a year-led vehicle title), so
+        # check the contract order without it.
         self.assertEqual(
-            list(row.keys()),
+            [k for k in row.keys() if k != "watchlist_matches"],
             [
                 "platform", "catalog_id", "lot_id", "lot_no", "title",
                 "category", "price_kind", "price", "num_bids",

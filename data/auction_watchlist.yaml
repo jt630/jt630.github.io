@@ -313,6 +313,26 @@
     - "wheat penny"
     - "indian head"
 
+# Added 2026-12-10: ANY manual-transmission car or truck. No keywords on
+# purpose - year_led + vehicles_only is the whole title filter, and the
+# transmission rule does the real work after the detail render. Cost: every
+# year-led Vehicles lot now gets the per-lot detail render (the expensive
+# Playwright step) so its transmission is known - a handful extra per run.
+# Unknown transmission passes (see structured_ok), so a lot can briefly show
+# this chip before its page says Auto; the /auctions/ section only lists
+# lots whose transmission is CONFIRMED manual.
+- id: manual_cars
+  vehicles_only: true
+  year_led: true
+  label: "Manual Car"
+  transmission: manual
+  exclude:
+    - atv
+    - utv
+    - motorcycle
+    - "golf cart"
+    - trailer
+
 # Added 2026-11-19: manual Mustangs, 2005 and newer OR 1985 and older (skips
 # the 1986-2004 Fox/SN95 years). year_ranges is checked on the title's year;
 # transmission: manual is checked after the detail render. Tested: bare
