@@ -37,6 +37,25 @@ Build the dartboard backing as a **framed panel** (1/2" plywood, T&G boards glue
 - Store the spare flat, out of the sun.
 - Add a closed-cell foam or rubber surround so stray darts hit the surround and not the pine. Pine is soft and will dent.
 
+## Budget
+
+Assumes each panel is about 3 ft wide by 4 ft tall (about 4 eight-foot boards per panel, cut to 4 ft). Only the board price is from the shelf tag; everything else is an estimate to check in store.
+
+| Item | Qty | Est. cost |
+|---|---|---|
+| 1x6x8 SPF ECB at $7.98 (8 for two panels, +1 for culls) | 9 | **$72** |
+| 1/2" plywood backing, 4x8 sheet | 1 | $40-50 |
+| Pre-stain wood conditioner, pint | 1 | $10 |
+| Stain, pint (panels plus test scraps) | 1 | $10 |
+| Oil-based polyurethane, quart | 1 | $18-22 |
+| Wood glue, brad nails, sandpaper, brush | | $20 |
+| Foam or rubber dart surround | 1 | $15-40 |
+| **Total for two panels** | | **about $185-225** |
+
+- One panel only: about $120-140. The second panel adds only $60-80 because the finish, glue and surround are shared.
+- Cheaper build: skip the plywood and glue the boards to a 1x3 frame (saves about $30, less sturdy).
+- Tools not included. A hand saw and miter box adds about $15 if none are on hand.
+
 ## Finish plan (test on scraps first)
 
 1. Pre-stain wood conditioner (pine blotches without it).
