@@ -65,6 +65,8 @@
     - rzr
     - "side by side"
     - "side-by-side"
+  # 2026-12-10: five ATV winches matched on the "ATV/UTV" in their titles.
+  exclude: ["electric winch", "utility winch", "atv winch", "utv winch", "drum winch", plow, snowplow, cover, tire, tires, wheel, rack, mount, sprayer]
 
 # Rewritten 2026-11-19: sister wants full-size sedan minimum, not a full SUV
 # (crossovers a judgment call: only midsize ones - Edge, Murano, Outback,
@@ -154,6 +156,8 @@
     - sportster
     - ninja
     - cbr
+  # 2026-12-10: a "Motorcycle Stand Set" matched. Accessories, not bikes.
+  exclude: [stand, jack, lift, cover, rack, ramp, trailer, "tie down", "tie-down", gloves, jacket, boots]
 
 - id: jetskis
   label: "Jetski"
@@ -173,6 +177,8 @@
     - teardrop
     - "pop up camper"
     - "pop-up camper"
+  # 2026-12-10: "Teardrop Pendant Necklace" matched "teardrop".
+  exclude: [pendant, necklace, earring, earrings, bracelet, jewelry, silver, turquoise]
 
 # Refined 2026-09-28 from data/search_profiles/backcountry_pistol.yaml
 # (/refine-search). Exact targets only, so the chip means "one of MY
@@ -221,6 +227,11 @@
     - shells
     - reloading
     - dvd
+    # 2026-12-10: a "Handgun Scope" matched. Narrow on purpose: bare
+    # "holster"/"optic" would drop real pistols sold with a holster or
+    # "optics-ready" slides.
+    - "handgun scope"
+    - "pistol scope"
 
 - id: shotgun_birds
   label: "Shotgun (birds)"
@@ -301,6 +312,26 @@
     - "peace dollar"
     - "wheat penny"
     - "indian head"
+
+# Added 2026-12-10: ANY manual-transmission car or truck. No keywords on
+# purpose - year_led + vehicles_only is the whole title filter, and the
+# transmission rule does the real work after the detail render. Cost: every
+# year-led Vehicles lot now gets the per-lot detail render (the expensive
+# Playwright step) so its transmission is known - a handful extra per run.
+# Unknown transmission passes (see structured_ok), so a lot can briefly show
+# this chip before its page says Auto; the /auctions/ section only lists
+# lots whose transmission is CONFIRMED manual.
+- id: manual_cars
+  vehicles_only: true
+  year_led: true
+  label: "Manual Car"
+  transmission: manual
+  exclude:
+    - atv
+    - utv
+    - motorcycle
+    - "golf cart"
+    - trailer
 
 # Added 2026-11-19: manual Mustangs, 2005 and newer OR 1985 and older (skips
 # the 1986-2004 Fox/SN95 years). year_ranges is checked on the title's year;

@@ -120,6 +120,16 @@
   </details>
   {{ end }}
 
+  {{/* Confirmed-manual only: transmission comes from the lot's detail page,
+       so an unknown (not yet fetched) lot is deliberately left out. */}}
+  {{ $manual := slice }}
+  {{ range $vehicles }}{{ if and .transmission (strings.Contains (lower .transmission) "manual") }}{{ $manual = $manual | append . }}{{ end }}{{ end }}
+  <details class="auctions-sec"{{ if $manual }} open{{ end }}>
+    <summary>🕹️ Manual transmission <span class="auctions-cat-n">({{ len $manual }})</span></summary>
+    <p class="auctions-assump">Cars and trucks whose lot page lists a manual transmission. Only confirmed lots appear here.</p>
+    {{ if $manual }}{{ partial "auction-lot-table.html" $manual }}{{ else }}<p class="auctions-empty">No confirmed manual-transmission vehicles open right now.</p>{{ end }}
+  </details>
+
   <details class="auctions-sec">
     <summary>🚗 Vehicles <span class="auctions-cat-n">({{ len $vehicles }})</span></summary>
     <p class="auctions-assump">

@@ -234,6 +234,8 @@ CATEGORY_KEYWORDS = [
     ("Jewelry & Valuables", [
         "ring", "necklace", "bracelet", "watch", "gold", "silver",
         "diamond", "jewelry", "coin collection",
+        # Coins were split between here (if "silver" hit) and "Other".
+        "coin", "numismatic", "uncirculated",
     ]),
     ("Tools & Equipment", [
         "drill", "table saw", "toolbox", "tool set", "air compressor",
@@ -254,6 +256,9 @@ CATEGORY_KEYWORDS = [
 NOT_A_VEHICLE = [
     "lumber", "die-cast", "die cast", "diecast", "coin bank", "toy",
     "model kit", "scale model", "1:24", "1:18", "1:64",
+    # Accessories that name the vehicle: ATV winches, motorcycle stands.
+    "electric winch", "utility winch", "atv winch", "utv winch",
+    "motorcycle stand", "stand set",
 ]
 
 
@@ -285,12 +290,13 @@ def load_watchlist():
         sys.stderr.write(f"  [watchlist] couldn't load {WATCHLIST_PATH}: {e}\n")
         return []
     # A group needs something to match on: keywords, regex, or (for a
-    # vehicles_only group) a year_ranges rule such as "anything classic".
+    # vehicles_only group) a year_ranges rule such as "anything classic" or a
+    # transmission rule such as "any manual".
     return [
         g for g in groups
         if g.get("label") and (
             g.get("keywords") or g.get("regex")
-            or (g.get("vehicles_only") and g.get("year_ranges"))
+            or (g.get("vehicles_only") and (g.get("year_ranges") or g.get("transmission")))
         )
     ]
 
