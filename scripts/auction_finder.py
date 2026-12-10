@@ -234,6 +234,8 @@ CATEGORY_KEYWORDS = [
     ("Jewelry & Valuables", [
         "ring", "necklace", "bracelet", "watch", "gold", "silver",
         "diamond", "jewelry", "coin collection",
+        # Coins were split between here (if "silver" hit) and "Other".
+        "coin", "numismatic", "uncirculated",
     ]),
     ("Tools & Equipment", [
         "drill", "table saw", "toolbox", "tool set", "air compressor",
@@ -254,6 +256,9 @@ CATEGORY_KEYWORDS = [
 NOT_A_VEHICLE = [
     "lumber", "die-cast", "die cast", "diecast", "coin bank", "toy",
     "model kit", "scale model", "1:24", "1:18", "1:64",
+    # Accessories that name the vehicle: ATV winches, motorcycle stands.
+    "electric winch", "utility winch", "atv winch", "utv winch",
+    "motorcycle stand", "stand set",
 ]
 
 
