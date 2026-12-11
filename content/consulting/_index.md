@@ -1,8 +1,7 @@
 ---
 title: "AI Consulting"
-# Working title. Swap in the company name once it's picked; the page header,
-# browser tab and homepage banner all read it from here.
-company: "[Company name]"
+# The legal company name, shown above the headline on this page. No DBA yet.
+company: "JDT Consulting LLC"
 description: "How I think AI should be used for personal growth, organization and exploration, and how I can help you do the same."
 headline: "AI that helps you grow, get organized and go explore."
 intro: >-
