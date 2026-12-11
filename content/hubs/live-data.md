@@ -10,6 +10,8 @@ members:
     note: "What's on, re-derived from the almond lifecycle and seasons data."
   - path: "/news/"
     note: "Read the news with your eyes open — the outlet-bias map."
+  - path: "/insights/"
+    note: "Lab Insights — what the Lab works out from all of the above, plus feed monitoring and dated snapshots."
   - path: "/dinger-palooza/"
     note: "Weekly MLB home run draft board, auto-updated every Sunday."
   - path: "/beer-sheet/"

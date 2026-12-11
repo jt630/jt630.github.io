@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{- $snaps := dict -}}
+{{- with site.Data.hub -}}{{- with .snapshots -}}{{- $snaps = . -}}{{- end -}}{{- end -}}
+{{- $keys := slice -}}
+{{- range $k, $_ := $snaps -}}{{- $keys = $keys | append $k -}}{{- end -}}
+{{- $recent := last 7 $keys -}}
+{{- $latest := partial "lab/latest-snapshot.html" . -}}
+<div class="page-wrap lab-page">
+  <header class="lab-header">
+    <p class="lab-kicker">Dashboards &middot; fed by the Lab</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lab-lede">{{ .Description }} One capture a day, written by <code>scripts/hub_snapshot.py</code> into <code>data/hub/snapshots/</code>.</p>
+  </header>
+
+  {{ partial "lab/tabs.html" . }}
+
+  {{ if $latest.metrics }}
+  <section class="lab-section">
+    <h2 class="lab-section-title">Tracked numbers{{ if gt (len $recent) 1 }}, last {{ len $recent }} snapshots{{ end }}</h2>
+    <div class="lab-table-wrap">
+    <table class="lab-table lab-snap">
+      <thead><tr><th>Number</th>{{ range $recent }}<th>{{ (time.AsTime .).Format "Jan 2" }}</th>{{ end }}{{ if gt (len $recent) 1 }}<th>Change</th>{{ end }}</tr></thead>
+      <tbody>
+      {{ range $latest.metrics }}
+        {{ $key := .key }}
+        {{ $vals := slice }}
+        {{ range $recent }}
+          {{ $cell := dict "ok" false "v" 0 }}
+          {{ range first 1 (where ((index $snaps .).metrics | default slice) "key" $key) }}{{ $cell = dict "ok" true "v" .value }}{{ end }}
+          {{ $vals = $vals | append $cell }}
+        {{ end }}
+        <tr>
+          <td><a href="{{ .section }}">{{ .label }}</a></td>
+          {{ range $vals }}<td class="num">{{ if .ok }}{{ lang.FormatNumber 0 .v }}{{ else }}&mdash;{{ end }}</td>{{ end }}
+          {{ if gt (len $vals) 1 }}
+            {{ $a := index $vals (sub (len $vals) 2) }}{{ $b := index $vals (sub (len $vals) 1) }}
+            <td class="num delta">{{ if and $a.ok $b.ok }}{{ $d := sub $b.v $a.v }}{{ if gt $d 0 }}<span class="up">+{{ lang.FormatNumber 0 $d }}</span>{{ else if lt $d 0 }}<span class="down">{{ lang.FormatNumber 0 $d }}</span>{{ else }}same{{ end }}{{ else }}&mdash;{{ end }}</td>
+          {{ end }}
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with $latest.series }}{{ with .auction_closes_by_month }}
+  {{ $max := 1 }}{{ range . }}{{ if gt .closed $max }}{{ $max = .closed }}{{ end }}{{ end }}
+  <section class="lab-section">
+    <h2 class="lab-section-title">Boise auction closes by month</h2>
+    <p class="lab-note">Every closed lot price recorded from Musick, rebuilt from the price archive at each snapshot. The newest month may still be filling in.</p>
+    <div class="lab-table-wrap">
+    <table class="lab-table lab-series">
+      <thead><tr><th>Month</th><th>Closed lots</th><th></th><th>Median close</th><th>Total</th><th>Vanished</th></tr></thead>
+      <tbody>
+      {{ range . }}
+        <tr>
+          <td>{{ (time.AsTime (printf "%s-01" .month)).Format "Jan 2006" }}</td>
+          <td class="num">{{ lang.FormatNumber 0 .closed }}</td>
+          <td class="bar-cell"><span class="lab-bar" style="width: {{ math.Round (mul 100.0 (div (float .closed) (float $max))) }}%"></span></td>
+          <td class="num">{{ with .median_close }}${{ lang.FormatNumber 0 . }}{{ else }}&mdash;{{ end }}</td>
+          <td class="num">${{ lang.FormatNumber 0 .total_dollars }}</td>
+          <td class="num">{{ if .vanished }}{{ lang.FormatNumber 0 .vanished }}{{ else }}&mdash;{{ end }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+    <p class="lab-footnote">Vanished lots were first tracked in October. See the <a href="/insights/narratives/">narratives</a> for what this does and doesn't show.</p>
+  </section>
+  {{ end }}{{ end }}
+
+  <section class="lab-section">
+    <h2 class="lab-section-title">Every capture</h2>
+    <ul class="lab-archive">
+      {{ range sort $keys "value" "desc" }}{{ $s := index $snaps . }}<li><strong>{{ (time.AsTime .).Format "Mon, Jan 2, 2006" }}</strong> &middot; Lab snapshot &middot; {{ len $s.metrics }} numbers, {{ len ($s.checks | default slice) }} checks</li>{{ end }}
+      {{ with site.Data.beer_sheet }}{{ with .snapshots }}{{ range $name, $_ := . }}{{ $ymd := substr $name -8 }}<li><strong>{{ with time.AsTime (printf "%s-%s-%s" (substr $ymd 0 4) (substr $ymd 4 2) (substr $ymd 6 2)) }}{{ .Format "Mon, Jan 2, 2006" }}{{ end }}</strong> &middot; <a href="/beer-sheet/">Beer Sheet</a> draft board, frozen before the draft{{ if in $name "final" }} (final){{ end }}</li>{{ end }}{{ end }}{{ end }}
+    </ul>
+  </section>
+</div>
+{{ end }}

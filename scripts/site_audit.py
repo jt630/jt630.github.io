@@ -35,6 +35,7 @@ SPEC_DOCS = [
     "DINGER_PALOOZA.md",
     "BEER_SHEET.md",
     "MARKETS.md",
+    "DASHBOARDS.md",
     "docs/AUCTION-MONITORING.md",
     "docs/RECREATION-API.md",
 ]

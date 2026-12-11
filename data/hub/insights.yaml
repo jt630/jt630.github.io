@@ -1,0 +1,143 @@
+# Lab insights: findings the Lab (the site's data hub) draws from the data
+# every section collects. Dashboards > Lab Insights (/insights/) lists them,
+# and Markets, News and Calendar each show the ones tagged for them.
+#
+# The Lab (a person, a script or the inference engine) appends here; nothing
+# else edits this file. Contract, field by field, is in DASHBOARDS.md. Short version:
+#
+#   id          unique slug, never reused
+#   date        when the finding was drawn (YYYY-MM-DD)
+#   title       the finding in a few words
+#   finding     one plain sentence a visitor can act on or remember
+#   detail      optional: how it was worked out and what would change it
+#   confidence  high | medium | low   (low = a lead, not a conclusion)
+#   evidence    optional list of {label, value} - the numbers behind it
+#   sources     repo paths the finding was computed from
+#   sections    site pages the data came from (their URLs)
+#   dashboards  which Dashboards pages show it: markets | news | calendar
+#   expires     optional YYYY-MM-DD; dashboards stop showing it after this day
+#   status      open (default) | retired  - retire instead of deleting
+#   by          who or what drew it
+#   narrative   optional URL of a narrative that explains it at length
+
+insights:
+  - id: auction-median-close-nov-2026
+    date: 2026-12-11
+    title: November auction closes ran cheaper
+    finding: >-
+      The typical Musick lot closed at $12 in November, below the $14 to $17
+      medians of July through October.
+    detail: >-
+      Medians of every closed lot price in research/price_history, by month.
+      November only covers catalogs that closed through Nov 20, so a late-month
+      run of bigger lots could still move it.
+    confidence: medium
+    evidence:
+      - {label: "Jul median close", value: "$16 (1,701 lots)"}
+      - {label: "Aug median close", value: "$14 (8,124 lots)"}
+      - {label: "Sep median close", value: "$17 (8,644 lots)"}
+      - {label: "Oct median close", value: "$15 (11,021 lots)"}
+      - {label: "Nov median close", value: "$12 (4,287 lots, through Nov 20)"}
+    sources: [research/price_history/]
+    sections: [/auctions/, /grandpas-shop/]
+    dashboards: [markets]
+    status: open
+    by: Lab seed (scripts/hub_snapshot.py series)
+    narrative: /insights/narratives/boise-auction-prices-2026/
+
+  - id: auction-volume-october-peak
+    date: 2026-12-11
+    title: October was the busiest auction month on record
+    finding: >-
+      11,021 lots closed in October for about $2.37M in total, the most of any
+      month since price tracking began in late July.
+    confidence: high
+    evidence:
+      - {label: "Oct closed lots", value: "11,021"}
+      - {label: "Oct total of closing prices", value: "$2,365,966"}
+      - {label: "Sep closed lots", value: "8,644"}
+    sources: [research/price_history/]
+    sections: [/auctions/]
+    dashboards: [markets]
+    status: open
+    by: Lab seed (scripts/hub_snapshot.py series)
+    narrative: /insights/narratives/boise-auction-prices-2026/
+
+  - id: auction-vanished-lots
+    date: 2026-12-11
+    title: About one lot in seven vanished before closing in October
+    finding: >-
+      1,913 of 12,935 tracked October lots (15%) disappeared from the catalog
+      before they closed; in November it was 396 of 4,683 (8%).
+    detail: >-
+      Vanished-lot tracking started in October, so there is nothing to compare
+      it with for earlier months. A vanished lot may have been withdrawn, sold
+      privately, or merged; the data doesn't say which.
+    confidence: medium
+    sources: [research/price_history/]
+    sections: [/auctions/]
+    dashboards: [markets]
+    status: open
+    by: Lab seed (scripts/hub_snapshot.py series)
+
+  - id: watched-lots-close-dec-14-15
+    date: 2026-12-11
+    title: 23 watched lots close Monday and Tuesday
+    finding: >-
+      13 open lots on the watchlist close Monday, Dec 14 and 10 more on Tuesday,
+      Dec 15, each at 1 PM Boise time.
+    detail: Close times are 20:00 UTC in data/auction_lots.yaml; one open lot has no close time listed.
+    confidence: high
+    sources: [data/auction_lots.yaml]
+    sections: [/auctions/]
+    dashboards: [calendar]
+    expires: 2026-12-15
+    status: open
+    by: Lab seed
+
+  - id: auction-watchlist-share-falling
+    date: 2026-12-11
+    title: Fewer closed lots match the watchlist
+    finding: >-
+      The share of closed lots that matched a watchlist search fell from 14% in
+      July to 5% in November.
+    detail: >-
+      This is a lead, not a conclusion: the watchlist keywords were edited over
+      the same months, so the drop may come from those edits rather than from
+      what was for sale.
+    confidence: low
+    evidence:
+      - {label: "Jul", value: "238 of 1,701 (14%)"}
+      - {label: "Oct", value: "969 of 11,021 (9%)"}
+      - {label: "Nov", value: "225 of 4,287 (5%)"}
+    sources: [research/price_history/, data/auction_watchlist.yaml]
+    sections: [/auctions/]
+    dashboards: []
+    status: open
+    by: Lab seed (scripts/hub_snapshot.py series)
+
+  - id: dinger-palooza-three-way-race
+    date: 2026-12-11
+    title: Dinger Palooza's top three are two points apart
+    finding: >-
+      After 9 scored weeks Mason leads with 68 points, one ahead of Jeremy (67)
+      and two ahead of Ellie (66).
+    confidence: high
+    sources: [data/dinger_palooza/standings.json]
+    sections: [/dinger-palooza/]
+    dashboards: []
+    status: open
+    by: Lab seed
+
+  - id: api-map-one-source-wired
+    date: 2026-12-11
+    title: One of 74 mapped data sources is wired in
+    finding: >-
+      The API Map lists 74 free data sources across 11 clusters, and one is
+      marked built; the other 73 are still ideas the data hub could pull from.
+    confidence: high
+    sources: [data/api_map.yaml]
+    sections: [/apis/]
+    dashboards: []
+    status: open
+    by: Lab seed

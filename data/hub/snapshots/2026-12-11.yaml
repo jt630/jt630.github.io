@@ -1,0 +1,107 @@
+# Written by scripts/hub_snapshot.py - do not hand-edit; re-run instead.
+date: '2026-12-11'
+captured_at: '2026-12-11T07:40:06Z'
+producer: scripts/hub_snapshot.py
+metrics:
+- key: auctions.live_lots
+  label: Watched lots open now
+  value: 24
+  section: /auctions/
+- key: auctions.with_comps
+  label: Open lots with past-sale comps
+  value: 14
+  section: /auctions/
+- key: auctions.ai_valued
+  label: Open lots with an AI value estimate
+  value: 0
+  section: /auctions/
+- key: auctions.flagged_deals
+  label: Open lots flagged as deals
+  value: 0
+  section: /auctions/
+- key: auctions.rare
+  label: Open lots from rare searches
+  value: 0
+  section: /auctions/
+- key: price_history.closed_total
+  label: Closed auction sales on record
+  value: 33777
+  section: /auctions/
+- key: dinger.leader_points
+  label: Dinger Palooza leader points (Mason)
+  value: 68
+  section: /dinger-palooza/
+- key: dinger.lead_margin
+  label: Dinger Palooza lead over 2nd place
+  value: 1
+  section: /dinger-palooza/
+  unit: pts
+- key: dinger.weeks
+  label: Dinger Palooza weeks scored
+  value: 9
+  section: /dinger-palooza/
+- key: apis.mapped
+  label: Free data sources mapped
+  value: 74
+  section: /apis/
+- key: apis.built
+  label: Mapped sources wired into a page
+  value: 1
+  section: /apis/
+- key: monkeys.coins
+  label: Monkey coins minted
+  value: 0
+  section: /monkeys/
+- key: coasters.credits
+  label: Coaster credits logged (Jay + Kay)
+  value: 110
+  section: /coasters/
+- key: hub.insights
+  label: Lab insights published
+  value: 7
+  section: /insights/
+checks:
+- key: auctions.ai_values
+  name: AI value estimates on open lots
+  ok: false
+  detail: 0 of 24 open lots have an estimate.
+  page: /auctions/
+- key: price_history.recent
+  name: Closed-sale prices recorded in the last 14 days
+  ok: false
+  detail: Newest closed sale on record is from Nov 20 (21 days before this snapshot).
+  page: /auctions/
+stamps:
+  price_history.newest_close: '2026-11-20T04:13:00Z'
+series:
+  auction_closes_by_month:
+  - month: 2026-07
+    closed: 1701
+    median_close: 16
+    total_dollars: 282920
+    vanished: 0
+    watchlist_share: 0.14
+  - month: 2026-08
+    closed: 8124
+    median_close: 14.0
+    total_dollars: 1020803
+    vanished: 0
+    watchlist_share: 0.092
+  - month: 2026-09
+    closed: 8644
+    median_close: 17.0
+    total_dollars: 1683384
+    vanished: 0
+    watchlist_share: 0.094
+  - month: 2026-10
+    closed: 11021
+    median_close: 15
+    total_dollars: 2365966
+    vanished: 1913
+    watchlist_share: 0.088
+  - month: 2026-11
+    closed: 4287
+    median_close: 12
+    total_dollars: 678868
+    vanished: 396
+    watchlist_share: 0.052
