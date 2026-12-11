@@ -1,5 +1,18 @@
 <footer class="site-footer">
-  <p>&copy; {{ now.Year }} Almond Farm &middot; <a href="/about/">About</a> &middot; <a href="/index.xml" class="rss-link">&#x2605; RSS Feed</a> &middot; <a href="/tags/">Topics</a></p>
+  <nav class="footer-map" aria-label="Site map">
+    {{ range site.Menus.main }}
+      {{ if .HasChildren }}
+      <div class="footer-map-group">
+        <h4><a href="{{ .Params.page | default (printf "/#%s" .Identifier) }}">{{ .Name }}</a></h4>
+        <ul>
+          {{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    {{ end }}
+  </nav>
+  <p>&copy; {{ now.Year }} Almond Farm &middot; <a href="/about/">About</a> &middot; <a href="/hubs/">Hubs</a> &middot; <a href="/tags/">Topics</a> &middot; <a href="/index.xml" class="rss-link">&#x2605; RSS Feed</a></p>
+  {{ if site.Params.retro }}
   <p class="visitor-counter">👁 You are visitor #<span class="counter-digits" id="visitor-count">000000</span></p>
   <script>
     (function() {
@@ -34,4 +47,5 @@
       <div class="badge-right">Y2K<br>COMPLIANT</div>
     </div>
   </div>
+  {{ end }}
 </footer>

@@ -6,109 +6,143 @@ title = "Almond Farm"
   description = "A lifestyle site by friends, for friends."
   tagline = "get on farming"
   tabTitle = "ALMONDS!"
+  # The 2000s gag layer: IE6 warning bar, scrolling marquee, sparkle cursor,
+  # click beep, fake visitor counter, 88x31 badges, blinking NEW! badge and
+  # outset card borders. Off keeps the pink/gold theme and drops the gags;
+  # set to true to bring the whole layer back.
+  retro = false
 
 [menu]
-  # Six groups, each named for what's in it. The homepage renders one
-  # card row per group (layouts/index.html), with the group blurb under it.
-  # Hidden stubs (art, gaming, body, movies, gallery) are draft: true until
-  # they have content; Car Hunt is retired here and lives on in the Wheels hub.
+  # Five collections that mirror J's channels: Work, Make, Play and
+  # Operations, plus Lab as a temporary sandbox (December 2026). Each
+  # collection has a landing page at /<identifier>/ (content/<id>/_index.md,
+  # layouts/collection/list.html) named by params.page, and its items sit
+  # on two shelves, set by params.shelf on each item:
+  #   gadgets: the major tools, each with its own page that serves as the
+  #            context a channel reads when J uses that skill
+  #   journal: notes and writing inside the collection
+  # Lab items have no shelf. Page URLs did not change when items moved
+  # between groups; only this menu did. Hidden stubs (art, gaming, body,
+  # movies, gallery) are draft: true until they have content; Car Hunt is
+  # retired here and lives on in the Wheels hub.
 
-  # Journal
+  # Work
   [[menu.main]]
-    name = "Journal"
-    identifier = "journal"
+    name = "Work"
+    identifier = "work"
     weight = 10
     [menu.main.params]
-      blurb = "Stories, recipes and dispatches from the farm"
+      blurb = "AI consulting: how I think AI should be used, and how I can help"
+      page = "/work/"
   [[menu.main]]
-    name = "Blog"
-    url = "/blog/"
-    parent = "journal"
+    name = "AI Consulting"
+    url = "/consulting/"
+    parent = "work"
     weight = 1
     [menu.main.params]
-      icon = "&#9997;"
-      blurb = "Tales from the fire line & beyond"
-      tone = "pink"
+      icon = "&#128188;"
+      blurb = "How I think AI should be used, and how I can help"
+      tone = "gold"
+      shelf = "gadgets"
+
+  # Make
   [[menu.main]]
-    name = "Farming"
-    url = "/farming/"
-    parent = "journal"
+    name = "Make"
+    identifier = "make"
+    weight = 20
+    [menu.main.params]
+      blurb = "Things we build, fix and tune: machines, vehicles, food and drink"
+      page = "/make/"
+  [[menu.main]]
+    name = "Machines & Inventions"
+    url = "/gadgets/"
+    parent = "make"
+    weight = 1
+    [menu.main.params]
+      icon = "&#9881;"
+      blurb = "Gear we build, fix and tune"
+      tone = "pink-light"
+      shelf = "gadgets"
+  [[menu.main]]
+    name = "Project Truck"
+    url = "/garage/"
+    parent = "make"
     weight = 2
     [menu.main.params]
-      icon = "&#127793;"
-      blurb = "Dispatches from the dirt"
-      tone = "pink"
+      icon = "&#128295;"
+      blurb = "Hunting a cheap old 4x4"
+      tone = "gold"
+      shelf = "gadgets"
   [[menu.main]]
-    name = "Cooking"
-    url = "/cooking/"
-    parent = "journal"
+    name = "The Forester"
+    url = "/forester/"
+    parent = "make"
     weight = 3
     [menu.main.params]
-      icon = "&#127859;"
-      blurb = "Recipes that go off"
-      tone = "gold"
+      icon = "&#128665;"
+      blurb = "Ownership home base"
+      tone = "pink"
+      shelf = "gadgets"
   [[menu.main]]
-    name = "Drinks"
-    url = "/drinks/"
-    parent = "journal"
+    name = "Grandpa's Shop"
+    url = "/grandpas-shop/"
+    parent = "make"
     weight = 4
     [menu.main.params]
-      icon = "&#127864;"
-      blurb = "What we're sipping"
-      tone = "gold"
+      icon = "&#129520;"
+      blurb = "Small engines & appliances"
+      tone = "cyan"
+      shelf = "gadgets"
   [[menu.main]]
-    name = "Gadgets"
-    url = "/gadgets/"
-    parent = "journal"
+    name = "Auction Watch"
+    url = "/auctions/"
+    parent = "make"
     weight = 5
     [menu.main.params]
-      icon = "&#128268;"
-      blurb = "Tech we're into"
-      tone = "pink-light"
+      icon = "&#128296;"
+      blurb = "Boise price discovery"
+      tone = "cyan"
+      shelf = "gadgets"
   [[menu.main]]
     name = "Home Theater"
     url = "/home-theater/"
-    parent = "journal"
+    parent = "make"
     weight = 6
     [menu.main.params]
       icon = "&#128266;"
       blurb = "Surround setup & troubleshooting"
       tone = "gold"
-
-  # Culture
+      shelf = "gadgets"
   [[menu.main]]
-    name = "Culture"
-    identifier = "culture"
-    weight = 20
+    name = "Farming"
+    url = "/farming/"
+    parent = "make"
+    weight = 7
     [menu.main.params]
-      blurb = "What we're listening to, reading and watching"
+      icon = "&#127793;"
+      blurb = "Dispatches from the dirt"
+      tone = "pink"
+      shelf = "journal"
   [[menu.main]]
-    name = "Music"
-    url = "/music/"
-    parent = "culture"
-    weight = 1
+    name = "Cooking"
+    url = "/cooking/"
+    parent = "make"
+    weight = 8
     [menu.main.params]
-      icon = "&#127925;"
-      blurb = "The rotation"
-      tone = "pink-light"
+      icon = "&#127859;"
+      blurb = "Recipes that go off"
+      tone = "gold"
+      shelf = "journal"
   [[menu.main]]
-    name = "Books"
-    url = "/books/"
-    parent = "culture"
-    weight = 2
+    name = "Drinks"
+    url = "/drinks/"
+    parent = "make"
+    weight = 9
     [menu.main.params]
-      icon = "&#128218;"
-      blurb = "What we're reading"
-      tone = "gold-light"
-  [[menu.main]]
-    name = "Videos"
-    url = "/videos/"
-    parent = "culture"
-    weight = 3
-    [menu.main.params]
-      icon = "&#128250;"
-      blurb = "Watch together"
-      tone = "gold-light"
+      icon = "&#127864;"
+      blurb = "What we're sipping"
+      tone = "gold"
+      shelf = "journal"
 
   # Play
   [[menu.main]]
@@ -116,139 +150,166 @@ title = "Almond Farm"
     identifier = "play"
     weight = 30
     [menu.main.params]
-      blurb = "Trails, rivers, rides and fantasy leagues"
-  [[menu.main]]
-    name = "Backpacking"
-    url = "/backpacking/"
-    parent = "play"
-    weight = 1
-    [menu.main.params]
-      icon = "&#127890;"
-      blurb = "Trip planning & gear"
-      tone = "gold-light"
+      blurb = "Trails, rivers, rides, fantasy leagues and what we're into"
+      page = "/play/"
   [[menu.main]]
     name = "Fishing Report"
     url = "/fishing/"
     parent = "play"
-    weight = 2
+    weight = 1
     [menu.main.params]
       icon = "&#127907;"
       blurb = "Where to fish today, live"
       tone = "cyan"
+      shelf = "gadgets"
   [[menu.main]]
     name = "Coasters"
     url = "/coasters/"
     parent = "play"
-    weight = 3
+    weight = 2
     [menu.main.params]
       icon = "&#127906;"
       blurb = "Jay & Kay's credit log"
       tone = "cyan"
+      shelf = "gadgets"
   [[menu.main]]
     name = "Dinger Palooza"
     url = "/dinger-palooza/"
     parent = "play"
-    weight = 4
+    weight = 3
     [menu.main.params]
       icon = "&#9918;"
       blurb = "Weekly home run draft"
       tone = "pink"
+      shelf = "gadgets"
   [[menu.main]]
     name = "Beer Sheet"
     url = "/beer-sheet/"
     parent = "play"
-    weight = 5
+    weight = 4
     [menu.main.params]
       icon = "&#127866;"
       blurb = "Fantasy football draft board"
       tone = "gold"
-
-  # Garage
+      shelf = "gadgets"
   [[menu.main]]
-    name = "Garage"
-    identifier = "garage"
+    name = "Backpacking"
+    url = "/backpacking/"
+    parent = "play"
+    weight = 5
+    [menu.main.params]
+      icon = "&#127890;"
+      blurb = "Trip planning & gear"
+      tone = "gold-light"
+      shelf = "journal"
+  [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    parent = "play"
+    weight = 6
+    [menu.main.params]
+      icon = "&#9997;"
+      blurb = "Tales from the fire line & beyond"
+      tone = "pink"
+      shelf = "journal"
+  [[menu.main]]
+    name = "Music"
+    url = "/music/"
+    parent = "play"
+    weight = 7
+    [menu.main.params]
+      icon = "&#127925;"
+      blurb = "The rotation"
+      tone = "pink-light"
+      shelf = "journal"
+  [[menu.main]]
+    name = "Books"
+    url = "/books/"
+    parent = "play"
+    weight = 8
+    [menu.main.params]
+      icon = "&#128218;"
+      blurb = "What we're reading"
+      tone = "gold-light"
+      shelf = "journal"
+  [[menu.main]]
+    name = "Videos"
+    url = "/videos/"
+    parent = "play"
+    weight = 9
+    [menu.main.params]
+      icon = "&#128250;"
+      blurb = "Watch together"
+      tone = "gold-light"
+      shelf = "journal"
+
+  # Operations
+  [[menu.main]]
+    name = "Operations"
+    identifier = "operations"
     weight = 40
     [menu.main.params]
-      blurb = "Our wheels, and the Boise auctions we hunt"
-  [[menu.main]]
-    name = "The Forester"
-    url = "/forester/"
-    parent = "garage"
-    weight = 1
-    [menu.main.params]
-      icon = "&#128665;"
-      blurb = "Ownership home base"
-      tone = "pink"
-  [[menu.main]]
-    name = "Project Truck"
-    url = "/garage/"
-    parent = "garage"
-    weight = 2
-    [menu.main.params]
-      icon = "&#128295;"
-      blurb = "Hunting a cheap old 4x4"
-      tone = "gold"
-  [[menu.main]]
-    name = "Auction Watch"
-    url = "/auctions/"
-    parent = "garage"
-    weight = 3
-    [menu.main.params]
-      icon = "&#128296;"
-      blurb = "Boise price discovery"
-      tone = "cyan"
-  [[menu.main]]
-    name = "Grandpa's Shop"
-    url = "/grandpas-shop/"
-    parent = "garage"
-    weight = 4
-    [menu.main.params]
-      icon = "&#129520;"
-      blurb = "Small engines & appliances"
-      tone = "cyan"
-
-  # Dashboards
-  [[menu.main]]
-    name = "Dashboards"
-    identifier = "dashboards"
-    weight = 50
-    [menu.main.params]
-      blurb = "Live numbers that update themselves"
+      blurb = "Running the place: live dashboards, and this site as a second brain"
+      page = "/operations/"
   [[menu.main]]
     name = "Markets"
     url = "/markets/"
-    parent = "dashboards"
+    parent = "operations"
     weight = 1
     [menu.main.params]
       icon = "&#128200;"
       blurb = "Macro dashboard"
       tone = "gold"
+      shelf = "gadgets"
   [[menu.main]]
     name = "News"
     url = "/news/"
-    parent = "dashboards"
+    parent = "operations"
     weight = 2
     [menu.main.params]
       icon = "&#128240;"
       blurb = "Who's slanting what"
       tone = "pink-light"
+      shelf = "gadgets"
   [[menu.main]]
     name = "Calendar"
     url = "/calendar/"
-    parent = "dashboards"
+    parent = "operations"
     weight = 3
     [menu.main.params]
       icon = "&#128197;"
       blurb = "Games, holidays & farm events"
       tone = "pink-light"
+      shelf = "gadgets"
+  [[menu.main]]
+    name = "API Map"
+    url = "/apis/"
+    parent = "operations"
+    weight = 4
+    [menu.main.params]
+      icon = "&#128506;"
+      blurb = "Every free data source we use"
+      tone = "blue"
+      shelf = "gadgets"
+  [[menu.main]]
+    name = "Hubs"
+    url = "/hubs/"
+    parent = "operations"
+    weight = 5
+    [menu.main.params]
+      icon = "&#128279;"
+      blurb = "Threads that tie the site together"
+      tone = "blue"
+      shelf = "journal"
 
   # Lab
   [[menu.main]]
     name = "Lab"
     identifier = "lab"
-    weight = 60
+    weight = 50
     [menu.main.params]
-      blurb = "Experiments and works in progress"
+      blurb = "A sandbox for experiments that haven't found a home yet"
+      page = "/lab/"
   [[menu.main]]
     name = "Brain Lab"
     url = "/brain/"
@@ -275,15 +336,6 @@ title = "Almond Farm"
     [menu.main.params]
       icon = "&#128300;"
       blurb = "Hidden health–environment links"
-      tone = "blue"
-  [[menu.main]]
-    name = "API Map"
-    url = "/apis/"
-    parent = "lab"
-    weight = 4
-    [menu.main.params]
-      icon = "&#128506;"
-      blurb = "Every free data source we use"
       tone = "blue"
 
 [taxonomies]

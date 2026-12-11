@@ -4,52 +4,61 @@
   <p class="tagline">{{ .Site.Params.tagline }}</p>
 </section>
 
+{{ with site.GetPage "/consulting" }}
+<a class="consult-banner" href="{{ .RelPermalink }}">
+  <div>
+    <strong>{{ .Title }}</strong>
+    <span>{{ .Description }}</span>
+  </div>
+  <em>See how &rarr;</em>
+</a>
+{{ end }}
+
+{{/* Quick-jump row: one chip per menu group, linking to its anchor below.
+     Driven by hugo.toml's menu, so a new group shows up here on its own. */}}
+<nav class="group-jump" aria-label="Jump to a section">
+  {{ range .Site.Menus.main }}{{ if .HasChildren }}
+    <a href="#{{ .Identifier }}">{{ .Name }}</a>
+  {{ end }}{{ end }}
+</nav>
+
 <div class="section-groups">
-  {{ range .Site.Menus.main }}
-  <div class="section-group">
-    <h2 class="group-label">{{ .Name }}</h2>
+  {{ range .Site.Menus.main }}{{ if .HasChildren }}
+  <section class="section-group" id="{{ .Identifier }}">
+    <h2 class="group-label">{{ with .Params.page }}<a href="{{ . }}">{{ end }}{{ .Name }}{{ with .Params.page }} &rarr;</a>{{ end }}</h2>
     {{ with .Params.blurb }}<p class="group-blurb">{{ . }}</p>{{ end }}
+    {{ partial "collection-shelves.html" . }}
+  </section>
+  {{ end }}{{ end }}
+
+  {{ $hubs := where .Site.RegularPages "Section" "hubs" }}
+  {{ if $hubs }}
+  <section class="section-group connections-strip" id="connections">
+    <h2 class="group-label">Connections</h2>
+    <p class="group-blurb">Pages that cut across the groups above</p>
     <div class="section-cards">
-      {{ range .Children }}
+      {{ range $hubs.ByTitle }}
         {{ partial "section-card.html" (dict
-          "url" .URL
-          "title" (.Params.title | default .Name)
-          "blurb" .Params.blurb
-          "icon" .Params.icon
-          "tone" .Params.tone
+          "url" .RelPermalink
+          "title" .Title
+          "blurb" .Description
         ) }}
       {{ end }}
+      {{ partial "section-card.html" (dict
+        "url" "/hubs/"
+        "title" "See all"
+        "blurb" "Every hub, one place"
+      ) }}
     </div>
-  </div>
+  </section>
   {{ end }}
 </div>
 
-{{ $hubs := where .Site.RegularPages "Section" "hubs" }}
-{{ if $hubs }}
-<section class="section-group connections-strip">
-  <h2 class="group-label">Connections</h2>
-  <div class="section-cards">
-    {{ range $hubs.ByTitle }}
-      {{ partial "section-card.html" (dict
-        "url" .RelPermalink
-        "title" .Title
-        "blurb" .Description
-      ) }}
-    {{ end }}
-    {{ partial "section-card.html" (dict
-      "url" "/hubs/"
-      "title" "See all"
-      "blurb" "Every hub, one place"
-    ) }}
-  </div>
-</section>
-{{ end }}
-
-{{ $recent := where .Site.RegularPages "Section" "ne" "" }}
+{{ $recent := where .Site.RegularPages "Section" "not in" (slice "" "hubs") }}
 
 {{ if $recent }}
 <section class="recent-section">
-  <h2>Latest Posts <span class="new-badge">NEW!</span></h2>
+  <h2>Latest Posts{{ if site.Params.retro }} <span class="new-badge">NEW!</span>{{ end }}</h2>
   <div class="post-list">
     {{ range first 5 (sort $recent "Date" "desc") }}
       {{ partial "post-card.html" . }}
