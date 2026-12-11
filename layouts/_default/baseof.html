@@ -10,17 +10,21 @@
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="/index.xml">
   {{ block "head-extra" . }}{{ end }}
 </head>
-<body>
+<body{{ if site.Params.retro }} class="retro"{{ end }}>
+  {{ if site.Params.retro }}
   <div class="ie-warning" id="ie-warning" style="display:none">
     ⚠️ WARNING: This site is optimized for <strong>Internet Explorer 6.0</strong>. Your browser may not display this page correctly.
     <button onclick="this.parentElement.remove()">[ X ] Dismiss</button>
   </div>
+  {{ end }}
   {{ partial "nav.html" . }}
+  {{ if site.Params.retro }}
   <div class="marquee-ticker">
     <marquee behavior="scroll" direction="left" scrollamount="4">
       ✨ Welcome to Almond Farm ✨ &nbsp;&nbsp;&nbsp; 🌟 Updated daily! 🌟 &nbsp;&nbsp;&nbsp; ★ Sign our guestbook! ★ &nbsp;&nbsp;&nbsp; 💾 Bookmark this page! 💾 &nbsp;&nbsp;&nbsp; 🔥 Best site on the web 🔥 &nbsp;&nbsp;&nbsp; ✨ get on farming ✨ &nbsp;&nbsp;&nbsp;
     </marquee>
   </div>
+  {{ end }}
   <main>
     {{ partial "hub-backlink.html" . }}
     {{ block "main" . }}{{ end }}
@@ -39,6 +43,7 @@
       });
     });
 
+{{- if site.Params.retro }}
     // IE6 warning — show if not IE
     (function() {
       var isIE = /MSIE|Trident/.test(navigator.userAgent);
@@ -72,6 +77,7 @@
         setTimeout(function() { el.remove(); }, 700);
       });
     })();
+{{- end }}
 
     // Interactive packing checklists — enable markdown task-list checkboxes,
     // drop the list bullet, and remember what's ticked (per page, localStorage)
@@ -101,6 +107,7 @@
       });
     })();
 
+{{- if site.Params.retro }}
     // Page load beep — fires on first click (autoplay blocked in modern browsers)
     (function() {
       var played = false;
@@ -127,6 +134,7 @@
       document.addEventListener('click', playBeep, { once: true });
       document.addEventListener('keydown', playBeep, { once: true });
     })();
+{{- end }}
   </script>
 </body>
 </html>

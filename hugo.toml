@@ -6,12 +6,25 @@ title = "Almond Farm"
   description = "A lifestyle site by friends, for friends."
   tagline = "get on farming"
   tabTitle = "ALMONDS!"
+  # The 2000s gag layer: IE6 warning bar, scrolling marquee, sparkle cursor,
+  # click beep, fake visitor counter, 88x31 badges, blinking NEW! badge and
+  # outset card borders. Off keeps the pink/gold theme and drops the gags;
+  # set to true to bring the whole layer back.
+  retro = false
 
 [menu]
   # Six groups, each named for what's in it. The homepage renders one
   # card row per group (layouts/index.html), with the group blurb under it.
   # Hidden stubs (art, gaming, body, movies, gallery) are draft: true until
   # they have content; Car Hunt is retired here and lives on in the Wheels hub.
+
+  # Consulting: a single page, not a group, so it renders as a plain nav
+  # link. The homepage skips childless items in its card grid and shows a
+  # banner for it instead.
+  [[menu.main]]
+    name = "AI Consulting"
+    url = "/consulting/"
+    weight = 5
 
   # Journal
   [[menu.main]]

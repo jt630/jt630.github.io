@@ -83,6 +83,13 @@ def load_cards():
         html,
     ):
         cards.append({"url": m.group(1), "tone_class": m.group(2)})
+    # /consulting/ is a top-level menu link rather than a group child, so
+    # the homepage gives it one banner above the grid instead of a card.
+    for m in re.finditer(
+        r'<a\s+class=["\']?consult-banner["\']?\s+href=["\']?/([^"\'/>]+)/',
+        html,
+    ):
+        cards.append({"url": m.group(1), "tone_class": "banner"})
     return cards
 
 
