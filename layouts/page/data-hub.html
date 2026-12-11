@@ -1,0 +1,259 @@
+{{ define "main" }}
+{{- /*
+  Lab Data Hub. Reads the registry in data/lab_hub.yaml, resolves each
+  exported dataset from site.Data, counts its records at build time, and
+  publishes:
+    /data-hub/<id>.json   the dataset itself, exactly as it sits in data/
+    /data-hub/index.json  a manifest of every dataset plus the connections
+  A dataset path, section URL or connection id that doesn't resolve fails
+  the build (errorf), same rule as hubs — the hub can't silently go stale.
+*/ -}}
+{{ $hub := site.Data.lab_hub }}
+{{ $generic := slice "id" "name" "title" "url" "note" "notes" "description" "source" "color" "textColor" "icon" "image_url" "thumb_url" "text" }}
+
+{{ $rows := slice }}
+{{ $ids := slice }}
+{{ range $hub.datasets }}
+  {{ $ds := . }}
+  {{ if $ds.export }}
+    {{- /* Walk the data path one directory/file at a time. */ -}}
+    {{ $d := site.Data }}
+    {{ $ok := true }}
+    {{ range $ds.data }}
+      {{ if and $ok (reflect.IsMap $d) }}{{ $d = index $d . }}{{ else }}{{ $ok = false }}{{ end }}
+    {{ end }}
+    {{ if or (not $ok) (not $d) }}
+      {{ errorf "data hub: dataset %q points at data path %v, which doesn't exist under data/" $ds.id $ds.data }}
+    {{ end }}
+
+    {{ $page := site.GetPage $ds.section }}
+    {{ if not $page }}
+      {{ errorf "data hub: dataset %q names section %q, which doesn't resolve to a page" $ds.id $ds.section }}
+    {{ end }}
+
+    {{ $list := $d }}
+    {{ with $ds.records }}
+      {{ if not (reflect.IsMap $d) }}
+        {{ errorf "data hub: dataset %q sets records %q, but its file isn't a map" $ds.id . }}
+      {{ end }}
+      {{ if not (isset $d .) }}
+        {{ errorf "data hub: dataset %q sets records %q, which isn't a key in its file" $ds.id . }}
+      {{ end }}
+      {{ $list = index $d . }}
+    {{ end }}
+
+    {{ $count := 0 }}
+    {{ $unit := "records" }}
+    {{ $fields := slice }}
+    {{ $keys := slice }}
+    {{ if reflect.IsSlice $list }}
+      {{ $count = len $list }}
+      {{ range first 1 $list }}
+        {{ if reflect.IsMap . }}{{ range $k, $v := . }}{{ $fields = $fields | append $k }}{{ end }}{{ end }}
+      {{ end }}
+    {{ else if reflect.IsMap $list }}
+      {{ $count = len $list }}
+      {{ $unit = "keys" }}
+      {{ range $k, $v := $list }}{{ $keys = $keys | append $k }}{{ end }}
+    {{ end }}
+
+    {{ $stamp := "" }}
+    {{ with $ds.stamp }}
+      {{ if reflect.IsMap $d }}{{ with index $d . }}{{ $stamp = printf "%v" . }}{{ end }}{{ end }}
+    {{ end }}
+
+    {{ $res := resources.FromString (printf "data-hub/%s.json" $ds.id) (jsonify $d) }}
+
+    {{ $rows = $rows | append (dict
+      "id" $ds.id
+      "title" $ds.title
+      "group" $ds.group
+      "section" $page.RelPermalink
+      "section_title" $page.Title
+      "section_url" $page.Permalink
+      "description" $ds.description
+      "refreshed_by" $ds.refreshed_by
+      "records" $count
+      "records_key" ($ds.records | default "")
+      "unit" $unit
+      "fields" $fields
+      "keys" $keys
+      "stamp" $stamp
+      "rel" $res.RelPermalink
+      "url" $res.Permalink
+      "bytes" (len $res.Content)
+    ) }}
+    {{ $ids = $ids | append $ds.id }}
+  {{ end }}
+{{ end }}
+
+{{- /* Every group a dataset names must be a real menu group. */ -}}
+{{ $groups := slice }}
+{{ range site.Menus.main }}{{ if .HasChildren }}{{ $groups = $groups | append .Name }}{{ end }}{{ end }}
+{{ range $rows }}
+  {{ if not (in $groups .group) }}
+    {{ errorf "data hub: dataset %q is in group %q, which isn't a menu group (%v)" .id .group $groups }}
+  {{ end }}
+{{ end }}
+
+{{- /* Hand-picked connections: both ends must be exported datasets. */ -}}
+{{ range $hub.connections }}
+  {{ if not (and (in $ids .from) (in $ids .to)) }}
+    {{ errorf "data hub: connection %q → %q names a dataset that isn't exported in data/lab_hub.yaml" .from .to }}
+  {{ end }}
+{{ end }}
+
+{{- /* Computed connections: datasets in different sections whose records
+       share a field name, generic fields (id, name, url...) left out. */ -}}
+{{ $shared := slice }}
+{{ range $i, $a := $rows }}
+  {{ range $j, $b := $rows }}
+    {{ if and (gt $j $i) (ne $a.section $b.section) }}
+      {{ $common := complement $generic (intersect $a.fields $b.fields) }}
+      {{ if $common }}
+        {{ $shared = $shared | append (dict "from" $a.id "to" $b.id "fields" $common) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{- /* The manifest downstream tools read. */ -}}
+{{ $manifestRows := slice }}
+{{ range $rows }}
+  {{ $manifestRows = $manifestRows | append (dict
+    "id" .id "title" .title "group" .group "section" .section_url
+    "description" .description "refreshed_by" .refreshed_by
+    "records" .records "records_key" .records_key "unit" .unit "fields" .fields "keys" .keys
+    "stamp" .stamp "url" .url "bytes" .bytes
+  ) }}
+{{ end }}
+{{ $index := resources.FromString "data-hub/index.json" (jsonify (dict
+  "site" site.Title
+  "page" .Permalink
+  "generated" (now.UTC.Format "2006-01-02T15:04:05Z")
+  "datasets" $manifestRows
+  "connections" $hub.connections
+  "shared_fields" $shared
+)) }}
+
+{{ $total := 0 }}{{ range $rows }}{{ $total = add $total .records }}{{ end }}
+{{ $sections := slice }}{{ range $rows }}{{ $sections = $sections | append .section }}{{ end }}
+{{ $sections = uniq $sections }}
+
+<style>
+  .dh-page { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  .dh-stats { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.25rem 0 2rem; }
+  .dh-stat { border: 1px solid var(--gold); background: var(--black-card); padding: 0.75rem 1.1rem; min-width: 9rem; }
+  .dh-stat b { display: block; font-size: 1.8rem; color: var(--pink); line-height: 1.1; }
+  .dh-stat span { font-size: 0.8rem; color: var(--gold-light); text-transform: uppercase; letter-spacing: 0.05em; }
+  .dh-feed { border-left: 3px solid var(--pink); padding: 0.5rem 1rem; margin-bottom: 2rem; background: var(--black-card); }
+  .dh-feed code { color: var(--gold-light); }
+  .dh-group { margin-top: 2.25rem; }
+  .dh-group h2 { color: var(--gold); border-bottom: 1px solid rgba(212,175,55,0.35); padding-bottom: 0.3rem; }
+  .dh-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  .dh-table th { text-align: left; color: var(--gold-light); font-weight: 600; padding: 0.4rem 0.5rem; border-bottom: 1px solid rgba(212,175,55,0.35); }
+  .dh-table td { padding: 0.5rem; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .dh-table td.num { text-align: right; white-space: nowrap; }
+  .dh-desc { display: block; opacity: 0.75; font-size: 0.85rem; margin-top: 0.15rem; }
+  .dh-fields { font-size: 0.78rem; opacity: 0.7; }
+  .dh-conn { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+  .dh-conn li { padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .dh-conn .via { color: var(--gold-light); font-size: 0.85rem; }
+  @media (max-width: 700px) {
+    .dh-table .dh-hide-sm { display: none; }
+  }
+</style>
+
+<div class="dh-page">
+  <div class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </div>
+
+  {{ with .Content }}<div style="margin-bottom: 1.5rem;">{{ . }}</div>{{ end }}
+
+  <div class="dh-stats">
+    <div class="dh-stat"><b>{{ len $rows }}</b><span>datasets</span></div>
+    <div class="dh-stat"><b>{{ len $sections }}</b><span>sections feeding in</span></div>
+    <div class="dh-stat"><b>{{ lang.FormatNumber 0 $total }}</b><span>records &amp; keys</span></div>
+    <div class="dh-stat"><b>{{ add (len $hub.connections) (len $shared) }}</b><span>connections</span></div>
+  </div>
+
+  <div class="dh-feed">
+    <p><strong>The feed.</strong> Everything below is also published as JSON:
+    the manifest at <a href="{{ $index.RelPermalink }}"><code>{{ $index.RelPermalink }}</code></a>,
+    and each dataset at <code>/data-hub/&lt;id&gt;.json</code>. Rebuilt on every deploy, so it's
+    as fresh as the site. To pull it all down for analysis:
+    <code>python scripts/data_hub_pull.py --out hub/</code></p>
+  </div>
+
+  {{ range $groups }}
+    {{ $g := . }}
+    {{ $inGroup := where $rows "group" $g }}
+    {{ if $inGroup }}
+      <section class="dh-group">
+        <h2>{{ $g }}</h2>
+        <table class="dh-table">
+          <thead>
+            <tr>
+              <th>Dataset</th>
+              <th>Section</th>
+              <th class="num">Size</th>
+              <th class="dh-hide-sm">Updated by</th>
+              <th>JSON</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{ range $inGroup }}
+              <tr>
+                <td>
+                  <strong>{{ .title }}</strong>
+                  <span class="dh-desc">{{ .description }}</span>
+                  {{ with .fields }}<span class="dh-fields">fields: {{ delimit . ", " }}</span>{{ end }}
+                </td>
+                <td><a href="{{ .section }}">{{ .section_title }}</a></td>
+                <td class="num">{{ .records }} {{ .unit }}{{ with .stamp }}<span class="dh-desc">{{ . }}</span>{{ end }}</td>
+                <td class="dh-hide-sm">{{ .refreshed_by }}</td>
+                <td><a href="{{ .rel }}">{{ .id }}.json</a></td>
+              </tr>
+            {{ end }}
+          </tbody>
+        </table>
+      </section>
+    {{ end }}
+  {{ end }}
+
+  <section class="dh-group">
+    <h2>Connections</h2>
+    <p>Where one section's data joins another's, and what the join could tell you.</p>
+    <ul class="dh-conn">
+      {{ range $hub.connections }}
+        {{ $from := index (where $rows "id" .from) 0 }}
+        {{ $to := index (where $rows "id" .to) 0 }}
+        <li>
+          <strong><a href="{{ $from.section }}">{{ $from.title }}</a> ↔ <a href="{{ $to.section }}">{{ $to.title }}</a></strong>
+          <span class="via">via {{ .via }}</span><br>
+          {{ .why }}
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  {{ with $shared }}
+    <section class="dh-group">
+      <h2>Shared fields</h2>
+      <p>Found automatically: datasets from different sections whose records use the same field names. Some are real join keys, some are coincidences.</p>
+      <ul class="dh-conn">
+        {{ range . }}
+          {{ $from := index (where $rows "id" .from) 0 }}
+          {{ $to := index (where $rows "id" .to) 0 }}
+          <li>
+            {{ $from.title }} ↔ {{ $to.title }}
+            <span class="via">· {{ delimit .fields ", " }}</span>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+</div>
+{{ end }}
