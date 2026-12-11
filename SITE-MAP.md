@@ -75,6 +75,9 @@ _Spec doc is a whole-word name match against a fixed doc list — a heuristic, n
 
 ## Grouping rationale
 
+_October 2026. The six groups below were merged into three in December;
+see "December 2026 merge" further down for the current menu._
+
 The October 2026 reorganization replaced Build / Taste / Live Data / Life
 Admin (groups that didn't describe their contents — Blog and Cooking sat
 under "Build") with six groups named for what a visitor will find:
@@ -118,6 +121,31 @@ Other decisions in that pass:
   every group and page from the menu.
 - Post excerpts use `description` when set, else the summary with headings
   stripped.
+
+## December 2026 merge: three groups plus AI Consulting
+
+J sorts their work into four areas, and the menu now matches them. This
+supersedes the six groups in "Grouping rationale" above:
+
+- **AI Consulting** — `/consulting/`, a top-level link, not a group.
+- **Journal & Culture** (`identifier = "journal"`, anchor `/#journal`) —
+  Blog, Farming, Cooking, Drinks, Gadgets, Home Theater, then Music,
+  Books, Videos.
+- **Garage & Play** (`identifier = "garage"`, anchor `/#garage`) — The
+  Forester, Project Truck, Auction Watch, Grandpa's Shop, then
+  Backpacking, Fishing Report, Coasters, Dinger Palooza, Beer Sheet.
+- **Lab & Dashboards** (`identifier = "lab"`, anchor `/#lab`) — Brain
+  Lab, Monkeys, Public Health, API Map, then Markets, News, Calendar.
+
+Only `hugo.toml` changed. No page URL moved, so no aliases or redirects
+were needed: a build before and after produced the same list of files,
+with no broken internal links or anchors. Inside each group the two
+former halves stay contiguous by weight (first half 1 to n, second half
+after it). The old `culture`, `play` and `dashboards` anchors were never
+live (anchors arrived on this same branch), so nothing links to them.
+A new page goes in by its URL section, not its group: a post under
+`content/gadgets/` (such as the Pfaff 1467 sewing machine page) lands in
+Gadgets, inside Journal & Culture.
 
 ## Hubs
 
