@@ -25,19 +25,9 @@
 <div class="section-groups">
   {{ range .Site.Menus.main }}{{ if .HasChildren }}
   <section class="section-group" id="{{ .Identifier }}">
-    <h2 class="group-label">{{ .Name }}</h2>
+    <h2 class="group-label">{{ with .Params.page }}<a href="{{ . }}">{{ end }}{{ .Name }}{{ with .Params.page }} &rarr;</a>{{ end }}</h2>
     {{ with .Params.blurb }}<p class="group-blurb">{{ . }}</p>{{ end }}
-    <div class="section-cards">
-      {{ range .Children }}
-        {{ partial "section-card.html" (dict
-          "url" .URL
-          "title" (.Params.title | default .Name)
-          "blurb" .Params.blurb
-          "icon" .Params.icon
-          "tone" .Params.tone
-        ) }}
-      {{ end }}
-    </div>
+    {{ partial "collection-shelves.html" . }}
   </section>
   {{ end }}{{ end }}
 

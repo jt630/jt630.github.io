@@ -47,6 +47,21 @@ SPEC_DOCS = [
 NON_MENU_SECTIONS = {"hubs", "about"}
 
 
+def load_collection_pages():
+    """Collection landing pages (/work/, /make/, ...) are named by
+    params.page on each top-level menu group in hugo.toml and linked from
+    the nav dropdown, homepage group heading and footer. They gather other
+    pages rather than being menu leaves, so they're not orphans."""
+    with open(ROOT / "hugo.toml", "rb") as f:
+        toml = tomllib.load(f)
+    pages = set()
+    for e in toml.get("menu", {}).get("main", []):
+        page = e.get("params", {}).get("page")
+        if page:
+            pages.add(page.strip("/"))
+    return pages
+
+
 def load_menu():
     with open(ROOT / "hugo.toml", "rb") as f:
         toml = tomllib.load(f)
@@ -303,6 +318,7 @@ def build_table():
     sections, loose_files = content_sections()
     dirs, page_overrides = layout_dirs()
     hub_member_urls = load_hub_member_urls()
+    collection_pages = load_collection_pages()
 
     menu_urls = {m["url"] for m in menu}
     if cards is None:
@@ -334,6 +350,7 @@ def build_table():
             and not has_card
             and url not in NON_MENU_SECTIONS
             and url not in hub_member_urls
+            and url not in collection_pages
         ):
             orphans.append(url)
 

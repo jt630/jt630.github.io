@@ -3,7 +3,7 @@
     {{ range site.Menus.main }}
       {{ if .HasChildren }}
       <div class="footer-map-group">
-        <h4><a href="/#{{ .Identifier }}">{{ .Name }}</a></h4>
+        <h4><a href="{{ .Params.page | default (printf "/#%s" .Identifier) }}">{{ .Name }}</a></h4>
         <ul>
           {{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
         </ul>

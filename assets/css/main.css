@@ -3935,3 +3935,30 @@ img {
   .consult-hero h1 { font-size: 2.1rem; }
   .consult-banner { flex-direction: column; align-items: flex-start; margin: 1.5rem 1rem 0; }
 }
+
+/* ── Collections: shelves (Gadgets / Journal) ─────────────────────────
+   Used on the homepage and on each collection page (/make/ etc.), from
+   params.shelf on each menu item in hugo.toml. */
+.shelf { margin-bottom: 1.25rem; }
+.shelf-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--white-dim);
+  margin: 0 0 0.6rem 0;
+}
+.group-label a { color: inherit; }
+.group-label a:hover { color: var(--gold-light); text-shadow: none; }
+.collection .shelf { margin-bottom: 2rem; }
+.collection .shelf .section-cards { max-width: none; margin: 0; padding: 0; }
+.collection .recent-section { padding-left: 0; padding-right: 0; }
+.nav-shelf {
+  padding: 0.5rem 1rem 0.15rem;
+  font-size: 0.62rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}
+.nav-dropdown .nav-overview { color: var(--white); font-weight: 600; }
