@@ -212,7 +212,7 @@
                   {{ with .fields }}<span class="dh-fields">fields: {{ delimit . ", " }}</span>{{ end }}
                 </td>
                 <td><a href="{{ .section }}">{{ .section_title }}</a></td>
-                <td class="num">{{ .records }} {{ .unit }}{{ with .stamp }}<span class="dh-desc">{{ . }}</span>{{ end }}</td>
+                <td class="num">{{ .records }} {{ cond (eq .records 1) (strings.TrimSuffix "s" .unit) .unit }}{{ with .stamp }}<span class="dh-desc">{{ substr . 0 10 }}</span>{{ end }}</td>
                 <td class="dh-hide-sm">{{ .refreshed_by }}</td>
                 <td><a href="{{ .rel }}">{{ .id }}.json</a></td>
               </tr>
