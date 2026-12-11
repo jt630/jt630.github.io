@@ -1,0 +1,8 @@
+{{- /* Returns the newest data/hub/snapshots/*.yaml as a map, or nil.
+       Go templates range over map keys in sorted order and the files are
+       named YYYY-MM-DD, so the last one ranged is the newest. */ -}}
+{{- $latest := dict -}}
+{{- with site.Data.hub -}}{{- with .snapshots -}}
+  {{- range $k, $v := . -}}{{- $latest = $v -}}{{- end -}}
+{{- end -}}{{- end -}}
+{{- return $latest -}}

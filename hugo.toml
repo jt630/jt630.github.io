@@ -213,7 +213,7 @@ title = "Almond Farm"
     identifier = "dashboards"
     weight = 50
     [menu.main.params]
-      blurb = "Live numbers that update themselves"
+      blurb = "Live numbers that update themselves, and what the Lab makes of them"
   [[menu.main]]
     name = "Markets"
     url = "/markets/"
@@ -241,6 +241,15 @@ title = "Almond Farm"
       icon = "&#128197;"
       blurb = "Games, holidays & farm events"
       tone = "pink-light"
+  [[menu.main]]
+    name = "Lab Insights"
+    url = "/insights/"
+    parent = "dashboards"
+    weight = 4
+    [menu.main.params]
+      icon = "&#128161;"
+      blurb = "What the Lab works out"
+      tone = "cyan"
 
   # Lab
   [[menu.main]]

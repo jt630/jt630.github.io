@@ -1,0 +1,26 @@
+{{- /* "From the Lab" strip for a Dashboards page. Pass the dashboard key:
+       markets | news | calendar. Shows open, unexpired insights tagged for it
+       in data/hub/insights.yaml, newest first, at most 3. */ -}}
+{{- $key := . -}}
+{{- $items := slice -}}
+{{- with site.Data.hub -}}{{- with .insights -}}{{- with .insights -}}
+  {{- range . -}}
+    {{- $open := ne (.status | default "open") "retired" -}}
+    {{- $live := true -}}
+    {{- with .expires -}}{{- if lt (time.AsTime .).Unix (now.AddDate 0 0 -1).Unix -}}{{- $live = false -}}{{- end -}}{{- end -}}
+    {{- if and $open $live (in (.dashboards | default slice) $key) -}}{{- $items = $items | append . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+<section class="lab-strip" aria-label="From the Lab">
+  <div class="lab-strip-head">
+    <h2>From the Lab</h2>
+    <a href="/insights/">All Lab insights &rarr;</a>
+  </div>
+  {{ if $items }}
+  <div class="lab-strip-cards">
+    {{ range first 3 (sort $items "date" "desc") }}{{ partial "lab/insight-card.html" (dict "i" . "compact" true) }}{{ end }}
+  </div>
+  {{ else }}
+  <p class="lab-empty">Nothing from the Lab for this page yet. Insights tagged <code>{{ $key }}</code> in the Lab's feed show up here.</p>
+  {{ end }}
+</section>

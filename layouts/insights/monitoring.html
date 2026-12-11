@@ -1,0 +1,66 @@
+{{ define "main" }}
+{{- $feeds := slice -}}
+{{- with site.Data.hub -}}{{- with .feeds -}}{{- with .feeds -}}{{- $feeds = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- $snap := partial "lab/latest-snapshot.html" . -}}
+<div class="page-wrap lab-page">
+  <header class="lab-header">
+    <p class="lab-kicker">Dashboards &middot; fed by the Lab</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lab-lede">{{ .Description }} Ages were worked out when the site was last built ({{ now.UTC.Format "Jan 2, 15:04 UTC" }}) and are refreshed in your browser when the page opens.</p>
+  </header>
+
+  {{ partial "lab/tabs.html" . }}
+
+  <section class="lab-section">
+    <h2 class="lab-section-title">Feeds</h2>
+    <div class="lab-table-wrap">
+    <table class="lab-table lab-feeds">
+      <thead><tr><th>Feed</th><th>Status</th><th>Last update</th><th>Expected</th><th>Records</th><th>How it refreshes</th></tr></thead>
+      <tbody>
+      {{ range $feeds }}
+        {{ $st := partial "lab/feed-status.html" . }}
+        <tr class="lab-feed" data-stamp="{{ $st.stamp }}" data-cadence="{{ .cadence | default "" }}" data-mode="{{ .mode | default "" }}">
+          <td><a href="{{ .page }}">{{ .name }}</a></td>
+          <td><span class="lab-status st-{{ $st.status }}" data-role="status">{{ $st.status }}</span></td>
+          <td data-role="age">{{ if $st.stamp }}<time datetime="{{ $st.stamp }}">{{ partial "lab/age.html" $st.age }}</time>{{ else if eq $st.status "live" }}on page load{{ else }}&mdash;{{ end }}</td>
+          <td>{{ with .cadence }}{{ if eq . 24 }}daily{{ else if eq . 168 }}weekly{{ else }}every {{ . }}h{{ end }}{{ else }}{{ if .mode }}&mdash;{{ else }}by hand{{ end }}{{ end }}</td>
+          <td>{{ if $st.count }}{{ $st.count }}{{ else }}&mdash;{{ end }}</td>
+          <td class="lab-how">{{ .how }}</td>
+        </tr>
+      {{ end }}
+      </tbody>
+    </table>
+    </div>
+    <p class="lab-legend"><span class="lab-status st-fresh">fresh</span> on schedule &middot; <span class="lab-status st-late">late</span> missed one update &middot; <span class="lab-status st-stale">stale</span> missed several &middot; <span class="lab-status st-manual">manual</span> run by hand &middot; <span class="lab-status st-live">live</span> fetched in your browser &middot; <span class="lab-status st-static">static</span> no feed yet</p>
+  </section>
+
+  <section class="lab-section">
+    <h2 class="lab-section-title">Health checks</h2>
+    {{ with $snap.checks }}
+    <ul class="lab-checks">
+      {{ range . }}<li class="{{ if .ok }}ok{{ else }}warn{{ end }}"><span class="lab-check-mark">{{ if .ok }}&#10003;{{ else }}!{{ end }}</span><div><strong>{{ .name }}</strong><p>{{ .detail }} <a href="{{ .page }}">Go to page</a></p></div></li>{{ end }}
+    </ul>
+    <p class="lab-footnote">From the snapshot of {{ (time.AsTime $snap.date).Format "Jan 2, 2006" }}. Checks are written by <code>scripts/hub_snapshot.py</code>.</p>
+    {{ else }}
+    <p class="lab-empty">No checks yet: run <code>python scripts/hub_snapshot.py</code>.</p>
+    {{ end }}
+  </section>
+</div>
+<script>
+(function () {
+  function ago(h) { return h < 1 ? 'just now' : h < 48 ? Math.floor(h) + 'h ago' : Math.floor(h / 24) + 'd ago'; }
+  document.querySelectorAll('.lab-feed').forEach(function (row) {
+    var stamp = row.dataset.stamp, mode = row.dataset.mode;
+    if (!stamp || mode) return;
+    var h = (Date.now() - Date.parse(stamp)) / 36e5;
+    if (isNaN(h)) return;
+    var c = parseFloat(row.dataset.cadence), s = 'manual';
+    if (!isNaN(c)) s = h <= c * 1.5 ? 'fresh' : h <= c * 3 ? 'late' : 'stale';
+    var st = row.querySelector('[data-role=status]');
+    st.textContent = s; st.className = 'lab-status st-' + s;
+    var t = row.querySelector('[data-role=age] time');
+    if (t) t.textContent = ago(h);
+  });
+})();
+</script>
+{{ end }}

@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{- $insights := slice -}}
+{{- with site.Data.hub -}}{{- with .insights -}}{{- with .insights -}}{{- $insights = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- $open := where $insights "status" "ne" "retired" -}}
+{{- $feeds := slice -}}
+{{- with site.Data.hub -}}{{- with .feeds -}}{{- with .feeds -}}{{- $feeds = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- $tally := dict -}}
+{{- range $feeds -}}
+  {{- $s := (partial "lab/feed-status.html" .).status -}}
+  {{- $tally = merge $tally (dict $s (add (index $tally $s | default 0) 1)) -}}
+{{- end -}}
+{{- $snap := partial "lab/latest-snapshot.html" . -}}
+{{- $snapCount := 0 -}}{{- with site.Data.hub -}}{{- with .snapshots -}}{{- $snapCount = len . -}}{{- end -}}{{- end -}}
+{{- $narr := slice -}}{{- with site.GetPage "/insights/narratives" -}}{{- $narr = .RegularPages -}}{{- end -}}
+<div class="page-wrap lab-page">
+  <header class="lab-header">
+    <p class="lab-kicker">Dashboards &middot; fed by the Lab</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lab-lede">The <a href="/brain/">Lab</a> is the site's data hub: every section's data flows into it, and what it works out shows up here. Four views, one feed.{{ with site.GetPage "/data-hub" }} The raw data itself is on the <a href="{{ .RelPermalink }}">{{ .Title }}</a>.{{ end }}</p>
+  </header>
+
+  {{ partial "lab/tabs.html" . }}
+
+  <div class="lab-views">
+    <a class="lab-view" href="#insights">
+      <span class="lab-view-num">{{ len $open }}</span>
+      <h2>Insights</h2>
+      <p>Findings drawn across sections, each with how sure we are.</p>
+    </a>
+    <a class="lab-view" href="/insights/monitoring/">
+      <span class="lab-view-num">{{ len $feeds }}</span>
+      <h2>Monitoring</h2>
+      <p>{{ index $tally "fresh" | default 0 }} fresh &middot; {{ add (index $tally "late" | default 0) (index $tally "stale" | default 0) }} behind &middot; {{ index $tally "manual" | default 0 }} hand-run</p>
+    </a>
+    <a class="lab-view" href="/insights/snapshots/">
+      <span class="lab-view-num">{{ $snapCount }}</span>
+      <h2>Snapshots</h2>
+      <p>{{ with $snap.date }}Latest: {{ (time.AsTime .).Format "Jan 2" }}{{ else }}No snapshot yet{{ end }}</p>
+    </a>
+    <a class="lab-view" href="/insights/narratives/">
+      <span class="lab-view-num">{{ len $narr }}</span>
+      <h2>Narratives</h2>
+      <p>The findings written out, with the caveats.</p>
+    </a>
+  </div>
+
+  {{ with $snap.checks }}
+  {{ $failing := where . "ok" false }}
+  {{ if $failing }}
+  <section class="lab-alerts" aria-label="Health checks">
+    <h2>Worth a look</h2>
+    <ul>
+      {{ range $failing }}<li><strong>{{ .name }}:</strong> {{ .detail }} <a href="{{ .page }}">Go to page</a></li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+  {{ end }}
+
+  <section id="insights" class="lab-section">
+    <h2 class="lab-section-title">Insights</h2>
+    {{ if $open }}
+    <div class="lab-insights">
+      {{ range sort $open "date" "desc" }}{{ partial "lab/insight-card.html" (dict "i" . "compact" false) }}{{ end }}
+    </div>
+    {{ else }}
+    <p class="lab-empty">No insights yet. The Lab adds them to <code>data/hub/insights.yaml</code>.</p>
+    {{ end }}
+  </section>
+
+  {{ with $narr }}
+  <section class="lab-section">
+    <h2 class="lab-section-title">Latest narratives</h2>
+    <ul class="lab-narr-list">
+      {{ range first 3 (sort . "Date" "desc") }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ .Date.Format "Jan 2, 2006" }}</span><p>{{ .Description }}</p></li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+  <p class="lab-footnote">How the Lab plugs in: it writes findings to <code>data/hub/insights.yaml</code>, registers feeds in <code>data/hub/feeds.yaml</code>, captures snapshots with <code>scripts/hub_snapshot.py</code>, and writes narratives in <code>content/insights/narratives/</code>. The contract is in <code>DASHBOARDS.md</code>.</p>
+</div>
+{{ end }}

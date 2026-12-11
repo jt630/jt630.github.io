@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="page-wrap lab-page">
+  <header class="lab-header">
+    <p class="lab-kicker">Dashboards &middot; fed by the Lab</p>
+    <h1>{{ .Title }}</h1>
+    <p class="lab-lede">{{ .Description }}</p>
+  </header>
+  {{ partial "lab/tabs.html" . }}
+  {{ with .RegularPages }}
+  <div class="post-list">
+    {{ range sort . "Date" "desc" }}{{ partial "post-card.html" . }}{{ end }}
+  </div>
+  {{ else }}
+  <p class="lab-empty">No narratives yet.</p>
+  {{ end }}
+</div>
+{{ end }}

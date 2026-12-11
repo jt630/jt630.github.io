@@ -1,0 +1,46 @@
+{{- /* Given one entry of data/hub/feeds.yaml, returns
+       dict status (fresh|late|stale|manual|live|static|missing),
+       stamp (RFC3339 string or ""), age (hours, float), count (int or nil). */ -}}
+{{- $f := . -}}
+{{- $stampVal := "" -}}
+{{- $count := false -}}
+{{- if $f.snapshot -}}
+  {{- $snap := partial "lab/latest-snapshot.html" . -}}
+  {{- if eq $f.snapshot "_latest" -}}
+    {{- with $snap.captured_at -}}{{- $stampVal = . -}}{{- end -}}
+  {{- else -}}
+    {{- with $snap.stamps -}}{{- with index . $f.snapshot -}}{{- $stampVal = . -}}{{- end -}}{{- end -}}
+  {{- end -}}
+{{- else if $f.data -}}
+  {{- $cur := site.Data -}}
+  {{- range $f.data -}}{{- if $cur -}}{{- $cur = index $cur . -}}{{- end -}}{{- end -}}
+  {{- if $cur -}}
+    {{- with $f.stamp -}}{{- with index $cur . -}}{{- $stampVal = . -}}{{- end -}}{{- end -}}
+    {{- with $f.count -}}{{- with index $cur . -}}{{- $count = len . -}}{{- end -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $status := "missing" -}}
+{{- $age := 0.0 -}}
+{{- $iso := "" -}}
+{{- $hasKey := true -}}
+{{- with $f.needs_key -}}{{- $hasKey = false -}}{{- with site.Data.keys -}}{{- with index . $f.needs_key -}}{{- $hasKey = true -}}{{- end -}}{{- end -}}{{- end -}}
+{{- if and (eq $f.mode "browser") $hasKey -}}
+  {{- $status = "live" -}}
+{{- else if eq $f.mode "browser" -}}
+  {{- $status = "static" -}}
+{{- else if eq $f.mode "static" -}}
+  {{- $status = "static" -}}
+{{- else if $stampVal -}}
+  {{- $t := time.AsTime $stampVal -}}
+  {{- $iso = $t.UTC.Format "2006-01-02T15:04:05Z" -}}
+  {{- $age = (now.Sub $t).Hours -}}
+  {{- with $f.cadence -}}
+    {{- $c := float . -}}
+    {{- if le $age (mul $c 1.5) -}}{{- $status = "fresh" -}}
+    {{- else if le $age (mul $c 3.0) -}}{{- $status = "late" -}}
+    {{- else -}}{{- $status = "stale" -}}{{- end -}}
+  {{- else -}}
+    {{- $status = "manual" -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "status" $status "stamp" $iso "age" $age "count" $count) -}}

@@ -1,0 +1,105 @@
+# Monitoring registry: every data feed that keeps a page current, and how
+# often it should refresh. Dashboards > Lab Insights > Monitoring
+# (/insights/monitoring/) reads each feed's own timestamp and shows it as
+# fresh, late or stale. Contract in DASHBOARDS.md.
+#
+#   id        unique slug
+#   name      what a visitor would call it
+#   page      the page it feeds
+#   data      path under data/ as a list of keys (file name without extension)
+#   stamp     field in that file holding its last-updated time
+#   snapshot  instead of data+stamp: a key under `stamps:` in the newest
+#             data/hub/snapshots/*.yaml (for feeds Hugo can't read directly)
+#   count     optional list field to count (e.g. lots)
+#   cadence   expected hours between updates; leave out for hand-updated feeds
+#   mode      optional: browser (fetched live on page load) | static (no feed yet)
+#   needs_key optional: key in data/keys.yaml a browser feed needs; without it the feed shows as static
+#   how       what refreshes it
+
+feeds:
+  - id: auction-lots
+    name: Auction lots
+    page: /auctions/
+    data: [auction_lots]
+    stamp: generated
+    count: lots
+    cadence: 24
+    how: Auction Watch workflow, daily at 13:00 UTC
+
+  - id: auction-closes
+    name: Closed-sale prices
+    page: /auctions/
+    snapshot: price_history.newest_close
+    cadence: 168
+    how: Harvested by the Auction Watch workflow after each catalog closes
+
+  - id: hub-snapshot
+    name: Lab snapshot
+    page: /insights/snapshots/
+    snapshot: _latest
+    cadence: 24
+    how: Lab snapshot workflow, daily at 14:00 UTC
+
+  - id: dinger-standings
+    name: Dinger Palooza standings
+    page: /dinger-palooza/
+    data: [dinger_palooza, standings]
+    stamp: last_updated
+    count: members
+    cadence: 24
+    how: Results workflow, daily at 08:00 UTC
+
+  - id: dinger-board
+    name: Dinger Palooza draft board
+    page: /dinger-palooza/
+    data: [dinger_palooza, draft_board]
+    stamp: generated_at
+    cadence: 168
+    how: Draft board workflow, Sundays
+
+  - id: beer-sheet-board
+    name: Beer Sheet draft board
+    page: /beer-sheet/
+    data: [beer_sheet, board]
+    stamp: generated_at
+    how: Run by hand before each draft
+
+  - id: coaster-analysis
+    name: Coaster credit analysis
+    page: /coasters/analysis/
+    data: [coasters, analysis, cross-profile]
+    stamp: generated_at
+    how: Run by hand after a park trip
+
+  - id: garage-listings
+    name: Project Truck listings
+    page: /garage/
+    data: [garage_listings]
+    stamp: generated
+    how: scripts/garage_finder.py, run by hand
+
+  - id: car-picks
+    name: Car Hunt shortlist
+    page: /cars/
+    data: [car_picks]
+    stamp: updated
+    how: Hand-picked after a weekend of shopping
+
+  - id: news-feeds
+    name: News outlet feeds
+    page: /news/
+    mode: browser
+    how: Fetched in the visitor's browser each time the page loads
+
+  - id: calendar-feeds
+    name: Game and holiday calendars
+    page: /calendar/
+    mode: browser
+    how: Fetched in the visitor's browser; personal and farm events are baked in at build
+
+  - id: markets-macro
+    name: Macro numbers (FRED)
+    page: /markets/
+    mode: browser
+    needs_key: fred
+    how: FRED, fetched in the visitor's browser when the site is built with its API key; demo values from March 2026 otherwise
