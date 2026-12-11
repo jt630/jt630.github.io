@@ -91,6 +91,26 @@ Key files:
 - `scripts/skewer_log.py` (`open`/`close`), `skewer_prep.py`, `skewer_report.py`, shared `skewer_common.py`
 - `scripts/tests/test_skewer_*.py` — run with `python -m unittest discover scripts/tests`
 
+### Lab Data Hub
+
+`/data-hub/` (Lab menu) is the site's data layer in one place. It reads every
+section's `data/` file through one registry and republishes it as a JSON feed
+that downstream tools pull from.
+
+- `data/lab_hub.yaml` — the registry: one entry per dataset (data path,
+  section, records key, how it's refreshed, `export`), plus hand-picked
+  `connections` between datasets. **Add a dataset here when a section gets a
+  new data file.** Only data some public page already renders gets
+  `export: true`; personal files (contacts, pantry, receipts, valuations,
+  search profiles) stay `false`.
+- `layouts/page/data-hub.html` — counts records at build time, lists them by
+  menu group, computes shared field names across sections, and publishes
+  `/data-hub/<id>.json` plus the manifest `/data-hub/index.json`. A bad
+  data path, section URL or connection id fails the build (`errorf`).
+- `scripts/data_hub_pull.py` — downloads the feed to a folder (`--csv` for
+  flat tables). Stdlib only.
+- `scripts/tests/test_data_hub.py` — checks the registry without Hugo.
+
 ## Layouts
 
 - `layouts/_default/baseof.html` — master shell (nav, marquee ticker, footer)
