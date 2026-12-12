@@ -285,6 +285,15 @@ title = "Almond Farm"
       icon = "&#128506;"
       blurb = "Every free data source we use"
       tone = "blue"
+  [[menu.main]]
+    name = "Data Hub"
+    url = "/data-hub/"
+    parent = "lab"
+    weight = 5
+    [menu.main.params]
+      icon = "&#128752;"
+      blurb = "Every dataset on the site, as one feed"
+      tone = "cyan"
 
 [taxonomies]
   tag = "tags"

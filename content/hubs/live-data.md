@@ -18,6 +18,8 @@ members:
     note: "Boise-metro auction monitoring, re-scraped on a schedule."
   - path: "/coasters/analysis/"
     note: "Jay & Kay's credit analysis — the numbers side of Coasters."
+  - path: "/data-hub/"
+    note: "Every dataset above, and the rest of the site's, as one JSON feed."
 ---
 
 The menu groups these by topic (Play, Garage, Dashboards), but topic isn't

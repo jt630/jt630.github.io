@@ -1,0 +1,346 @@
+# Lab Data Hub registry — read by layouts/page/data-hub.html (/data-hub/).
+#
+# One entry per dataset the hub knows about. The hub page lists every
+# exported dataset, counts its records live at build time, and publishes it
+# as JSON at /data-hub/<id>.json, plus a manifest at /data-hub/index.json.
+# scripts/data_hub_pull.py downloads that feed for downstream tools.
+#
+# Fields:
+#   id           unique, URL-safe — becomes /data-hub/<id>.json
+#   title        display name
+#   section      URL of the page that renders this data (must resolve, or
+#                the build fails — same rule as hubs)
+#   group        menu group the section sits in (Journal, Culture, Play,
+#                Garage, Dashboards, Lab)
+#   data         path under data/, one list item per directory level,
+#                without the file extension. A missing path fails the build.
+#   records      optional: key inside the file that holds the main list of
+#                records. Omit when the file itself is the list.
+#   stamp        optional: key inside the file that holds its own
+#                "last generated" timestamp
+#   refreshed_by how the file gets updated (workflow, script, or by hand)
+#   description  one line — what's in it
+#   export       true = published as JSON. false = listed here so the
+#                registry stays complete, but never published or shown on
+#                the page. Keep personal data (contacts, pantry, receipts,
+#                valuations, search profiles) at false.
+#
+# Rule of thumb for export: true only for data that some public page on
+# the site already renders. The hub adds a machine-readable door to data
+# that's already public; it doesn't make anything new public.
+
+datasets:
+  # ── Garage ────────────────────────────────────────────────────────────
+  - id: auction-lots
+    title: "Auction lots"
+    section: "/auctions/"
+    group: Garage
+    data: [auction_lots]
+    records: lots
+    stamp: generated
+    refreshed_by: "auction-monitor.yml (daily)"
+    description: "Live Boise-metro auction lots that passed the keep-bar, with bids and valuations."
+    export: true
+  - id: auction-watchlist
+    title: "Auction watchlist"
+    section: "/auctions/"
+    group: Garage
+    data: [auction_watchlist]
+    refreshed_by: "by hand (/refine-search)"
+    description: "The search groups and keywords the auction monitor looks for."
+    export: true
+  - id: car-listings
+    title: "Car Hunt listings"
+    section: "/cars/"
+    group: Garage
+    data: [car_listings]
+    stamp: generated
+    refreshed_by: "scripts/car_finder.py"
+    description: "Used SUV listings by model (Forester, RAV4, 4Runner, Passport)."
+    export: true
+  - id: car-math
+    title: "Car Hunt math"
+    section: "/cars/"
+    group: Garage
+    data: [car_math]
+    records: scenarios
+    stamp: generated
+    refreshed_by: "scripts/car_buy_math.py"
+    description: "New vs used cost scenarios: out-the-door, payment, interest, insurance."
+    export: true
+  - id: garage-listings
+    title: "Project truck listings"
+    section: "/garage/"
+    group: Garage
+    data: [garage_listings]
+    stamp: generated
+    refreshed_by: "scripts/garage_finder.py"
+    description: "Project-vehicle listings (classic 4Runner, Toyota truck, Cherokee XJ)."
+    export: true
+  - id: forester-service
+    title: "Forester service history"
+    section: "/forester/"
+    group: Garage
+    data: [forester_history]
+    records: service_history
+    refreshed_by: "by hand"
+    description: "Dated service records with odometer readings."
+    export: true
+  - id: forester-maintenance
+    title: "Forester maintenance schedule"
+    section: "/forester/"
+    group: Garage
+    data: [forester_maintenance]
+    records: schedule
+    refreshed_by: "by hand"
+    description: "What's due next and at what interval."
+    export: true
+
+  # ── Play ──────────────────────────────────────────────────────────────
+  - id: fishing-spots
+    title: "Fishing spots"
+    section: "/fishing/"
+    group: Play
+    data: [fishing]
+    records: spots
+    refreshed_by: "by hand"
+    description: "Spots with USGS gauge ids and coordinates, plus the scoring weights."
+    export: true
+  - id: fishing-log
+    title: "Fishing log"
+    section: "/fishing/"
+    group: Play
+    data: [fishing_log]
+    records: trips
+    refreshed_by: "by hand"
+    description: "Trips taken — the ground truth for the fishing score."
+    export: true
+  - id: coasters-kay
+    title: "Coaster credits (Kay)"
+    section: "/coasters/"
+    group: Play
+    data: [coasters, kay]
+    records: credits
+    refreshed_by: "scripts/sync-coasters.ps1"
+    description: "Every coaster ridden, keyed by RCDB id, with ratings."
+    export: true
+  - id: coasters-jay
+    title: "Coaster credits (Jay)"
+    section: "/coasters/"
+    group: Play
+    data: [coasters, jay]
+    records: credits
+    refreshed_by: "scripts/sync-coasters.ps1"
+    description: "Every coaster ridden, keyed by RCDB id, with ratings."
+    export: true
+  - id: coasters-cross-profile
+    title: "Coaster cross-profile analysis"
+    section: "/coasters/analysis/"
+    group: Play
+    data: [coasters, analysis, cross-profile]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Where Jay's and Kay's credit logs overlap and differ."
+    export: true
+  - id: dinger-draft-board
+    title: "Dinger Palooza draft board"
+    section: "/dinger-palooza/"
+    group: Play
+    data: [dinger_palooza, draft_board]
+    records: players
+    stamp: generated_at
+    refreshed_by: "dinger-palooza.yml (Sundays)"
+    description: "This week's ranked home-run picks with schedule, pitcher and weather scores."
+    export: true
+  - id: dinger-standings
+    title: "Dinger Palooza standings"
+    section: "/dinger-palooza/"
+    group: Play
+    data: [dinger_palooza, standings]
+    records: members
+    stamp: last_updated
+    refreshed_by: "dinger-palooza-results.yml (daily)"
+    description: "League standings with weekly points per member."
+    export: true
+  - id: beer-sheet-board
+    title: "Beer Sheet board"
+    section: "/beer-sheet/"
+    group: Play
+    data: [beer_sheet, board]
+    records: players
+    stamp: generated_at
+    refreshed_by: "scripts/beer_sheet/main.py"
+    description: "Fantasy football draft board: value over replacement, tiers, injuries."
+    export: true
+
+  # ── Dashboards ────────────────────────────────────────────────────────
+  - id: calendar-events
+    title: "Calendar events"
+    section: "/calendar/"
+    group: Dashboards
+    data: [calendar_events]
+    refreshed_by: "by hand"
+    description: "Games, holidays and farm events."
+    export: true
+  - id: almond-lifecycle
+    title: "Almond lifecycle"
+    section: "/calendar/"
+    group: Dashboards
+    data: [almond_lifecycle]
+    refreshed_by: "by hand"
+    description: "The orchard year as dated stages (bloom, hull split, harvest...)."
+    export: true
+  - id: seasons
+    title: "Seasons"
+    section: "/calendar/"
+    group: Dashboards
+    data: [seasons]
+    records: months
+    refreshed_by: "by hand"
+    description: "What's in season each month, for produce and the orchard."
+    export: true
+
+  # ── Journal ───────────────────────────────────────────────────────────
+  - id: cocktails
+    title: "Cocktails"
+    section: "/drinks/"
+    group: Journal
+    data: [cocktails]
+    refreshed_by: "refresh-data.yml (scripts/fetch_cocktails.py)"
+    description: "Cocktail specs with glass, category and ingredients."
+    export: true
+  - id: recipe-staples
+    title: "Recipe staples"
+    section: "/cooking/"
+    group: Journal
+    data: [recipes, staples]
+    records: mains
+    refreshed_by: "by hand"
+    description: "Go-to mains and sides, tagged by protein, cuisine and season."
+    export: true
+  - id: home-theater
+    title: "Home theater setup"
+    section: "/home-theater/"
+    group: Journal
+    data: [home_theater]
+    records: speakers
+    refreshed_by: "by hand"
+    description: "Receiver, speakers, settings and known fixes."
+    export: true
+
+  # ── Culture ───────────────────────────────────────────────────────────
+  - id: videos
+    title: "Videos"
+    section: "/videos/"
+    group: Culture
+    data: [videos]
+    refreshed_by: "by hand"
+    description: "Shared videos with who posted them."
+    export: true
+
+  # ── Lab ───────────────────────────────────────────────────────────────
+  - id: api-map
+    title: "API map"
+    section: "/apis/"
+    group: Lab
+    data: [api_map]
+    records: clusters
+    refreshed_by: "by hand"
+    description: "Every free public API catalogued, by cluster, with build status."
+    export: true
+  - id: public-health
+    title: "Public Health projects"
+    section: "/public-health/"
+    group: Lab
+    data: [public_health]
+    records: projects
+    refreshed_by: "by hand"
+    description: "The Unlikely Correlations Engine plan and its sub-projects."
+    export: true
+  - id: monkeys
+    title: "Monkey registry"
+    section: "/monkeys/"
+    group: Lab
+    data: [monkey_registry]
+    records: monkeys
+    refreshed_by: "mint script (planned)"
+    description: "One entry per language in the Infinite Monkey project."
+    export: true
+  - id: robot-catalog
+    title: "Sci-fi robot catalog"
+    section: "/brain/"
+    group: Lab
+    data: [robots, sci_fi_catalog]
+    records: robots
+    refreshed_by: "by hand"
+    description: "Fictional robots used as archetypes for the Goddard robot design."
+    export: true
+  - id: robot-skill-groups
+    title: "Robot skill groups"
+    section: "/brain/"
+    group: Lab
+    data: [robots, skill_groups]
+    records: groups
+    refreshed_by: "by hand"
+    description: "The skill groups the robot's organs are organised into."
+    export: true
+
+  # ── Kept private: listed for completeness, never published ────────────
+  - id: auction-contacts
+    data: [auction_contacts]
+    export: false
+  - id: pantry
+    data: [pantry_inventory]
+    export: false
+  - id: shopping-log
+    data: [shopping_log]
+    export: false
+  - id: valuations
+    data: [my_valuations]
+    export: false
+
+# Hand-picked connections between datasets: what joins them and what the
+# join could tell you. Both ids must be exported datasets above, or the
+# build fails. The page also computes shared field names automatically;
+# these are the ones worth a sentence.
+connections:
+  - from: seasons
+    to: recipe-staples
+    via: "season / month"
+    why: "Cook what's in season: match each month's produce to staples tagged for that season."
+  - from: seasons
+    to: fishing-spots
+    via: "season"
+    why: "Fishing tactics are keyed by season; the same months drive the farm calendar."
+  - from: almond-lifecycle
+    to: calendar-events
+    via: "start / end dates"
+    why: "Same event shape, so orchard stages and social events share one timeline."
+  - from: auction-lots
+    to: auction-watchlist
+    via: "watchlist_matches → watchlist id"
+    why: "Every live lot was kept because it matched a watchlist group: hit rate and deal score per group."
+  - from: car-listings
+    to: garage-listings
+    via: "price, year, odometer"
+    why: "Same listing shape across daily drivers and project trucks: one price-versus-miles curve."
+  - from: forester-service
+    to: forester-maintenance
+    via: "odometer, date"
+    why: "Service history predicts when the next scheduled item actually gets done."
+  - from: dinger-draft-board
+    to: dinger-standings
+    via: "player picks → member points"
+    why: "Did the draft board's ranking predict who scored? The board's own report card."
+  - from: coasters-kay
+    to: coasters-jay
+    via: "coasterRcdbId"
+    why: "Shared credits and rating agreement between two riders."
+  - from: cocktails
+    to: recipe-staples
+    via: "ingredients"
+    why: "Shared ingredients between the bar and the kitchen."
+  - from: api-map
+    to: public-health
+    via: "data sources"
+    why: "The Unlikely Correlations Engine's inputs are API Map entries; status shows what's built."
