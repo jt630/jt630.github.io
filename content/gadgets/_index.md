@@ -1,5 +1,5 @@
 ---
-title: "Gadgets"
-description: "Tech we're into"
-tabTitle: "Gadgets"
+title: "Machines & Inventions"
+description: "Gear we build, fix and tune"
+tabTitle: "Machines & Inventions"
 ---

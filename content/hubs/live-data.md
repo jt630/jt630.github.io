@@ -22,6 +22,6 @@ members:
     note: "Every dataset above, and the rest of the site's, as one JSON feed."
 ---
 
-The menu groups these by topic (Play, Garage, Dashboards), but topic isn't
+The menu files these by collection (Make, Play, Operations), but topic isn't
 what they have in common — being **auto-updating** is. This hub pulls every
 self-refreshing page into one list, wherever it sits in the menu.

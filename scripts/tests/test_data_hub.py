@@ -22,7 +22,7 @@ import data_hub_pull  # noqa: E402
 
 # Files that hold personal data and must never be exported by the hub.
 PRIVATE = {"auction_contacts", "pantry_inventory", "shopping_log", "my_valuations"}
-GROUPS = {"Journal", "Culture", "Play", "Garage", "Dashboards", "Lab"}
+GROUPS = {"Work", "Make", "Play", "Operations", "Lab"}
 
 
 def load_registry():

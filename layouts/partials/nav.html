@@ -9,11 +9,22 @@
     <ul class="nav-links">
       {{ range .Site.Menus.main }}
         {{ if .HasChildren }}
+          {{ $group := . }}
           <li class="nav-group">
             <span class="nav-group-label" tabindex="0">{{ .Name }}<span class="nav-arrow">▾</span></span>
             <ul class="nav-dropdown">
-              {{ range .Children }}
-                <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+              {{ with .Params.page }}<li><a href="{{ . }}" class="nav-overview">All of {{ $group.Name }}</a></li>{{ end }}
+              {{/* Shelves from params.shelf in hugo.toml: Gadgets, then
+                   Journal, then anything with no shelf (Lab). */}}
+              {{ range $shelf := slice "gadgets" "journal" "" }}
+                {{ $first := true }}
+                {{ range $group.Children }}
+                  {{ if eq (.Params.shelf | default "") $shelf }}
+                    {{ if and $first $shelf }}<li class="nav-shelf">{{ cond (eq $shelf "gadgets") "Gadgets" "Journal" }}</li>{{ end }}
+                    {{ $first = false }}
+                    <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+                  {{ end }}
+                {{ end }}
               {{ end }}
             </ul>
           </li>

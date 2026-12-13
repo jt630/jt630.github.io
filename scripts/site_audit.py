@@ -47,6 +47,36 @@ SPEC_DOCS = [
 NON_MENU_SECTIONS = {"hubs", "about"}
 
 
+def load_collection_pages():
+    """Collection landing pages (/work/, /make/, ...) are named by
+    params.page on each top-level menu group in hugo.toml and linked from
+    the nav dropdown, homepage group heading and footer. They gather other
+    pages rather than being menu leaves, so they're not orphans."""
+    with open(ROOT / "hugo.toml", "rb") as f:
+        toml = tomllib.load(f)
+    pages = set()
+    for e in toml.get("menu", {}).get("main", []):
+        page = e.get("params", {}).get("page")
+        if page:
+            pages.add(page.strip("/"))
+    # Groups declared in a page's front matter (Work, while it's held back)
+    # name their landing page the same way.
+    import yaml
+
+    for p in (ROOT / "content").glob("*/_index.md"):
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        if not text.startswith("---"):
+            continue
+        fm = yaml.safe_load(text.split("---", 2)[1]) or {}
+        menu = fm.get("menu")
+        if fm.get("draft") or not isinstance(menu, dict):
+            continue
+        page = ((menu.get("main") or {}).get("params") or {}).get("page")
+        if page:
+            pages.add(page.strip("/"))
+    return pages
+
+
 def load_menu():
     with open(ROOT / "hugo.toml", "rb") as f:
         toml = tomllib.load(f)
@@ -60,6 +90,38 @@ def load_menu():
                 "name": e["name"],
                 "url": e["url"].strip("/"),
                 "parent": e.get("parent", ""),
+            }
+        )
+    items.extend(load_front_matter_menu())
+    return items
+
+
+def load_front_matter_menu():
+    """Menu leaves declared in a page's own front matter (`menu: main:` with
+    a `parent`), e.g. AI Consulting, which lives there so that marking the
+    page draft drops its menu entry too. Draft pages are skipped, as Hugo
+    doesn't build them."""
+    import yaml
+
+    items = []
+    content = ROOT / "content"
+    for p in content.rglob("*.md"):
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        if not text.startswith("---"):
+            continue
+        fm = yaml.safe_load(text.split("---", 2)[1]) or {}
+        if fm.get("draft"):
+            continue
+        entry = (fm.get("menu") or {}).get("main") if isinstance(fm.get("menu"), dict) else None
+        if not entry or not entry.get("parent"):
+            continue  # no menu entry, or a group header rather than a leaf
+        rel = p.relative_to(content).with_suffix("")
+        url = rel.parent if rel.name == "_index" else rel
+        items.append(
+            {
+                "name": entry.get("name", fm.get("title", str(url))),
+                "url": str(url).replace("\\", "/").strip("/"),
+                "parent": entry["parent"],
             }
         )
     return items
@@ -83,6 +145,13 @@ def load_cards():
         html,
     ):
         cards.append({"url": m.group(1), "tone_class": m.group(2)})
+    # /consulting/ is a top-level menu link rather than a group child, so
+    # the homepage gives it one banner above the grid instead of a card.
+    for m in re.finditer(
+        r'<a\s+class=["\']?consult-banner["\']?\s+href=["\']?/([^"\'/>]+)/',
+        html,
+    ):
+        cards.append({"url": m.group(1), "tone_class": "banner"})
     return cards
 
 
@@ -296,6 +365,7 @@ def build_table():
     sections, loose_files = content_sections()
     dirs, page_overrides = layout_dirs()
     hub_member_urls = load_hub_member_urls()
+    collection_pages = load_collection_pages()
 
     menu_urls = {m["url"] for m in menu}
     if cards is None:
@@ -327,6 +397,7 @@ def build_table():
             and not has_card
             and url not in NON_MENU_SECTIONS
             and url not in hub_member_urls
+            and url not in collection_pages
         ):
             orphans.append(url)
 

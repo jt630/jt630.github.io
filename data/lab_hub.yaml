@@ -10,8 +10,8 @@
 #   title        display name
 #   section      URL of the page that renders this data (must resolve, or
 #                the build fails — same rule as hubs)
-#   group        menu group the section sits in (Journal, Culture, Play,
-#                Garage, Dashboards, Lab)
+#   group        menu collection the section sits in (Work, Make, Play,
+#                Operations, Lab), by name as in hugo.toml
 #   data         path under data/, one list item per directory level,
 #                without the file extension. A missing path fails the build.
 #   records      optional: key inside the file that holds the main list of
@@ -34,7 +34,7 @@ datasets:
   - id: auction-lots
     title: "Auction lots"
     section: "/auctions/"
-    group: Garage
+    group: Make
     data: [auction_lots]
     records: lots
     stamp: generated
@@ -44,7 +44,7 @@ datasets:
   - id: auction-watchlist
     title: "Auction watchlist"
     section: "/auctions/"
-    group: Garage
+    group: Make
     data: [auction_watchlist]
     refreshed_by: "by hand (/refine-search)"
     description: "The search groups and keywords the auction monitor looks for."
@@ -52,7 +52,7 @@ datasets:
   - id: car-listings
     title: "Car Hunt listings"
     section: "/cars/"
-    group: Garage
+    group: Make
     data: [car_listings]
     stamp: generated
     refreshed_by: "scripts/car_finder.py"
@@ -61,7 +61,7 @@ datasets:
   - id: car-math
     title: "Car Hunt math"
     section: "/cars/"
-    group: Garage
+    group: Make
     data: [car_math]
     records: scenarios
     stamp: generated
@@ -71,7 +71,7 @@ datasets:
   - id: garage-listings
     title: "Project truck listings"
     section: "/garage/"
-    group: Garage
+    group: Make
     data: [garage_listings]
     stamp: generated
     refreshed_by: "scripts/garage_finder.py"
@@ -80,7 +80,7 @@ datasets:
   - id: forester-service
     title: "Forester service history"
     section: "/forester/"
-    group: Garage
+    group: Make
     data: [forester_history]
     records: service_history
     refreshed_by: "by hand"
@@ -89,7 +89,7 @@ datasets:
   - id: forester-maintenance
     title: "Forester maintenance schedule"
     section: "/forester/"
-    group: Garage
+    group: Make
     data: [forester_maintenance]
     records: schedule
     refreshed_by: "by hand"
@@ -177,7 +177,7 @@ datasets:
   - id: calendar-events
     title: "Calendar events"
     section: "/calendar/"
-    group: Dashboards
+    group: Operations
     data: [calendar_events]
     refreshed_by: "by hand"
     description: "Games, holidays and farm events."
@@ -185,7 +185,7 @@ datasets:
   - id: almond-lifecycle
     title: "Almond lifecycle"
     section: "/calendar/"
-    group: Dashboards
+    group: Operations
     data: [almond_lifecycle]
     refreshed_by: "by hand"
     description: "The orchard year as dated stages (bloom, hull split, harvest...)."
@@ -193,7 +193,7 @@ datasets:
   - id: seasons
     title: "Seasons"
     section: "/calendar/"
-    group: Dashboards
+    group: Operations
     data: [seasons]
     records: months
     refreshed_by: "by hand"
@@ -204,7 +204,7 @@ datasets:
   - id: cocktails
     title: "Cocktails"
     section: "/drinks/"
-    group: Journal
+    group: Make
     data: [cocktails]
     refreshed_by: "refresh-data.yml (scripts/fetch_cocktails.py)"
     description: "Cocktail specs with glass, category and ingredients."
@@ -212,7 +212,7 @@ datasets:
   - id: recipe-staples
     title: "Recipe staples"
     section: "/cooking/"
-    group: Journal
+    group: Make
     data: [recipes, staples]
     records: mains
     refreshed_by: "by hand"
@@ -221,7 +221,7 @@ datasets:
   - id: home-theater
     title: "Home theater setup"
     section: "/home-theater/"
-    group: Journal
+    group: Make
     data: [home_theater]
     records: speakers
     refreshed_by: "by hand"
@@ -232,7 +232,7 @@ datasets:
   - id: videos
     title: "Videos"
     section: "/videos/"
-    group: Culture
+    group: Play
     data: [videos]
     refreshed_by: "by hand"
     description: "Shared videos with who posted them."
@@ -242,7 +242,7 @@ datasets:
   - id: api-map
     title: "API map"
     section: "/apis/"
-    group: Lab
+    group: Operations
     data: [api_map]
     records: clusters
     refreshed_by: "by hand"

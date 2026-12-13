@@ -93,7 +93,7 @@ Key files:
 
 ### Lab Data Hub
 
-`/data-hub/` (Lab menu) is the site's data layer in one place. It reads every
+`/data-hub/` (Operations menu, Gadgets shelf) is the site's data layer in one place. It reads every
 section's `data/` file through one registry and republishes it as a JSON feed
 that downstream tools pull from.
 
