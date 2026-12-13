@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Capture a dated snapshot of what the site's data feeds hold right now.
 
-The Dashboards > Lab Insights pages (/insights/) read the result. One file per
+The Operations > Lab Insights pages (/insights/) read the result. One file per
 day goes to data/hub/snapshots/YYYY-MM-DD.yaml; re-running on the same day
 overwrites that day's file. Spec and data contract: DASHBOARDS.md.
 

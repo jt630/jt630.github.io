@@ -1,5 +1,5 @@
 # Monitoring registry: every data feed that keeps a page current, and how
-# often it should refresh. Dashboards > Lab Insights > Monitoring
+# often it should refresh. Operations > Lab Insights > Monitoring
 # (/insights/monitoring/) reads each feed's own timestamp and shows it as
 # fresh, late or stale. Contract in DASHBOARDS.md.
 #

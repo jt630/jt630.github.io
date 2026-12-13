@@ -1,5 +1,5 @@
 # Lab insights: findings the Lab (the site's data hub) draws from the data
-# every section collects. Dashboards > Lab Insights (/insights/) lists them,
+# every section collects. Operations > Lab Insights (/insights/) lists them,
 # and Markets, News and Calendar each show the ones tagged for them.
 #
 # The Lab (a person, a script or the inference engine) appends here; nothing
@@ -14,7 +14,7 @@
 #   evidence    optional list of {label, value} - the numbers behind it
 #   sources     repo paths the finding was computed from
 #   sections    site pages the data came from (their URLs)
-#   dashboards  which Dashboards pages show it: markets | news | calendar
+#   dashboards  which dashboard pages show it: markets | news | calendar
 #   expires     optional YYYY-MM-DD; dashboards stop showing it after this day
 #   status      open (default) | retired  - retire instead of deleting
 #   by          who or what drew it

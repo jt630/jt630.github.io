@@ -14,7 +14,7 @@
 {{- $narr := slice -}}{{- with site.GetPage "/insights/narratives" -}}{{- $narr = .RegularPages -}}{{- end -}}
 <div class="page-wrap lab-page">
   <header class="lab-header">
-    <p class="lab-kicker">Dashboards &middot; fed by the Lab</p>
+    <p class="lab-kicker">Operations &middot; fed by the Lab</p>
     <h1>{{ .Title }}</h1>
     <p class="lab-lede">The <a href="/brain/">Lab</a> is the site's data hub: every section's data flows into it, and what it works out shows up here. Four views, one feed.{{ with site.GetPage "/data-hub" }} The raw data itself is on the <a href="{{ .RelPermalink }}">{{ .Title }}</a>.{{ end }}</p>
   </header>

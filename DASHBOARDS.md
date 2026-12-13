@@ -1,10 +1,11 @@
 # Dashboards — Lab Insights spec
 
-The Dashboards menu group (Markets, News, Calendar, Lab Insights) is where the
-site shows **what the Lab works out**. The Lab is the data hub: every section's
-data routes into it, it draws inferences, and Dashboards is the downstream
-display. This doc is the contract between the two, so either side can change
-without breaking the other.
+The dashboards (Markets, News, Calendar and Lab Insights, all on the
+Operations menu's Gadgets shelf since the December 2026 collections layout)
+are where the site shows **what the Lab works out**. The Lab is the data hub:
+every section's data routes into it, it draws inferences, and the dashboards
+are the downstream display. This doc is the contract between the two, so
+either side can change without breaking the other.
 
 **Status:** built (Dec 2026). Lab Insights page at `/insights/`, a "From the
 Lab" strip on Markets, News and Calendar, a daily snapshot workflow, and seed

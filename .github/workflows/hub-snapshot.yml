@@ -1,7 +1,7 @@
 name: Lab snapshot
 
 # Captures data/hub/snapshots/YYYY-MM-DD.yaml once a day, after the Auction
-# Watch refresh (13:00 UTC) has landed, so Dashboards > Lab Insights can show
+# Watch refresh (13:00 UTC) has landed, so Operations > Lab Insights can show
 # today's numbers next to earlier days. Reads repo files only; no API keys.
 # Spec: DASHBOARDS.md.
 
