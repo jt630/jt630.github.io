@@ -7,9 +7,15 @@
     /data-hub/index.json  a manifest of every dataset plus the connections
   A dataset path, section URL or connection id that doesn't resolve fails
   the build (errorf), same rule as hubs — the hub can't silently go stale.
+
+  Freshness: a dataset's date is its own `stamp` when it has one, otherwise
+  the last commit of its file from data/hub_freshness.json (written by
+  scripts/data_hub_freshness.py in the deploy, before hugo runs). Datasets
+  with a `cadence` (hours) are fresh within 1.5x, late within 3x, stale after.
 */ -}}
 {{ $hub := site.Data.lab_hub }}
-{{ $generic := slice "id" "name" "title" "url" "note" "notes" "description" "source" "color" "textColor" "icon" "image_url" "thumb_url" "text" }}
+{{ $commitDates := dict }}
+{{ with site.Data.hub_freshness }}{{ with .datasets }}{{ $commitDates = . }}{{ end }}{{ end }}
 
 {{ $rows := slice }}
 {{ $ids := slice }}
@@ -32,21 +38,49 @@
     {{ end }}
 
     {{ $list := $d }}
+    {{ $flat := false }}
     {{ with $ds.records }}
       {{ if not (reflect.IsMap $d) }}
         {{ errorf "data hub: dataset %q sets records %q, but its file isn't a map" $ds.id . }}
       {{ end }}
-      {{ if not (isset $d .) }}
-        {{ errorf "data hub: dataset %q sets records %q, which isn't a key in its file" $ds.id . }}
+      {{ if eq . "*" }}
+        {{ $flat = true }}
+        {{ if not $ds.group_field }}
+          {{ errorf "data hub: dataset %q sets records \"*\" but no group_field" $ds.id }}
+        {{ end }}
+      {{ else }}
+        {{ if not (isset $d .) }}
+          {{ errorf "data hub: dataset %q sets records %q, which isn't a key in its file" $ds.id . }}
+        {{ end }}
+        {{ $list = index $d . }}
       {{ end }}
-      {{ $list = index $d . }}
     {{ end }}
 
     {{ $count := 0 }}
     {{ $unit := "records" }}
     {{ $fields := slice }}
     {{ $keys := slice }}
-    {{ if reflect.IsSlice $list }}
+    {{ if $flat }}
+      {{- /* A map of lists (one per model): every list's items are records,
+             and the list's key becomes the group_field column. */ -}}
+      {{ range $k, $v := $d }}
+        {{ if reflect.IsSlice $v }}
+          {{ $keys = $keys | append $k }}
+          {{ $count = add $count (len $v) }}
+          {{ if not $fields }}
+            {{ range first 1 $v }}
+              {{ if reflect.IsMap . }}
+                {{ $fields = slice $ds.group_field }}
+                {{ range $fk, $fv := . }}{{ $fields = $fields | append $fk }}{{ end }}
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+      {{ if not $keys }}
+        {{ errorf "data hub: dataset %q sets records \"*\" but its file holds no lists" $ds.id }}
+      {{ end }}
+    {{ else if reflect.IsSlice $list }}
       {{ $count = len $list }}
       {{ range first 1 $list }}
         {{ if reflect.IsMap . }}{{ range $k, $v := . }}{{ $fields = $fields | append $k }}{{ end }}{{ end }}
@@ -58,8 +92,39 @@
     {{ end }}
 
     {{ $stamp := "" }}
+    {{ $t := false }}
+    {{ $from := "" }}
     {{ with $ds.stamp }}
-      {{ if reflect.IsMap $d }}{{ with index $d . }}{{ $stamp = printf "%v" . }}{{ end }}{{ end }}
+      {{ if reflect.IsMap $d }}{{ with index $d . }}{{ $stamp = printf "%v" . }}{{ $t = time.AsTime . }}{{ $from = "stamp" }}{{ end }}{{ end }}
+    {{ end }}
+    {{ if not $from }}
+      {{ with index $commitDates $ds.id }}{{ $t = time.AsTime . }}{{ $from = "last commit" }}{{ end }}
+    {{ end }}
+
+    {{- /* Freshness against the expected cadence, in hours. */ -}}
+    {{ $cadence := float ($ds.cadence | default 0) }}
+    {{ $status := "unknown" }}
+    {{ $updated := "" }}
+    {{ $ageDays := -1 }}
+    {{ if $from }}
+      {{ $updated = $t.UTC.Format "2006-01-02T15:04:05Z" }}
+      {{ $ageH := (now.Sub $t).Hours }}
+      {{ $ageDays = int (math.Floor (div $ageH 24.0)) }}
+      {{ if gt $cadence 0.0 }}
+        {{ if le $ageH (mul $cadence 1.5) }}{{ $status = "fresh" }}
+        {{ else if le $ageH (mul $cadence 3.0) }}{{ $status = "late" }}
+        {{ else }}{{ $status = "stale" }}{{ end }}
+      {{ else }}
+        {{ $status = "manual" }}
+      {{ end }}
+    {{ end }}
+
+    {{ $joinKeys := slice }}
+    {{ with $ds.join_keys }}{{ $joinKeys = . }}{{ end }}
+    {{ range $joinKeys }}
+      {{ if not (in $fields .) }}
+        {{ errorf "data hub: dataset %q declares join key %q, which isn't a field of its records %v" $ds.id . $fields }}
+      {{ end }}
     {{ end }}
 
     {{ $res := resources.FromString (printf "data-hub/%s.json" $ds.id) (jsonify $d) }}
@@ -75,10 +140,17 @@
       "refreshed_by" $ds.refreshed_by
       "records" $count
       "records_key" ($ds.records | default "")
+      "group_field" ($ds.group_field | default "")
       "unit" $unit
       "fields" $fields
       "keys" $keys
+      "join_keys" $joinKeys
       "stamp" $stamp
+      "updated" $updated
+      "updated_from" $from
+      "age_days" $ageDays
+      "cadence_hours" $cadence
+      "status" $status
       "rel" $res.RelPermalink
       "url" $res.Permalink
       "bytes" (len $res.Content)
@@ -103,13 +175,14 @@
   {{ end }}
 {{ end }}
 
-{{- /* Computed connections: datasets in different sections whose records
-       share a field name, generic fields (id, name, url...) left out. */ -}}
+{{- /* Computed connections: datasets in different sections that declare
+       the same join key. Field names that only happen to match (a cocktail
+       "category" and an auction "category") are never counted. */ -}}
 {{ $shared := slice }}
 {{ range $i, $a := $rows }}
   {{ range $j, $b := $rows }}
     {{ if and (gt $j $i) (ne $a.section $b.section) }}
-      {{ $common := complement $generic (intersect $a.fields $b.fields) }}
+      {{ $common := intersect $a.join_keys $b.join_keys }}
       {{ if $common }}
         {{ $shared = $shared | append (dict "from" $a.id "to" $b.id "fields" $common) }}
       {{ end }}
@@ -123,8 +196,11 @@
   {{ $manifestRows = $manifestRows | append (dict
     "id" .id "title" .title "group" .group "section" .section_url
     "description" .description "refreshed_by" .refreshed_by
-    "records" .records "records_key" .records_key "unit" .unit "fields" .fields "keys" .keys
-    "stamp" .stamp "url" .url "bytes" .bytes
+    "records" .records "records_key" .records_key "group_field" .group_field
+    "unit" .unit "fields" .fields "keys" .keys "join_keys" .join_keys
+    "stamp" .stamp "updated" .updated "updated_from" .updated_from
+    "age_days" .age_days "cadence_hours" .cadence_hours "status" .status
+    "url" .url "bytes" .bytes
   ) }}
 {{ end }}
 {{ $index := resources.FromString "data-hub/index.json" (jsonify (dict
@@ -139,6 +215,8 @@
 {{ $total := 0 }}{{ range $rows }}{{ $total = add $total .records }}{{ end }}
 {{ $sections := slice }}{{ range $rows }}{{ $sections = $sections | append .section }}{{ end }}
 {{ $sections = uniq $sections }}
+{{ $scheduled := where $rows "cadence_hours" "gt" 0.0 }}
+{{ $behind := where $scheduled "status" "in" (slice "late" "stale" "unknown") }}
 
 <style>
   .dh-page { max-width: 1100px; margin: 0 auto; padding: 2rem 1rem 4rem; }
@@ -159,6 +237,10 @@
   .dh-conn { margin: 0.5rem 0 0; padding: 0; list-style: none; }
   .dh-conn li { padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
   .dh-conn .via { color: var(--gold-light); font-size: 0.85rem; }
+  .dh-badge { display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0 0.35rem; margin-left: 0.25rem; border: 1px solid currentColor; }
+  .dh-badge.fresh { color: var(--gold-light); }
+  .dh-badge.late { color: var(--pink); }
+  .dh-badge.stale, .dh-badge.unknown { color: var(--black-card); background: var(--pink); border-color: var(--pink); }
   @media (max-width: 700px) {
     .dh-table .dh-hide-sm { display: none; }
   }
@@ -177,6 +259,7 @@
     <div class="dh-stat"><b>{{ len $sections }}</b><span>sections feeding in</span></div>
     <div class="dh-stat"><b>{{ lang.FormatNumber 0 $total }}</b><span>records &amp; keys</span></div>
     <div class="dh-stat"><b>{{ add (len $hub.connections) (len $shared) }}</b><span>connections</span></div>
+    <div class="dh-stat"><b>{{ len $behind }} of {{ len $scheduled }}</b><span>scheduled feeds behind</span></div>
   </div>
 
   <div class="dh-feed">
@@ -199,6 +282,7 @@
               <th>Dataset</th>
               <th>Section</th>
               <th class="num">Size</th>
+              <th>Updated</th>
               <th class="dh-hide-sm">Updated by</th>
               <th>JSON</th>
             </tr>
@@ -212,7 +296,15 @@
                   {{ with .fields }}<span class="dh-fields">fields: {{ delimit . ", " }}</span>{{ end }}
                 </td>
                 <td><a href="{{ .section }}">{{ .section_title }}</a></td>
-                <td class="num">{{ .records }} {{ cond (eq .records 1) (strings.TrimSuffix "s" .unit) .unit }}{{ with .stamp }}<span class="dh-desc">{{ substr . 0 10 }}</span>{{ end }}</td>
+                <td class="num">{{ .records }} {{ cond (eq .records 1) (strings.TrimSuffix "s" .unit) .unit }}{{ if .group_field }}<span class="dh-desc">across {{ len .keys }} {{ .group_field }}s</span>{{ end }}</td>
+                <td>
+                  {{ if .updated }}
+                    {{ substr .updated 0 10 }}{{ if in (slice "fresh" "late" "stale") .status }}<span class="dh-badge {{ .status }}">{{ .status }}</span>{{ end }}
+                    <span class="dh-desc">{{ if eq .age_days 0 }}today{{ else if eq .age_days 1 }}1 day ago{{ else }}{{ .age_days }} days ago{{ end }}{{ if eq .updated_from "last commit" }} · last commit{{ end }}</span>
+                  {{ else }}
+                    <span class="dh-desc">not dated</span>
+                  {{ end }}
+                </td>
                 <td class="dh-hide-sm">{{ .refreshed_by }}</td>
                 <td><a href="{{ .rel }}">{{ .id }}.json</a></td>
               </tr>
@@ -241,8 +333,8 @@
 
   {{ with $shared }}
     <section class="dh-group">
-      <h2>Shared fields</h2>
-      <p>Found automatically: datasets from different sections whose records use the same field names. Some are real join keys, some are coincidences.</p>
+      <h2>Shared join keys</h2>
+      <p>Found automatically: datasets from different sections that declare the same join key, so their records describe the same things.</p>
       <ul class="dh-conn">
         {{ range . }}
           {{ $from := index (where $rows "id" .from) 0 }}

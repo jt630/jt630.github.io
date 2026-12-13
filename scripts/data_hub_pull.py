@@ -16,8 +16,9 @@ Output:
     hub/index.json        the manifest, as published
     hub/<id>.json         each dataset, unchanged
     hub/<id>.csv          with --csv: one row per record, for datasets whose
-                          records are a list of objects. Nested values are
-                          written as JSON text in their cell.
+                          records are a list of objects (or a map of such
+                          lists, joined with a column for each list's key).
+                          Nested values are written as JSON text in their cell.
 
 Standard library only, so it runs anywhere Python 3.9+ does.
 """
@@ -42,8 +43,24 @@ def fetch_json(url: str):
         return json.load(resp)
 
 
-def records_of(data, records_key: str):
-    """The list of records inside a dataset, or None if it has none."""
+def records_of(data, records_key: str, group_field: str = ""):
+    """The list of records inside a dataset, or None if it has none.
+
+    records_key "*" means the dataset is a map of lists (one per model, say):
+    the lists are joined into one, each record gaining a group_field column
+    that holds the key it sat under.
+    """
+    if records_key == "*":
+        if not isinstance(data, dict):
+            return None
+        flat = []
+        for key, value in data.items():
+            if isinstance(value, list):
+                for rec in value:
+                    if not isinstance(rec, dict):
+                        return None
+                    flat.append({group_field or "group": key, **rec})
+        return flat or None
     if records_key:
         data = data.get(records_key) if isinstance(data, dict) else None
     if isinstance(data, list) and data and all(isinstance(r, dict) for r in data):
@@ -92,7 +109,7 @@ def pull(index_url: str, out_dir: str, only: set[str] | None = None, want_csv: b
             json.dump(data, fh, indent=2, ensure_ascii=False)
         line = f"{ds['id']:<26} {ds.get('records', '?'):>5} {ds.get('unit', '')}"
         if want_csv:
-            recs = records_of(data, ds.get("records_key", ""))
+            recs = records_of(data, ds.get("records_key", ""), ds.get("group_field", ""))
             if recs is not None:
                 write_csv(os.path.join(out_dir, f"{ds['id']}.csv"), recs)
                 line += "  +csv"

@@ -104,9 +104,18 @@ that downstream tools pull from.
   `export: true`; personal files (contacts, pantry, receipts, valuations,
   search profiles) stay `false`.
 - `layouts/page/data-hub.html` — counts records at build time, lists them by
-  menu group, computes shared field names across sections, and publishes
-  `/data-hub/<id>.json` plus the manifest `/data-hub/index.json`. A bad
-  data path, section URL or connection id fails the build (`errorf`).
+  menu group with each dataset's date and freshness, matches datasets on
+  declared `join_keys` only (never on field names that merely coincide), and
+  publishes `/data-hub/<id>.json` plus the manifest `/data-hub/index.json`.
+  A bad data path, section URL, connection id or join key fails the build
+  (`errorf`). A file that's a map of lists (listings per model) uses
+  `records: "*"` + `group_field`, so its listings are counted, not its keys.
+- Freshness: a dataset's own `stamp`, else its file's last commit from
+  `data/hub_freshness.json`, which `scripts/data_hub_freshness.py` writes in
+  the deploy (gitignored; needs full history, so a local shallow clone shows
+  unstamped datasets as "not dated"). Set `cadence` (hours) only for files a
+  workflow refreshes on a schedule; fresh/late/stale uses the same 1.5x / 3x
+  rule as Lab Insights monitoring.
 - `scripts/data_hub_pull.py` — downloads the feed to a folder (`--csv` for
   flat tables). Stdlib only.
 - `scripts/tests/test_data_hub.py` — checks the registry without Hugo.
