@@ -26,24 +26,12 @@ title = "Almond Farm"
   # movies, gallery) are draft: true until they have content; Car Hunt is
   # retired here and lives on in the Wheels hub.
 
-  # Work
-  [[menu.main]]
-    name = "Work"
-    identifier = "work"
-    weight = 10
-    [menu.main.params]
-      blurb = "AI consulting: how I think AI should be used, and how I can help"
-      page = "/work/"
-  [[menu.main]]
-    name = "AI Consulting"
-    url = "/consulting/"
-    parent = "work"
-    weight = 1
-    [menu.main.params]
-      icon = "&#128188;"
-      blurb = "How I think AI should be used, and how I can help"
-      tone = "gold"
-      shelf = "gadgets"
+  # Work (AI Consulting) is defined in front matter, not here: the group
+  # in content/work/_index.md and its one item in
+  # content/consulting/_index.md. Both pages are draft: true until the
+  # consulting page goes live (after Christmas 2026), and a draft page's
+  # menu entries vanish with it, so the rest of the site can publish
+  # without a broken Work menu. To launch: delete both draft lines.
 
   # Make
   [[menu.main]]

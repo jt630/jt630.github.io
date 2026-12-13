@@ -4,7 +4,9 @@
   <p class="tagline">{{ .Site.Params.tagline }}</p>
 </section>
 
-{{ with site.GetPage "/consulting" }}
+{{/* GetPage still finds a draft page (with no URL), so the banner also
+     checks it's published: it shows once the consulting page launches. */}}
+{{ with site.GetPage "/consulting" }}{{ if .RelPermalink }}
 <a class="consult-banner" href="{{ .RelPermalink }}">
   <div>
     <strong>{{ .Title }}</strong>
@@ -12,7 +14,7 @@
   </div>
   <em>See how &rarr;</em>
 </a>
-{{ end }}
+{{ end }}{{ end }}
 
 {{/* Quick-jump row: one chip per menu group, linking to its anchor below.
      Driven by hugo.toml's menu, so a new group shows up here on its own. */}}

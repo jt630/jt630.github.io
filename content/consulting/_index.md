@@ -1,5 +1,19 @@
 ---
 title: "AI Consulting"
+# Held back until launch after Christmas 2026. Delete this line and the one
+# in content/work/_index.md together; the nav, homepage banner and Work
+# collection all appear with it.
+draft: true
+menu:
+  main:
+    name: "AI Consulting"
+    parent: "work"
+    weight: 1
+    params:
+      icon: "&#128188;"
+      blurb: "How I think AI should be used, and how I can help"
+      tone: "gold"
+      shelf: "gadgets"
 # The legal company name, shown above the headline on this page. No DBA yet.
 company: "JDT Consulting LLC"
 description: "How I think AI should be used for personal growth, organization and exploration, and how I can help you do the same."

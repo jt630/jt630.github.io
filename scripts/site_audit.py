@@ -59,6 +59,21 @@ def load_collection_pages():
         page = e.get("params", {}).get("page")
         if page:
             pages.add(page.strip("/"))
+    # Groups declared in a page's front matter (Work, while it's held back)
+    # name their landing page the same way.
+    import yaml
+
+    for p in (ROOT / "content").glob("*/_index.md"):
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        if not text.startswith("---"):
+            continue
+        fm = yaml.safe_load(text.split("---", 2)[1]) or {}
+        menu = fm.get("menu")
+        if fm.get("draft") or not isinstance(menu, dict):
+            continue
+        page = ((menu.get("main") or {}).get("params") or {}).get("page")
+        if page:
+            pages.add(page.strip("/"))
     return pages
 
 
@@ -75,6 +90,38 @@ def load_menu():
                 "name": e["name"],
                 "url": e["url"].strip("/"),
                 "parent": e.get("parent", ""),
+            }
+        )
+    items.extend(load_front_matter_menu())
+    return items
+
+
+def load_front_matter_menu():
+    """Menu leaves declared in a page's own front matter (`menu: main:` with
+    a `parent`), e.g. AI Consulting, which lives there so that marking the
+    page draft drops its menu entry too. Draft pages are skipped, as Hugo
+    doesn't build them."""
+    import yaml
+
+    items = []
+    content = ROOT / "content"
+    for p in content.rglob("*.md"):
+        text = p.read_text(encoding="utf-8", errors="ignore")
+        if not text.startswith("---"):
+            continue
+        fm = yaml.safe_load(text.split("---", 2)[1]) or {}
+        if fm.get("draft"):
+            continue
+        entry = (fm.get("menu") or {}).get("main") if isinstance(fm.get("menu"), dict) else None
+        if not entry or not entry.get("parent"):
+            continue  # no menu entry, or a group header rather than a leaf
+        rel = p.relative_to(content).with_suffix("")
+        url = rel.parent if rel.name == "_index" else rel
+        items.append(
+            {
+                "name": entry.get("name", fm.get("title", str(url))),
+                "url": str(url).replace("\\", "/").strip("/"),
+                "parent": entry["parent"],
             }
         )
     return items
