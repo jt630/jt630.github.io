@@ -1,17 +1,17 @@
 <nav class="site-nav">
   <div class="nav-inner">
     <a href="/" class="nav-brand">Almond Farm</a>
-    <button class="nav-toggle" aria-label="Toggle navigation">
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
       <span></span>
       <span></span>
       <span></span>
     </button>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       {{ range .Site.Menus.main }}
         {{ if .HasChildren }}
           {{ $group := . }}
           <li class="nav-group">
-            <span class="nav-group-label" tabindex="0">{{ .Name }}<span class="nav-arrow">▾</span></span>
+            <span class="nav-group-label" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false">{{ .Name }}<span class="nav-arrow">▾</span></span>
             <ul class="nav-dropdown">
               {{ with .Params.page }}<li><a href="{{ . }}" class="nav-overview">All of {{ $group.Name }}</a></li>{{ end }}
               {{/* Shelves from params.shelf in hugo.toml: Gadgets, then
@@ -32,6 +32,7 @@
           <li><a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} class="active"{{ end }}>{{ .Name }}</a></li>
         {{ end }}
       {{ end }}
+      <li class="nav-search"><a href="/search/" title="Search the site (press /)"><span aria-hidden="true">&#9906;</span> Search</a></li>
     </ul>
   </div>
 </nav>
