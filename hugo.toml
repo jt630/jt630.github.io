@@ -290,6 +290,16 @@ title = "Almond Farm"
       tone = "cyan"
       shelf = "gadgets"
   [[menu.main]]
+    name = "Lab Insights"
+    url = "/insights/"
+    parent = "operations"
+    weight = 6
+    [menu.main.params]
+      icon = "&#128161;"
+      blurb = "What the Lab works out from the data"
+      tone = "cyan"
+      shelf = "gadgets"
+  [[menu.main]]
     name = "Hubs"
     url = "/hubs/"
     parent = "operations"

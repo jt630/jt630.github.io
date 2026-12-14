@@ -1,0 +1,3 @@
+{{- /* Hours (float) -> "5h ago" / "3d ago". */ -}}
+{{- $h := . -}}
+{{- if lt $h 1.0 -}}just now{{- else if lt $h 48.0 -}}{{ math.Floor $h }}h ago{{- else -}}{{ math.Floor (div $h 24.0) }}d ago{{- end -}}

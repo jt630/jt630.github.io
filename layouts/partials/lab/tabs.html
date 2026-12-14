@@ -1,0 +1,7 @@
+{{- /* The four Lab Insights views as tabs. Pass the current page. */ -}}
+{{- $here := .RelPermalink -}}
+<nav class="lab-tabs" aria-label="Lab Insights views">
+  {{- range slice (dict "url" "/insights/" "name" "Insights") (dict "url" "/insights/monitoring/" "name" "Monitoring") (dict "url" "/insights/snapshots/" "name" "Snapshots") (dict "url" "/insights/narratives/" "name" "Narratives") }}
+  <a href="{{ .url }}" class="lab-tab{{ if or (eq $here .url) (and (ne .url "/insights/") (hasPrefix $here .url)) }} is-active{{ end }}">{{ .name }}</a>
+  {{- end }}
+</nav>

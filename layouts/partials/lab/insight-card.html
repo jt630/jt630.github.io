@@ -1,0 +1,26 @@
+{{- /* One entry of data/hub/insights.yaml. Pass (dict "i" $insight "compact" bool). */ -}}
+{{- $i := .i -}}
+{{- $expired := false -}}
+{{- with $i.expires -}}{{- if lt (time.AsTime .).Unix (now.AddDate 0 0 -1).Unix -}}{{- $expired = true -}}{{- end -}}{{- end -}}
+<article class="lab-insight conf-{{ $i.confidence | default "medium" }}{{ if $expired }} is-past{{ end }}" id="{{ $i.id }}">
+  <header class="lab-insight-head">
+    <span class="lab-badge conf">{{ $i.confidence | default "medium" }} confidence</span>
+    {{ with $i.date }}<time datetime="{{ . }}">{{ (time.AsTime .).Format "Jan 2, 2006" }}</time>{{ end }}
+    {{ if $expired }}<span class="lab-badge past">past</span>{{ end }}
+  </header>
+  <h3 class="lab-insight-title">{{ $i.title }}</h3>
+  <p class="lab-insight-finding">{{ $i.finding }}</p>
+  {{ if not .compact }}
+    {{ with $i.detail }}<p class="lab-insight-detail">{{ . }}</p>{{ end }}
+    {{ with $i.evidence }}
+    <dl class="lab-evidence">
+      {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
+    </dl>
+    {{ end }}
+  {{ end }}
+  <footer class="lab-insight-foot">
+    {{ with $i.sections }}<span>From {{ range $n, $s := . }}{{ if $n }}, {{ end }}<a href="{{ $s }}">{{ with site.GetPage $s }}{{ .Title }}{{ else }}{{ $s }}{{ end }}</a>{{ end }}</span>{{ end }}
+    {{ if .compact }}<a class="lab-more" href="/insights/#{{ $i.id }}">Details &rarr;</a>
+    {{ else }}{{ with $i.narrative }}<a class="lab-more" href="{{ . }}">Read the narrative &rarr;</a>{{ end }}{{ end }}
+  </footer>
+</article>

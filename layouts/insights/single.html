@@ -1,0 +1,25 @@
+{{ define "main" }}
+{{- $here := .RelPermalink -}}
+{{- $related := slice -}}
+{{- with site.Data.hub -}}{{- with .insights -}}{{- with .insights -}}
+  {{- range . -}}{{- if eq .narrative $here -}}{{- $related = $related | append . -}}{{- end -}}{{- end -}}
+{{- end -}}{{- end -}}{{- end -}}
+<div class="page-wrap lab-page">
+  {{ partial "lab/tabs.html" . }}
+  <article class="single-post lab-narrative">
+    <p class="lab-kicker">Lab narrative</p>
+    <h1>{{ .Title }}</h1>
+    <div class="post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      {{ with .Params.author }} &middot; {{ . }}{{ end }}
+    </div>
+    <div class="content">{{ .Content }}</div>
+    {{ with $related }}
+    <section class="lab-section">
+      <h2 class="lab-section-title">Insights this explains</h2>
+      <div class="lab-insights">{{ range . }}{{ partial "lab/insight-card.html" (dict "i" . "compact" true) }}{{ end }}</div>
+    </section>
+    {{ end }}
+  </article>
+</div>
+{{ end }}
