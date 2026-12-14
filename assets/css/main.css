@@ -3962,3 +3962,103 @@ img {
   color: var(--gold);
 }
 .nav-dropdown .nav-overview { color: var(--white); font-weight: 600; }
+
+/* ===========================
+   SITE POLISH (December 2026): skip link, keyboard focus, search,
+   404 page, reduced motion.
+   =========================== */
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Hidden until a keyboard user tabs onto it, then it jumps past the menu */
+.skip-link {
+  position: absolute; left: 1rem; top: -3rem; z-index: 1000;
+  background: var(--pink); color: var(--black); font-weight: 700;
+  padding: 0.5rem 1rem; border-radius: var(--radius); text-decoration: none;
+  transition: top 0.15s;
+}
+.skip-link:focus { top: 0.75rem; color: var(--black); }
+main:focus { outline: none; }
+
+/* Clear focus ring for keyboard users only (mouse clicks stay clean) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+/* Escape closes an open menu even while its label keeps focus */
+.nav-group.nav-dismissed .nav-dropdown { display: none !important; }
+.nav-group.nav-dismissed .nav-arrow { transform: none !important; }
+
+.nav-links .nav-search a {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  border-color: rgba(212, 175, 55, 0.35);
+}
+.nav-links .nav-search a:hover { border-color: var(--gold); color: var(--gold-light); text-shadow: none; background: rgba(212, 175, 55, 0.08); }
+.nav-search span { font-size: 1.05em; line-height: 1; }
+
+/* ---- Search (/search/) ---- */
+.search-form input {
+  width: 100%; font: inherit; font-size: 1.15rem;
+  padding: 0.85rem 1.1rem; margin: 0.5rem 0 0.75rem;
+  background: var(--black-soft); color: var(--white);
+  border: 1px solid rgba(255, 45, 138, 0.35); border-radius: 999px;
+}
+.search-form input:focus { border-color: var(--pink); box-shadow: var(--shadow-pink); outline: none; }
+.search-form input::placeholder { color: var(--white-faint); }
+.search-status { color: var(--white-faint); font-size: 0.9rem; margin-bottom: 1rem; }
+.search-results { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.search-results li {
+  background: var(--black-card); border: 1px solid rgba(255, 45, 138, 0.12);
+  border-left: 3px solid var(--pink); border-radius: var(--radius);
+  padding: 0.75rem 1rem; transition: border-color 0.2s, box-shadow 0.2s;
+}
+.search-results li:hover { border-left-color: var(--gold); box-shadow: var(--shadow-pink); }
+.search-results a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; text-decoration: none; }
+.search-title { color: var(--white); font-weight: 700; font-size: 1.05rem; }
+.search-results a:hover .search-title { color: var(--pink-light); }
+.search-group {
+  font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--gold-light); border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 999px; padding: 0.05rem 0.5rem;
+}
+.search-results p { color: var(--white-dim); font-size: 0.88rem; margin: 0.3rem 0 0; }
+.search-results mark { background: rgba(255, 45, 138, 0.25); color: var(--white); border-radius: 2px; padding: 0 0.1em; }
+
+/* ---- 404 ---- */
+.lost-page { text-align: center; }
+.lost-page .lost-code {
+  font-family: 'Playfair Display', serif; font-style: italic; font-weight: 900;
+  font-size: 5rem; line-height: 1; color: var(--pink);
+  text-shadow: 0 0 30px var(--pink-glow), 3px 0 0 var(--acid-glow), -3px 0 0 var(--gold);
+}
+.lost-page .lost-lede { color: var(--white-dim); max-width: 34em; margin: 0.75rem auto 1.5rem; }
+.lost-page .search-form { max-width: 32rem; margin: 0 auto 1.75rem; }
+.lost-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; list-style: none; padding: 0; }
+.lost-links a {
+  display: inline-block; padding: 0.45rem 1rem; border-radius: 999px;
+  border: 1px solid rgba(255, 45, 138, 0.35); color: var(--white); text-decoration: none; font-weight: 600;
+}
+.lost-links a:hover { border-color: var(--pink); color: var(--pink-light); }
+
+@media (max-width: 768px) {
+  .nav-links .nav-search a { width: 100%; justify-content: flex-start; }
+}
+
+/* People who ask their device for less motion get no animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

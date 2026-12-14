@@ -1,0 +1,28 @@
+{{- /* Search index for /search/ (layouts/page/search.html). One entry per
+     published page and section, with the collection it sits in from the
+     main menu. Drafts are never built, so they never show up here. */ -}}
+{{- $groups := dict -}}
+{{- range site.Menus.main -}}
+  {{- $g := .Name -}}
+  {{- range .Children -}}{{- $groups = merge $groups (dict .URL $g) -}}{{- end -}}
+  {{- with .Params.page -}}{{- $groups = merge $groups (dict . $g) -}}{{- end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range site.Pages -}}
+  {{- if and (in (slice "page" "section") .Kind) .RelPermalink (not .Params.noindex) -}}
+    {{- $url := .RelPermalink -}}
+    {{- $sec := printf "/%s/" .Section -}}
+    {{- $group := index $groups $url | default (index $groups $sec) | default "" -}}
+    {{- $text := .Plain | replaceRE `\s+` " " | truncate 1200 "" -}}
+    {{- $date := "" -}}{{- if not .Date.IsZero -}}{{- $date = .Date.Format "2006-01-02" -}}{{- end -}}
+    {{- $out = $out | append (dict
+        "t" .Title
+        "u" $url
+        "d" (.Description | default "")
+        "g" $group
+        "k" (delimit (.Params.tags | default slice) ", ")
+        "x" $text
+        "dt" $date) -}}
+  {{- end -}}
+{{- end -}}
+{{- $out | jsonify -}}

@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{/* GitHub Pages serves this for any address that doesn't exist. */}}
+<div class="page-wrap">
+  <div class="curated-page lost-page">
+    <p class="lost-code">404</p>
+    <h1>This row hasn't been planted</h1>
+    <p class="lost-lede">The page you were after isn't here. It may have moved when the menu was reorganized. Search for it, or start from one of the collections.</p>
+    <form class="search-form" role="search" action="/search/" method="get">
+      <label for="lost-q" class="visually-hidden">Search the site</label>
+      <input id="lost-q" name="q" type="search" placeholder="Search the site&hellip;">
+    </form>
+    <ul class="lost-links">
+      <li><a href="/">Home</a></li>
+      {{ range site.Menus.main }}{{ if and .HasChildren .Params.page }}
+      <li><a href="{{ .Params.page }}">{{ .Name }}</a></li>
+      {{ end }}{{ end }}
+    </ul>
+  </div>
+</div>
+{{ end }}
