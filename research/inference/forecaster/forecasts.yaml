@@ -1,0 +1,139 @@
+# Close forecasts for lots that were open when the forecaster ran.
+# Graded by scripts/inference/report_card.py once they close.
+made_at: '2026-12-14T07:27:54.241777+00:00'
+forecasts:
+- platform: musick
+  lot_id: 544556
+  title: 2013 US Mint Uncirculated Coin Set Philadelphia – 14 Coins, Presidential Dollars, ATB Quarters
+  category: Jewelry & Valuables
+  current_bid: 21.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 32
+  basis: cat+hours (75 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544557
+  title: 'Lot #4010: 1972-S Eisenhower Silver Dollar, MS69, 40% Silver, San Francisco Mint'
+  category: Jewelry & Valuables
+  current_bid: 21.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 32
+  basis: cat+hours (75 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544560
+  title: 2007 US Mint Denver Uncirculated Coin Set - 14 Coins w/Presidential Dollars & COA
+  category: Jewelry & Valuables
+  current_bid: 22.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 33
+  basis: cat+hours (75 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544567
+  title: 'Lot #4024: 2017 United States Mint Uncirculated 10 Coin Set Philadelphia Original Packaging
+    COA'
+  category: Jewelry & Valuables
+  current_bid: 22.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 33
+  basis: cat+hours (75 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544547
+  title: 'Lot #4002: Norinco NHM 91 7.62x39mm Semi-Auto Rifle, China, Thumbhole Stock, Serial 9203105,
+    CSI Import (No Magazine)'
+  category: Firearms
+  current_bid: 180.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 202
+  basis: hours+bid (49 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544545
+  title: 'Lot #4000: 1938 Izhevsk Mosin-Nagant M91/30 Rifle 7.62x54R, Scope, Sling, Bayonet, Case, Serial:
+    П02016'
+  category: Firearms
+  current_bid: 270.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 321
+  basis: hours (744 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544548
+  title: 'Lot #4003: Smith & Wesson Model 28 ''Highway Patrolman'' .357 Magnum Revolver, 6" Barrel, Serial
+    S194228'
+  category: Firearms
+  current_bid: 600.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 712
+  basis: hours (744 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544523
+  title: 'Lot #403: 2017 VOLKSWAGEN PASSAT - TINTED WINDOWS!'
+  category: Vehicles
+  current_bid: 950.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 1231
+  basis: cat+hours (25 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544544
+  title: 'Lot #499: Christensen Arms Model 14 Bolt-Action Rifle, .300 PRC, 26" Carbon Fiber Barrel, Magpul
+    Chassis, UTG Bipod'
+  category: Firearms
+  current_bid: 1050.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 1247
+  basis: hours (744 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544524
+  title: 'Lot #404: 2015 FORD EDGE TITANIUM - DUAL-EXHAUST OUTLETS!'
+  category: Vehicles
+  current_bid: 1550.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 2009
+  basis: cat+hours (25 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544525
+  title: 'Lot #405: 2015 SUBARU LEGACY - TINTED WINDOWS!'
+  category: Vehicles
+  current_bid: 2050.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:01+00:00'
+  forecast: 2657
+  basis: cat+hours (25 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544521
+  title: 'Lot #401: 2020 FORD FUSION -96K MILES!'
+  category: Vehicles
+  current_bid: 3200.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:01+00:00'
+  forecast: 4148
+  basis: cat+hours (25 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
+- platform: musick
+  lot_id: 544522
+  title: 'Lot #402: 2019 HONDA ACCORD - 92K MILES! REARVIEW CAMERA!'
+  category: Vehicles
+  current_bid: 8000.0
+  hours_left: 12.5
+  ends_at: '2026-12-14T20:00:00+00:00'
+  forecast: 10370
+  basis: cat+hours (25 past lots)
+  made_at: '2026-12-14T07:27:54.241777+00:00'
