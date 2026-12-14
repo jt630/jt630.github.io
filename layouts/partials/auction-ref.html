@@ -5,8 +5,8 @@
      lot has no usable reference).
 
      Reference price, best source first:
-       1. estimated_value_mid (eBay sold comps or AI estimate - set by
-          scripts/auction_value.py)
+       1. estimated_value_mid (eBay sold comps, AI estimate, or past
+          Musick closes - set by scripts/auction_value.py)
        2. comp_median of past Musick closes, only when comp_n >= 3. This is
           what a comparable lot has sold for HERE, so it is a weaker
           resale signal than eBay - a lead, not a verdict.
@@ -15,7 +15,9 @@
 {{ $lot := . }}
 {{ $ref := 0 }}{{ $src := "" }}
 {{ if $lot.estimated_value_mid }}
-  {{ $ref = $lot.estimated_value_mid }}{{ $src = cond (eq $lot.value_source "ebay") "eBay sold" "AI est." }}
+  {{ $ref = $lot.estimated_value_mid }}
+  {{ $src = "AI est." }}
+  {{ if eq $lot.value_source "ebay" }}{{ $src = "eBay sold" }}{{ else if eq $lot.value_source "closes" }}{{ $src = printf "%d past closes" (int $lot.comp_n) }}{{ end }}
 {{ else if and $lot.comp_median (ge (int $lot.comp_n) 3) }}
   {{ $ref = $lot.comp_median }}{{ $src = printf "%d past closes" (int $lot.comp_n) }}
 {{ end }}

@@ -976,6 +976,12 @@ session.
 - [ ] Re-check the calibration table. If history-based estimates beat eBay
       for a category, say so in the doc and consider dropping eBay there.
 
+> Dec 2026: a smaller first step shipped. `auction_value.py` prices a lot
+> from `comp_baseline.py`'s past closes only as a **last resort** after eBay
+> and AI (`value_source: "closes"`, flagged only in its last 24h), because
+> neither of those had produced a single estimate since at least Oct 17.
+> Moving history ahead of eBay, as planned above, is still open.
+
 ---
 
 ### Session F: Wider auction net (Phase 2, part 1)

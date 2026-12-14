@@ -683,6 +683,16 @@ transactions?" Yes, and it's the primary source now, not just a Claude guess:
    estimate as before, with `value_source: "ai"`. Every lot also carries
    `ebay_n` / `ebay_median` regardless of which source won, so the page can
    show "found N comps, didn't use them" transparently.
+4. **Last resort, past Musick closes (Dec 2026):** when neither eBay nor
+   Claude gives a number (as on every run from at least Oct 17 to Dec 14,
+   2026, when no lot got an estimate), a Musick lot with `CLOSES_MIN_COMPS`
+   (3) or more comparable past closes from `scripts/comp_baseline.py` is
+   priced from them: `comp_low`/`comp_high` (25th/75th percentile closes)
+   become low/high and `comp_median` becomes mid, with `value_source:
+   "closes"`. Those are final hammer prices, so a bid early in an auction
+   always looks cheap next to them: a closes-priced lot only matures (and
+   can be flagged) in its last `CLOSING_SOON_HOURS`, never on bid count.
+   The page labels it "N past closes" and sorts it after eBay and AI.
 
 `deal_score` is `estimated_value_mid − current_bid` either way; a lot is
 `flagged` when that gap is ≥30% of the estimated value and the estimate is at

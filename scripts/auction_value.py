@@ -29,7 +29,14 @@ comp stats become the lot's estimated_value_low/high/mid directly and
 writes the note (so it can flag "as-is"/condition caveats a raw median
 can't know about), it just doesn't get to override the number. When comps
 are too thin or eBay is unreachable, this falls back to Claude's own
-text-only estimate as before, with `value_source` "ai". Either way this is
+text-only estimate as before, with `value_source` "ai". When neither gives
+a number, a Musick lot with enough comparable past closes at the same
+house (comp_* fields, written just before this by scripts/comp_baseline.py)
+is priced from those: the 25th-75th percentile closes become low/high, the
+median close becomes mid, and `value_source` is "closes". That compares
+the live bid with what similar lots actually hammered for here, so a
+closes-priced lot is only flagged as a deal inside its last 24 hours, when
+the bid has little room left to climb. Either way this is
 a rough band, not an appraisal - it's meant to surface lots worth a second
 look, not to be bid against blindly.
 
@@ -65,6 +72,7 @@ BATCH_SIZE = 12
 FLAG_THRESHOLD = 0.30   # flag lots where est. value beats current bid by 30%+
 FLAG_MIN_VALUE = 20     # ...and the estimate is at least worth $20, to skip noise
 EBAY_MIN_COMPS = 3      # need at least this many sold comps to trust them over Claude
+CLOSES_MIN_COMPS = 3    # past Musick closes needed before they price a lot on their own
 EBAY_SLEEP = 1.5        # politeness delay between eBay lookups
 # A brand-new lot at its opening price with nobody bidding yet isn't a
 # "deal" just because current_bid is still low - it hasn't had a real
@@ -181,8 +189,13 @@ def _lot_is_matured(lot):
     pressure is itself doing the job real bidding would have. No end-time
     data (a non-Musick platform, or a Musick lot whose detail-page render
     failed) falls back to bid count alone rather than blocking every such
-    lot outright."""
-    if (lot.get("num_bids") or 0) >= MIN_BIDS_TO_TRUST:
+    lot outright.
+
+    A lot priced only from past closes ("closes") compares the live bid with
+    final hammer prices, so bids alone don't mature it: early in an auction
+    every bid looks cheap next to a close. Only the last CLOSING_SOON_HOURS
+    count for those."""
+    if lot.get("value_source") != "closes" and (lot.get("num_bids") or 0) >= MIN_BIDS_TO_TRUST:
         return True
     ends_at = lot.get("auction_ends_at")
     if not ends_at:
@@ -193,6 +206,14 @@ def _lot_is_matured(lot):
         return False
     hours_left = (ends - datetime.now(timezone.utc)).total_seconds() / 3600
     return 0 < hours_left <= CLOSING_SOON_HOURS
+
+
+def _closes_usable(lot):
+    """Enough comparable past closes, with a full low/median/high band."""
+    if (lot.get("comp_n") or 0) < CLOSES_MIN_COMPS:
+        return False
+    return all(isinstance(lot.get(k), (int, float)) and lot.get(k) > 0
+               for k in ("comp_low", "comp_high", "comp_median"))
 
 
 def apply_estimate(lot, r):
@@ -218,6 +239,11 @@ def apply_estimate(lot, r):
             else None
         )
         lot["value_source"] = "ai" if mid is not None else None
+        if mid is None and _closes_usable(lot):
+            # Neither eBay nor Claude priced it: fall back to what comparable
+            # lots actually closed for at this house (comp_baseline.py).
+            low, high, mid = lot["comp_low"], lot["comp_high"], lot["comp_median"]
+            lot["value_source"] = "closes"
 
     lot["estimated_value_low"] = low
     lot["estimated_value_high"] = high
