@@ -1,0 +1,50 @@
+name: Hub checks
+
+# Runs on every pull request: the Python tests under scripts/tests and a
+# full Hugo build. A bad Data Hub registry entry, a broken data path or a
+# template error fails here instead of in the deploy after merge.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: "0.139.0"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Python tests
+        run: python3 -m unittest discover scripts/tests
+
+      - name: Install Hugo
+        run: |
+          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i ${{ runner.temp }}/hugo.deb
+
+      - name: Sync coaster profile data
+        run: |
+          mkdir -p data/coasters
+          cp coaster-data/profiles/jay.json data/coasters/jay.json
+          cp coaster-data/profiles/kay.json data/coasters/kay.json
+
+      - name: Build with Hugo
+        run: |
+          echo 'fred: ""' > data/keys.yaml
+          hugo --minify

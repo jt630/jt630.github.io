@@ -110,6 +110,13 @@ that downstream tools pull from.
   A bad data path, section URL, connection id or join key fails the build
   (`errorf`). A file that's a map of lists (listings per model) uses
   `records: "*"` + `group_field`, so its listings are counted, not its keys.
+  A map of maps (one per week) uses the same setting, one record per map.
+- The page also shows each dataset's fields with their type and how often
+  they're filled (scanned over the first 500 records), a 3-record preview,
+  an "empty" badge, and a search box. The manifest carries `schema` and a
+  content `hash` per dataset, so a downstream tool can skip unchanged ones.
+- `.github/workflows/hub-checks.yml` runs the Python tests and a Hugo build
+  on every pull request, so a bad registry entry fails before it merges.
 - Freshness: a dataset's own `stamp`, else its file's last commit from
   `data/hub_freshness.json`, which `scripts/data_hub_freshness.py` writes in
   the deploy (gitignored; needs full history, so a local shallow clone shows

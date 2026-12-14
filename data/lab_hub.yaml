@@ -18,7 +18,10 @@
 #                records. Omit when the file itself is the list. "*" means
 #                the file is a map of lists (one list per model, say): every
 #                list is counted as records, and group_field names the
-#                column that carries each list's key.
+#                column that carries each list's key. If the file has no
+#                lists at all, each map value is one record instead (one
+#                map per week, say). Lists win: a stray map beside lists
+#                (car_listings' cpo) is not a record.
 #   group_field  with records: "*" — the field name a key becomes when the
 #                lists are flattened into one table (e.g. model)
 #   stamp        optional: key inside the file that holds its own
@@ -311,6 +314,103 @@ datasets:
     records: groups
     refreshed_by: "by hand"
     description: "The skill groups the robot's organs are organised into."
+    export: true
+
+  # ── Added Dec 2026: the rest of the public data ───────────────────────
+  - id: car-picks
+    title: "Car Hunt shortlist"
+    section: "/cars/"
+    group: Make
+    data: [car_picks]
+    records: "*"
+    group_field: model
+    stamp: updated
+    refreshed_by: "by hand"
+    description: "The hand-picked shortlist per model, with a headline and the picks."
+    export: true
+  - id: forester-features
+    title: "Forester hidden features"
+    section: "/forester/"
+    group: Make
+    data: [forester_hidden_features]
+    records: features
+    refreshed_by: "by hand"
+    description: "Hidden features of the 2019 Forester, each with a confidence note."
+    export: true
+  - id: dinger-picks
+    title: "Dinger Palooza weekly picks"
+    section: "/dinger-palooza/"
+    group: Play
+    data: [dinger_palooza, picks]
+    records: "*"
+    group_field: week
+    refreshed_by: "by hand, one file per week"
+    description: "Each member's picks by week. Weeks 1 to 3 and 9 are saved; weeks 4 to 8 never were."
+    export: true
+  - id: dinger-results
+    title: "Dinger Palooza weekly results"
+    section: "/dinger-palooza/"
+    group: Play
+    data: [dinger_palooza, results]
+    records: "*"
+    group_field: week
+    refreshed_by: "dinger-palooza-results.yml (daily)"
+    description: "Home runs and points per member and pick, by week. Same weeks as the picks."
+    export: true
+  - id: coasters-era-kay
+    title: "Kay's coasters by era"
+    section: "/coasters/analysis/era-kay/"
+    group: Play
+    data: [coasters, analysis, era-kay]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Credits by decade, oldest and newest rides."
+    export: true
+  - id: coasters-heights-kay
+    title: "Kay's coasters by height"
+    section: "/coasters/analysis/heights-kay/"
+    group: Play
+    data: [coasters, analysis, heights-kay]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Credits by height tier, tallest and shortest."
+    export: true
+  - id: coasters-manufacturer-kay
+    title: "Kay's coasters by manufacturer"
+    section: "/coasters/analysis/manufacturer-kay/"
+    group: Play
+    data: [coasters, analysis, manufacturer-kay]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Credits and ratings by manufacturer."
+    export: true
+  - id: coasters-rare-kay
+    title: "Kay's rare credits"
+    section: "/coasters/analysis/rare-credits-kay/"
+    group: Play
+    data: [coasters, analysis, rare-credits-kay]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Ghost credits, one-of-a-kind rides and counting quirks."
+    export: true
+  - id: coasters-type-kay
+    title: "Kay's coasters by type"
+    section: "/coasters/analysis/type-kay/"
+    group: Play
+    data: [coasters, analysis, type-kay]
+    stamp: generated_at
+    refreshed_by: "coaster analysis (generated outside this repo)"
+    description: "Wood vs steel, launch vs lift, and design types."
+    export: true
+  - id: beer-sheet-snapshots
+    title: "Beer Sheet draft snapshots"
+    section: "/insights/snapshots/"
+    group: Operations
+    data: [beer_sheet, snapshots]
+    records: "*"
+    group_field: snapshot
+    refreshed_by: "scripts/beer_sheet/main.py (frozen before the draft)"
+    description: "The board's settings and tier summary frozen before and at the 2026 draft."
     export: true
 
   # ── Kept private: listed for completeness, never published ────────────

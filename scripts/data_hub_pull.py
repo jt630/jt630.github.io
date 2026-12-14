@@ -48,18 +48,21 @@ def records_of(data, records_key: str, group_field: str = ""):
 
     records_key "*" means the dataset is a map of lists (one per model, say):
     the lists are joined into one, each record gaining a group_field column
-    that holds the key it sat under.
+    that holds the key it sat under. A map with no lists at all (one map per
+    week, say) uses each map value as one record instead. Same rule as the
+    hub page.
     """
     if records_key == "*":
         if not isinstance(data, dict):
             return None
+        col = group_field or "group"
+        has_lists = any(isinstance(v, list) for v in data.values())
         flat = []
         for key, value in data.items():
-            if isinstance(value, list):
-                for rec in value:
-                    if not isinstance(rec, dict):
-                        return None
-                    flat.append({group_field or "group": key, **rec})
+            if has_lists and isinstance(value, list):
+                flat.extend({col: key, **rec} for rec in value if isinstance(rec, dict))
+            elif not has_lists and isinstance(value, dict):
+                flat.append({col: key, **value})
         return flat or None
     if records_key:
         data = data.get(records_key) if isinstance(data, dict) else None

@@ -32,14 +32,26 @@ def load_registry():
         return yaml.safe_load(fh)
 
 
+DATA_EXTS = (".yaml", ".yml", ".json")
+
+
+def _load(f):
+    with open(f, encoding="utf-8") as fh:
+        return json.load(fh) if f.suffix == ".json" else yaml.safe_load(fh)
+
+
 def resolve(path_parts):
-    """Load the data file a registry `data:` path points at, like site.Data does."""
+    """Load what a registry `data:` path points at, like site.Data does:
+    a file, or a folder of files as a map keyed by file name."""
     base = DATA.joinpath(*path_parts[:-1])
-    for ext in (".yaml", ".yml", ".json", ".toml"):
+    for ext in DATA_EXTS:
         f = base / (path_parts[-1] + ext)
         if f.exists():
-            with open(f, encoding="utf-8") as fh:
-                return json.load(fh) if ext == ".json" else yaml.safe_load(fh)
+            return _load(f)
+    folder = base / path_parts[-1]
+    if folder.is_dir():
+        files = sorted(f for f in folder.iterdir() if f.suffix in DATA_EXTS)
+        return {f.stem: _load(f) for f in files} or None
     return None
 
 
@@ -60,7 +72,8 @@ class RegistryTests(unittest.TestCase):
                 if ds.get("records") == "*":
                     self.assertIsInstance(data, dict)
                     self.assertTrue(ds.get("group_field"), "records: \"*\" needs a group_field")
-                    self.assertTrue(any(isinstance(v, list) for v in data.values()), "no lists to flatten")
+                    self.assertTrue(any(isinstance(v, (list, dict)) for v in data.values()),
+                                    "no lists or maps to flatten")
                 elif ds.get("records"):
                     self.assertIsInstance(data, dict)
                     self.assertIn(ds["records"], data)
@@ -146,6 +159,29 @@ class FlattenTests(unittest.TestCase):
         self.assertEqual(len(recs), 3)
         self.assertEqual({r["model"] for r in recs}, {"rav4", "forester"})
         self.assertIsNone(data_hub_pull.records_of({"generated": "x"}, "*", "model"))
+
+    def test_map_of_maps_uses_each_map_as_a_record(self):
+        # Dinger weeks: one map per week, no lists at the top.
+        data = {"week_01": {"status": "final", "members": []},
+                "week_02": {"status": "partial", "members": []}}
+        recs = data_hub_pull.records_of(data, "*", "week")
+        self.assertEqual([r["week"] for r in recs], ["week_01", "week_02"])
+        self.assertEqual(recs[1]["status"], "partial")
+
+    def test_lists_win_over_stray_maps(self):
+        # car_listings has a cpo map beside the model lists; it is not a listing.
+        data = {"cpo": {"fourrunner": [1]}, "rav4": [{"price": 1}]}
+        recs = data_hub_pull.records_of(data, "*", "model")
+        self.assertEqual(recs, [{"model": "rav4", "price": 1}])
+
+    def test_every_star_dataset_flattens(self):
+        reg = load_registry()
+        for ds in reg["datasets"]:
+            if ds.get("export") and ds.get("records") == "*":
+                with self.subTest(ds["id"]):
+                    recs = data_hub_pull.records_of(resolve(ds["data"]), "*", ds["group_field"])
+                    self.assertTrue(recs, "no records found")
+                    self.assertTrue(all(ds["group_field"] in r for r in recs))
 
     def test_car_listings_count_listings_not_keys(self):
         reg = load_registry()
