@@ -1,0 +1,100 @@
+{{ define "main" }}
+{{/* Site search. Reads /index.json (layouts/index.json), searches in the
+     browser, and keeps the query in the address (?q=) so a search can be
+     shared or bookmarked. Works with no server and no outside service. */}}
+<div class="page-wrap">
+  <div class="curated-page search-page">
+    <h1>{{ .Title }}</h1>
+    <form class="search-form" role="search" action="{{ .RelPermalink }}" method="get">
+      <label for="search-q" class="visually-hidden">Search the site</label>
+      <input id="search-q" name="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Try huckleberries, Forester, coasters&hellip;" autofocus>
+    </form>
+    <p class="search-status" id="search-status" aria-live="polite">Type to search every page on the site.</p>
+    <ol class="search-results" id="search-results"></ol>
+    <noscript><p class="search-status">Search needs JavaScript. The <a href="/">homepage</a> and the menu list every section.</p></noscript>
+  </div>
+</div>
+<script>
+(function() {
+  var input = document.getElementById('search-q');
+  var status = document.getElementById('search-status');
+  var list = document.getElementById('search-results');
+  var index = null, pending = null;
+
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+
+  function load() {
+    if (index) return Promise.resolve(index);
+    if (pending) return pending;
+    pending = fetch('/index.json').then(function(r) { return r.json(); }).then(function(rows) {
+      index = rows.map(function(p) {
+        return { p: p, t: norm(p.t), d: norm(p.d), k: norm(p.k), x: norm(p.x), g: norm(p.g) };
+      });
+      return index;
+    });
+    return pending;
+  }
+
+  // Every word must appear somewhere; title hits count most, then tags and
+  // description, then body text. Whole-word title matches get a bonus.
+  function score(row, words) {
+    var total = 0;
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i], s = 0;
+      if (row.t.indexOf(w) > -1) s += 10 + (new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b').test(row.t) ? 5 : 0);
+      if (row.k.indexOf(w) > -1) s += 6;
+      if (row.g.indexOf(w) > -1) s += 4;
+      if (row.d.indexOf(w) > -1) s += 4;
+      if (row.x.indexOf(w) > -1) s += 1;
+      if (!s) return 0;
+      total += s;
+    }
+    return total;
+  }
+
+  function snippet(row, words) {
+    var text = row.p.x || '';
+    var low = norm(text), at = -1;
+    for (var i = 0; i < words.length && at < 0; i++) at = low.indexOf(words[i]);
+    if (at < 0) return esc(row.p.d || text.slice(0, 160));
+    var start = Math.max(0, at - 60), end = Math.min(text.length, at + 120);
+    var out = esc(text.slice(start, end));
+    words.forEach(function(w) {
+      out = out.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>');
+    });
+    return (start ? '&hellip;' : '') + out + (end < text.length ? '&hellip;' : '');
+  }
+
+  function run() {
+    var q = input.value.trim();
+    var url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    if (!q) { list.innerHTML = ''; status.textContent = 'Type to search every page on the site.'; return; }
+    var words = norm(q).split(/\s+/).filter(Boolean);
+    load().then(function(rows) {
+      if (input.value.trim() !== q) return;
+      var hits = rows.map(function(r) { return { r: r, s: score(r, words) }; })
+        .filter(function(h) { return h.s > 0; })
+        .sort(function(a, b) { return b.s - a.s || (b.r.p.dt || '').localeCompare(a.r.p.dt || ''); })
+        .slice(0, 40);
+      status.textContent = hits.length ? hits.length + (hits.length === 40 ? '+' : '') + ' result' + (hits.length === 1 ? '' : 's') + ' for “' + q + '”' : 'Nothing matches “' + q + '” yet. Try a shorter word.';
+      list.innerHTML = hits.map(function(h) {
+        var p = h.r.p;
+        return '<li><a href="' + esc(p.u) + '"><span class="search-title">' + esc(p.t) + '</span>' +
+          (p.g ? '<span class="search-group">' + esc(p.g) + '</span>' : '') + '</a>' +
+          '<p>' + snippet(h.r, words) + '</p></li>';
+      }).join('');
+    }).catch(function() { status.textContent = 'Search could not load just now. Try reloading the page.'; });
+  }
+
+  var timer;
+  input.addEventListener('input', function() { clearTimeout(timer); timer = setTimeout(run, 120); });
+  input.form.addEventListener('submit', function(e) { e.preventDefault(); run(); });
+  var start = new URL(location.href).searchParams.get('q');
+  if (start) { input.value = start; run(); } else { load(); }
+})();
+</script>
+{{ end }}

@@ -4,13 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ if .Params.tabTitle }}{{ .Params.tabTitle }}{{ else if .IsHome }}{{ with .Site.Params.tabTitle }}{{ . }}{{ else }}{{ .Site.Title }}{{ end }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
+  {{- $desc := .Description -}}
+  {{- if and (not $desc) (eq .Kind "term") }}{{ $desc = printf "Everything on Almond Farm tagged %s." (.Title | lower) }}{{ end -}}
+  {{- if and (not $desc) (eq .Kind "taxonomy") }}{{ $desc = "Every topic on Almond Farm, from almonds to wildfire." }}{{ end -}}
+  {{- $desc = $desc | default .Site.Params.description }}
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  {{/* Link previews in texts, Slack and social apps */}}
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  {{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+  <meta name="twitter:card" content="summary">
+  {{ with .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
   {{ $css := resources.Get "css/main.css" }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="/index.xml">
   {{ block "head-extra" . }}{{ end }}
 </head>
 <body{{ if site.Params.retro }} class="retro"{{ end }}>
+  <a class="skip-link" href="#main">Skip to content</a>
   {{ if site.Params.retro }}
   <div class="ie-warning" id="ie-warning" style="display:none">
     ⚠️ WARNING: This site is optimized for <strong>Internet Explorer 6.0</strong>. Your browser may not display this page correctly.
@@ -25,23 +42,70 @@
     </marquee>
   </div>
   {{ end }}
-  <main>
+  <main id="main" tabindex="-1">
     {{ partial "hub-backlink.html" . }}
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
   <script>
-    document.querySelector('.nav-toggle')?.addEventListener('click', function() {
-      document.querySelector('.nav-links').classList.toggle('open');
-    });
-
-    // Mobile nav group expand/collapse
-    document.querySelectorAll('.nav-group-label').forEach(function(label) {
-      label.addEventListener('click', function() {
-        var group = this.closest('.nav-group');
-        if (group) group.classList.toggle('expanded');
+    (function() {
+      var toggle = document.querySelector('.nav-toggle');
+      var links = document.querySelector('.nav-links');
+      toggle?.addEventListener('click', function() {
+        var open = links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
-    });
+
+      // Menu groups: click or tap (mobile), Enter or Space (keyboard),
+      // Escape closes. aria-expanded tells screen readers which is open.
+      var labels = document.querySelectorAll('.nav-group-label');
+      function setGroup(label, open) {
+        var group = label.closest('.nav-group');
+        if (!group) return;
+        group.classList.toggle('expanded', open);
+        if (open) group.classList.remove('nav-dismissed');
+        label.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      document.querySelectorAll('.nav-group').forEach(function(group) {
+        group.addEventListener('focusout', function(e) {
+          if (!group.contains(e.relatedTarget)) group.classList.remove('nav-dismissed');
+        });
+        group.addEventListener('mouseleave', function() { group.classList.remove('nav-dismissed'); });
+      });
+      labels.forEach(function(label) {
+        label.addEventListener('click', function() {
+          setGroup(label, !label.closest('.nav-group').classList.contains('expanded'));
+        });
+        label.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            var open = !label.closest('.nav-group').classList.contains('expanded');
+            setGroup(label, open);
+            if (open) label.closest('.nav-group').querySelector('.nav-dropdown a')?.focus();
+          }
+        });
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+          var inGroup = document.activeElement && document.activeElement.closest('.nav-group');
+          labels.forEach(function(l) { setGroup(l, false); });
+          if (inGroup) {
+            // Keep focus on the label but hide the dropdown until focus
+            // leaves the group or the label is opened again.
+            inGroup.classList.add('nav-dismissed');
+            inGroup.querySelector('.nav-group-label').focus();
+          }
+        }
+        // Press / anywhere outside a text box to jump to search.
+        var t = e.target;
+        if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey &&
+            !(t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) {
+          var box = document.getElementById('search-q');
+          e.preventDefault();
+          if (box) box.focus(); else location.href = '/search/';
+        }
+      });
+    })();
 
 {{- if site.Params.retro }}
     // IE6 warning — show if not IE

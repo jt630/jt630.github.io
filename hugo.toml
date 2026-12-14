@@ -346,6 +346,10 @@ title = "Almond Farm"
       blurb = "Hidden health–environment links"
       tone = "blue"
 
+# Home also writes /index.json, the search index that /search/ reads.
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [taxonomies]
   tag = "tags"
 

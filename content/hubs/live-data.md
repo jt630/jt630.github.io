@@ -1,6 +1,6 @@
 ---
 title: "Live Data"
-description: "Every auto-updating dashboard and tracker on the site, in one place — cuts across the Play, Garage and Dashboards menu groups."
+description: "Every auto-updating dashboard and tracker on the site, in one place — cuts across the Make, Play and Operations collections."
 members:
   - path: "/markets/"
     note: "Macro dashboard."

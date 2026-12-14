@@ -45,7 +45,7 @@ SPEC_DOCS = [
 # Connections strip, not the nav; about is reachable via the footer
 # contributor links) — so a missing menu entry there isn't drift and
 # shouldn't be flagged as an orphan.
-NON_MENU_SECTIONS = {"hubs", "about"}
+NON_MENU_SECTIONS = {"hubs", "about", "search"}  # search: linked from the nav, not a menu leaf
 
 
 def load_collection_pages():
