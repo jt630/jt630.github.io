@@ -2,6 +2,8 @@ public/
 resources/_gen/
 .hugo_build.lock
 data/keys.yaml
+# Written by scripts/data_hub_freshness.py during the deploy
+data/hub_freshness.json
 
 # Python
 __pycache__/

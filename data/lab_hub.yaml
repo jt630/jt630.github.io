@@ -15,9 +15,26 @@
 #   data         path under data/, one list item per directory level,
 #                without the file extension. A missing path fails the build.
 #   records      optional: key inside the file that holds the main list of
-#                records. Omit when the file itself is the list.
+#                records. Omit when the file itself is the list. "*" means
+#                the file is a map of lists (one list per model, say): every
+#                list is counted as records, and group_field names the
+#                column that carries each list's key.
+#   group_field  with records: "*" — the field name a key becomes when the
+#                lists are flattened into one table (e.g. model)
 #   stamp        optional: key inside the file that holds its own
 #                "last generated" timestamp
+#   cadence      optional: hours expected between updates, for files a
+#                workflow refreshes on a schedule. Fresh within 1.5x, late
+#                within 3x, stale after that (same rule as Lab Insights
+#                monitoring). Leave out for files updated by hand or by a
+#                script someone runs.
+#   tracked      optional: repo path whose last commit dates the file when
+#                it has no stamp (default: the data file itself). Use it when
+#                the deploy copies the file in from elsewhere.
+#   join_keys    optional: fields that identify the same thing in another
+#                dataset (an RCDB id, a FIPS code). The page matches datasets
+#                on these only, never on any field that happens to share a
+#                name.
 #   refreshed_by how the file gets updated (workflow, script, or by hand)
 #   description  one line — what's in it
 #   export       true = published as JSON. false = listed here so the
@@ -40,6 +57,7 @@ datasets:
     stamp: generated
     refreshed_by: "auction-monitor.yml (daily)"
     description: "Live Boise-metro auction lots that passed the keep-bar, with bids and valuations."
+    cadence: 24
     export: true
   - id: auction-watchlist
     title: "Auction watchlist"
@@ -54,6 +72,8 @@ datasets:
     section: "/cars/"
     group: Make
     data: [car_listings]
+    records: "*"
+    group_field: model
     stamp: generated
     refreshed_by: "scripts/car_finder.py"
     description: "Used SUV listings by model (Forester, RAV4, 4Runner, Passport)."
@@ -73,6 +93,8 @@ datasets:
     section: "/garage/"
     group: Make
     data: [garage_listings]
+    records: "*"
+    group_field: model
     stamp: generated
     refreshed_by: "scripts/garage_finder.py"
     description: "Project-vehicle listings (classic 4Runner, Toyota truck, Cherokee XJ)."
@@ -123,6 +145,8 @@ datasets:
     records: credits
     refreshed_by: "scripts/sync-coasters.ps1"
     description: "Every coaster ridden, keyed by RCDB id, with ratings."
+    tracked: coaster-data
+    join_keys: [coasterRcdbId]
     export: true
   - id: coasters-jay
     title: "Coaster credits (Jay)"
@@ -132,6 +156,8 @@ datasets:
     records: credits
     refreshed_by: "scripts/sync-coasters.ps1"
     description: "Every coaster ridden, keyed by RCDB id, with ratings."
+    tracked: coaster-data
+    join_keys: [coasterRcdbId]
     export: true
   - id: coasters-cross-profile
     title: "Coaster cross-profile analysis"
@@ -151,6 +177,7 @@ datasets:
     stamp: generated_at
     refreshed_by: "dinger-palooza.yml (Sundays)"
     description: "This week's ranked home-run picks with schedule, pitcher and weather scores."
+    cadence: 168
     export: true
   - id: dinger-standings
     title: "Dinger Palooza standings"
@@ -161,6 +188,7 @@ datasets:
     stamp: last_updated
     refreshed_by: "dinger-palooza-results.yml (daily)"
     description: "League standings with weekly points per member."
+    cadence: 24
     export: true
   - id: beer-sheet-board
     title: "Beer Sheet board"
@@ -301,8 +329,9 @@ datasets:
 
 # Hand-picked connections between datasets: what joins them and what the
 # join could tell you. Both ids must be exported datasets above, or the
-# build fails. The page also computes shared field names automatically;
-# these are the ones worth a sentence.
+# build fails. The page adds matches on declared join_keys only; field
+# names that merely coincide (a cocktail "category", an NFL "team") are
+# never counted as connections.
 connections:
   - from: seasons
     to: recipe-staples

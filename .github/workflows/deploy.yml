@@ -33,6 +33,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           submodules: true
+          # Full commit history (without old file contents) so the Data Hub
+          # can date files by their last commit. See scripts/data_hub_freshness.py.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Setup Pages
         id: pages
@@ -48,11 +52,21 @@ jobs:
           cp coaster-data/profiles/jay.json data/coasters/jay.json
           cp coaster-data/profiles/kay.json data/coasters/kay.json
 
+      - name: Date Data Hub files by last commit
+        # Writes data/hub_freshness.json for /data-hub/. A failure here only
+        # leaves unstamped datasets undated, so it never blocks the deploy.
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 scripts/data_hub_freshness.py
+
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
-        run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        # baseURL comes from hugo.toml (https://almondfarm.us/). Pages reports
+        # its own base URL as http, which put http links in /data-hub/index.json.
+        run: hugo --minify
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
