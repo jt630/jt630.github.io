@@ -184,9 +184,11 @@
   // brand-new lot at its floor price with 0 bids and 9 days left would
   // "flag" the instant its nominal gap crosses the slider threshold, even
   // though it hasn't had any real chance to be bid up yet.
+  // A lot priced only from past closes (data-value-src="closes") compares
+  // the live bid with final hammer prices, so only the last 24h count.
   function isMatured(row) {
     var numBids = parseInt(row.dataset.numBids, 10) || 0;
-    if (numBids >= MIN_BIDS_TO_TRUST) return true;
+    if (row.dataset.valueSrc !== 'closes' && numBids >= MIN_BIDS_TO_TRUST) return true;
     var iso = row.dataset.endsAt;
     if (!iso) return false;
     var ms = new Date(iso).getTime() - Date.now();

@@ -18,8 +18,9 @@
 {{ if not $keep }}
   {{ $ebayRated := sort (where $open "value_source" "ebay") "deal_score" "desc" }}
   {{ $aiRated := sort (where $open "value_source" "ai") "deal_score" "desc" }}
+  {{ $closesRated := sort (where $open "value_source" "closes") "deal_score" "desc" }}
   {{ $unrated := where $open "value_source" nil }}
-  {{ $ordered = $ebayRated | append $aiRated | append $unrated }}
+  {{ $ordered = $ebayRated | append $aiRated | append $closesRated | append $unrated }}
 {{ end }}
 {{ if $ordered }}
 <div class="auctions-table-wrap">
@@ -49,7 +50,8 @@
             data-deal-pct="{{ if .deal_pct }}{{ .deal_pct }}{{ end }}"
             data-url="{{ .url }}"
             data-ends-at="{{ with .auction_ends_at }}{{ . }}{{ end }}"
-            data-num-bids="{{ if .num_bids }}{{ .num_bids }}{{ end }}">
+            data-num-bids="{{ if .num_bids }}{{ .num_bids }}{{ end }}"
+            data-value-src="{{ with .value_source }}{{ . }}{{ end }}">
           <td>
             {{ .title }}
             {{ with .ai_note }}<span class="auctions-note">{{ . }}</span>{{ end }}
@@ -110,6 +112,8 @@
                 <span class="value-src value-src-ebay" title="{{ .ebay_n }} recent eBay sold listings for this item">✓ {{ .ebay_n }} sold</span>
               {{ else if eq .value_source "ai" }}
                 <span class="value-src value-src-ai" title="AI text estimate — not enough eBay sold comps to anchor this one">AI est.</span>
+              {{ else if eq .value_source "closes" }}
+                <span class="value-src value-src-closes" title="What {{ .comp_n }} comparable lots closed for at Musick (middle half of closes, median {{ lang.FormatNumberCustom 0 .comp_median }}). Hammer prices before buyer's premium, so this is a lead, not a resale value.">{{ .comp_n }} past closes</span>
               {{ end }}
             {{ else }}&mdash;{{ end }}
           </td>
