@@ -56,39 +56,99 @@
       {{ end }}
     {{ end }}
 
+    {{- /* Gather the records as one list of maps, whatever the file's shape:
+           a list, a list under a key, or (records: "*") a map whose values
+           are lists of records or single records, each tagged with its key
+           in group_field. Files that are only a map of settings count keys. */ -}}
     {{ $count := 0 }}
     {{ $unit := "records" }}
-    {{ $fields := slice }}
     {{ $keys := slice }}
+    {{ $records := slice }}
+    {{ $isTable := false }}
     {{ if $flat }}
-      {{- /* A map of lists (one per model): every list's items are records,
-             and the list's key becomes the group_field column. */ -}}
+      {{ $isTable = true }}
+      {{- /* Lists win: if the file holds any lists, their items are the
+             records (a stray map like car_listings' cpo is left out).
+             Only a file of maps alone (one map per week) uses each map
+             as a record. */ -}}
+      {{ $hasLists := false }}
+      {{ range $k, $v := $d }}{{ if reflect.IsSlice $v }}{{ $hasLists = true }}{{ end }}{{ end }}
       {{ range $k, $v := $d }}
-        {{ if reflect.IsSlice $v }}
+        {{ if and $hasLists (reflect.IsSlice $v) }}
           {{ $keys = $keys | append $k }}
-          {{ $count = add $count (len $v) }}
-          {{ if not $fields }}
-            {{ range first 1 $v }}
-              {{ if reflect.IsMap . }}
-                {{ $fields = slice $ds.group_field }}
-                {{ range $fk, $fv := . }}{{ $fields = $fields | append $fk }}{{ end }}
-              {{ end }}
-            {{ end }}
-          {{ end }}
+          {{ range $v }}{{ if reflect.IsMap . }}{{ $records = $records | append (merge (dict $ds.group_field $k) .) }}{{ end }}{{ end }}
+        {{ else if and (not $hasLists) (reflect.IsMap $v) }}
+          {{ $keys = $keys | append $k }}
+          {{ $records = $records | append (merge (dict $ds.group_field $k) $v) }}
         {{ end }}
       {{ end }}
       {{ if not $keys }}
-        {{ errorf "data hub: dataset %q sets records \"*\" but its file holds no lists" $ds.id }}
+        {{ errorf "data hub: dataset %q sets records \"*\" but its file holds no lists or maps" $ds.id }}
       {{ end }}
+      {{ $count = len $records }}
     {{ else if reflect.IsSlice $list }}
+      {{ $isTable = true }}
       {{ $count = len $list }}
-      {{ range first 1 $list }}
-        {{ if reflect.IsMap . }}{{ range $k, $v := . }}{{ $fields = $fields | append $k }}{{ end }}{{ end }}
-      {{ end }}
+      {{ range $list }}{{ if reflect.IsMap . }}{{ $records = $records | append . }}{{ end }}{{ end }}
     {{ else if reflect.IsMap $list }}
       {{ $count = len $list }}
       {{ $unit = "keys" }}
       {{ range $k, $v := $list }}{{ $keys = $keys | append $k }}{{ end }}
+    {{ end }}
+
+    {{- /* Schema from every record (first 500): each field's type and how
+           often it's filled. Types: string, date, number, bool, list, object,
+           mixed. */ -}}
+    {{ $st := newScratch }}
+    {{ $scan := first 500 $records }}
+    {{ range $scan }}
+      {{ range $fk, $fv := . }}
+        {{ $typ := "" }}
+        {{ $go := printf "%T" $fv }}
+        {{ if eq $go "<nil>" }}{{ $typ = "" }}
+        {{ else if eq $go "string" }}{{ $typ = cond (findRE `^\d{4}-\d{2}-\d{2}` $fv 1) "date" "string" }}
+        {{ else if eq $go "time.Time" }}{{ $typ = "date" }}
+        {{ else if eq $go "bool" }}{{ $typ = "bool" }}
+        {{ else if hasPrefix $go "[]" }}{{ $typ = "list" }}
+        {{ else if hasPrefix $go "map" }}{{ $typ = "object" }}
+        {{ else }}{{ $typ = "number" }}{{ end }}
+        {{ $st.SetInMap "seen" $fk true }}
+        {{ if $typ }}
+          {{ $st.SetInMap "filled" $fk (add (index ($st.Get "filled" | default dict) $fk | default 0) 1) }}
+          {{ $prev := index ($st.Get "type" | default dict) $fk }}
+          {{ if and $prev (ne $prev $typ) }}{{ $typ = "mixed" }}{{ end }}
+          {{ $st.SetInMap "type" $fk $typ }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{- /* Up to 3 records for the page's preview, nested values summarised
+           so a big record (a week of Dinger results) stays small. */ -}}
+    {{ $preview := slice }}
+    {{ range first 3 $records }}
+      {{ $p := dict }}
+      {{ range $pk, $pv := . }}
+        {{ $go := printf "%T" $pv }}
+        {{ if hasPrefix $go "[]" }}{{ $p = merge $p (dict $pk (printf "[%d items]" (len $pv))) }}
+        {{ else if hasPrefix $go "map" }}{{ $p = merge $p (dict $pk (printf "{%d fields}" (len $pv))) }}
+        {{ else if and (eq $go "string") (gt (len $pv) 120) }}{{ $p = merge $p (dict $pk (printf "%s…" (substr $pv 0 117))) }}
+        {{ else }}{{ $p = merge $p (dict $pk $pv) }}{{ end }}
+      {{ end }}
+      {{ $preview = $preview | append $p }}
+    {{ end }}
+
+    {{ $fields := slice }}
+    {{ $schema := slice }}
+    {{ with $ds.group_field }}{{ if $flat }}{{ $fields = $fields | append . }}{{ end }}{{ end }}
+    {{ range $fk, $_ := $st.Get "seen" | default dict }}
+      {{ if not (in $fields $fk) }}{{ $fields = $fields | append $fk }}{{ end }}
+    {{ end }}
+    {{ range $fields }}
+      {{ $n := index ($st.Get "filled" | default dict) . | default 0 }}
+      {{ $schema = $schema | append (dict
+        "name" .
+        "type" (index ($st.Get "type" | default dict) . | default "empty")
+        "filled" (cond (gt (len $scan) 0) (math.Round (mul 100 (div (float $n) (len $scan)))) 0)
+      ) }}
     {{ end }}
 
     {{ $stamp := "" }}
@@ -143,6 +203,9 @@
       "group_field" ($ds.group_field | default "")
       "unit" $unit
       "fields" $fields
+      "schema" $schema
+      "hash" (md5 (jsonify $d))
+      "preview" $preview
       "keys" $keys
       "join_keys" $joinKeys
       "stamp" $stamp
@@ -197,7 +260,7 @@
     "id" .id "title" .title "group" .group "section" .section_url
     "description" .description "refreshed_by" .refreshed_by
     "records" .records "records_key" .records_key "group_field" .group_field
-    "unit" .unit "fields" .fields "keys" .keys "join_keys" .join_keys
+    "unit" .unit "fields" .fields "schema" .schema "keys" .keys "join_keys" .join_keys "hash" .hash
     "stamp" .stamp "updated" .updated "updated_from" .updated_from
     "age_days" .age_days "cadence_hours" .cadence_hours "status" .status
     "url" .url "bytes" .bytes
@@ -234,6 +297,13 @@
   .dh-table td.num { text-align: right; white-space: nowrap; }
   .dh-desc { display: block; opacity: 0.75; font-size: 0.85rem; margin-top: 0.15rem; }
   .dh-fields { font-size: 0.78rem; opacity: 0.7; }
+  .dh-search { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin: 0 0 1rem; }
+  .dh-search input[type=search] { flex: 1 1 16rem; padding: 0.45rem 0.6rem; background: var(--black-card); color: inherit; border: 1px solid var(--gold); font: inherit; }
+  .dh-search label { font-size: 0.85rem; color: var(--gold-light); }
+  .dh-badge.empty { color: inherit; opacity: 0.7; }
+  tr.dh-empty { opacity: 0.6; }
+  .dh-preview summary { cursor: pointer; font-size: 0.8rem; color: var(--gold-light); margin-top: 0.3rem; }
+  .dh-preview pre { max-height: 16rem; overflow: auto; font-size: 0.75rem; background: rgba(0,0,0,0.35); padding: 0.5rem; margin: 0.3rem 0 0; white-space: pre-wrap; word-break: break-word; }
   .dh-conn { margin: 0.5rem 0 0; padding: 0; list-style: none; }
   .dh-conn li { padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
   .dh-conn .via { color: var(--gold-light); font-size: 0.85rem; }
@@ -270,6 +340,11 @@
     <code>python scripts/data_hub_pull.py --out hub/</code></p>
   </div>
 
+  <div class="dh-search">
+    <input type="search" id="dh-q" placeholder="Search datasets, fields, sections…" aria-label="Search datasets">
+    <label><input type="checkbox" id="dh-hide-empty"> Hide empty datasets</label>
+  </div>
+
   {{ range $groups }}
     {{ $g := . }}
     {{ $inGroup := where $rows "group" $g }}
@@ -289,11 +364,13 @@
           </thead>
           <tbody>
             {{ range $inGroup }}
-              <tr>
+              {{ $empty := and (eq .records 0) (eq .unit "records") }}
+              <tr class="dh-row{{ if $empty }} dh-empty{{ end }}" data-search="{{ lower (delimit (slice .id .title .description .section_title .refreshed_by (delimit .fields " ")) " ") }}">
                 <td>
-                  <strong>{{ .title }}</strong>
+                  <strong>{{ .title }}</strong>{{ if $empty }}<span class="dh-badge empty">empty</span>{{ end }}
                   <span class="dh-desc">{{ .description }}</span>
-                  {{ with .fields }}<span class="dh-fields">fields: {{ delimit . ", " }}</span>{{ end }}
+                  {{ with .schema }}<span class="dh-fields">fields: {{ range $i, $f := . }}{{ if $i }}, {{ end }}<span title="{{ $f.type }}, filled in {{ $f.filled }}% of records">{{ $f.name }}</span>{{ end }}</span>{{ else }}{{ with .keys }}<span class="dh-fields">keys: {{ delimit . ", " }}</span>{{ end }}{{ end }}
+                  {{ with .preview }}<details class="dh-preview"><summary>Preview {{ len . }} record{{ if ne (len .) 1 }}s{{ end }}</summary><pre>{{ jsonify (dict "indent" "  ") . }}</pre></details>{{ end }}
                 </td>
                 <td><a href="{{ .section }}">{{ .section_title }}</a></td>
                 <td class="num">{{ .records }} {{ cond (eq .records 1) (strings.TrimSuffix "s" .unit) .unit }}{{ if .group_field }}<span class="dh-desc">across {{ len .keys }} {{ .group_field }}s</span>{{ end }}</td>
@@ -347,5 +424,27 @@
       </ul>
     </section>
   {{ end }}
+<script>
+(function () {
+  var q = document.getElementById('dh-q'), hide = document.getElementById('dh-hide-empty');
+  if (!q) return;
+  function apply() {
+    var term = q.value.trim().toLowerCase();
+    document.querySelectorAll('.dh-group').forEach(function (g) {
+      var rows = g.querySelectorAll('tr.dh-row');
+      if (!rows.length) return;
+      var shown = 0;
+      rows.forEach(function (r) {
+        var ok = (!term || r.dataset.search.indexOf(term) !== -1) && !(hide.checked && r.classList.contains('dh-empty'));
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+      g.hidden = shown === 0;
+    });
+  }
+  q.addEventListener('input', apply);
+  hide.addEventListener('change', apply);
+})();
+</script>
 </div>
 {{ end }}
