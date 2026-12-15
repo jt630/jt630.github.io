@@ -1,0 +1,57 @@
+# Candidate Lab insights. Not live: copy one into data/hub/insights.yaml
+# and set status: open once a person agrees with it.
+candidates:
+- id: report-card-auction-estimates-2026-12
+  date: '2026-12-14'
+  title: How close the auction estimates land
+  finding: The comparable-sales estimate (comp_wavg) missed the final close by 36% on a typical
+    lot, and landed within 25% 35% of the time across 392 closed lots.
+  detail: Each lot's first estimate in the auction file's git history, joined to its close
+    in research/price_history. Estimates written after a lot closed are left out. Rerun monthly;
+    a drift in the miss means the comps need a look.
+  confidence: high
+  evidence:
+  - label: comp_median typical miss
+    value: 38% over 392 lots
+  - label: comp_wavg typical miss
+    value: 36% over 392 lots
+  - label: Current bid as a guess
+    value: 68% typical miss
+  - label: Best category
+    value: Firearms (25% miss)
+  - label: Worst category
+    value: Small Engines & Appliances (47% miss)
+  sources:
+  - data/auction_lots.yaml (git history)
+  - research/price_history/
+  sections:
+  - /auctions/
+  dashboards:
+  - markets
+  status: proposed
+  by: inference engine (proposal A)
+- id: report-card-dinger-draft-order-2026-12
+  date: '2026-12-14'
+  title: Does draft order predict Dinger homers?
+  finding: In the weeks on file, a player's draft spot barely told you how many homers they'd
+    hit that week.
+  detail: Rank correlation of draft pick number against home runs that week, over 159 pick-weeks
+    from weeks 1, 2, 3, 9. Weeks 4 to 8 were never saved, so this is a thin sample.
+  confidence: low
+  evidence:
+  - label: Rank correlation
+    value: -0.05 (p 0.52)
+  - label: picks 1-10
+    value: 1.52 HR per pick-week
+  - label: picks 11-20
+    value: 1.19 HR per pick-week
+  - label: picks 21+
+    value: 1.22 HR per pick-week
+  sources:
+  - data/dinger_palooza/results/
+  sections:
+  - /dinger-palooza/
+  dashboards:
+  - news
+  status: proposed
+  by: inference engine (proposal A)

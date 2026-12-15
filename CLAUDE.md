@@ -127,6 +127,18 @@ that downstream tools pull from.
   flat tables). Stdlib only.
 - `scripts/tests/test_data_hub.py` — checks the registry without Hugo.
 
+### Lab inference engine (proposals)
+
+`scripts/inference/` holds three runnable proposals for the inference engine
+DASHBOARDS.md asks for: `report_card.py` (grades the site's own predictions),
+`discovery.py` (weekly correlation sweep with permutation test and
+false-discovery cut) and `forecaster.py` (forecasts open auction lots from
+late bids). They share `common.py`, read repo files only, and write
+`candidates.yaml` (Lab Insights shape, `status: proposed`) plus `report.md`
+under `research/inference/<name>/`. Nothing appends to
+`data/hub/insights.yaml` automatically. Comparison and run commands:
+`research/inference/README.md`. Tests: `scripts/tests/test_inference.py`.
+
 ## Layouts
 
 - `layouts/_default/baseof.html` — master shell (nav, marquee ticker, footer)
