@@ -1,0 +1,43 @@
+# The 2011 Outback 3.6R. Facts below are factory-spec from memory and flagged
+# "confirm" where they should be checked against the owner's manual or the
+# door-jamb sticker before being relied on. Fill in the nulls from the title
+# and the glovebox service booklet; the page hides null fields.
+year: 2011
+model: "Outback 3.6R"
+trim: null            # Premium or Limited — check the badge/interior
+vin: null             # fill in from the dash / door jamb
+engine: "3.6L EZ36 flat-six (H6), ~256 hp / ~247 lb-ft"
+transmission: "5-speed automatic (5EAT), with manual-shift gate"
+drivetrain: "Symmetrical AWD (3.6R + 5EAT uses variable torque distribution, VTD)"
+timing: "Timing chain (no belt to replace)"
+wheel_bolt_pattern: "5x100 (confirm) — does NOT match the 2019 Forester (5x114.3)"
+tire_size: "225/60R17 or 225/55R17 depending on trim (confirm on the door-jamb placard)"
+last_odometer: 267000
+last_odometer_date: "2026-12-06"
+status: "Daily/second car — run it until it dies, then the Forester takes over"
+owner_notes: >
+  ~267k miles is far past where a normal car is a safe bet, so the posture is
+  "maintain what's cheap, don't invest in what's expensive". Fix things that
+  strand you (cooling, brakes, tires, fluids). Don't pay for things that only
+  make it nicer (premium tires, suspension upgrades).
+
+watch_list:
+  - item: "5EAT automatic transmission fluid"
+    note: "At this mileage a drain-and-fill (not a high-pressure flush) is the usual advice if it was never done. If it's been neglected for 200k+ miles, some mechanics prefer to leave it alone — ask a Subaru specialist before touching it."
+  - item: "Front & rear differential / VTD transfer fluids"
+    note: "Separate from the transmission fluid and easy to forget. Gear oil is cheap; worth doing at this age if there's no record. Confirm fluid types in the manual."
+  - item: "Valve-cover / camshaft-carrier oil leaks"
+    note: "Common on high-mileage Subaru flat engines, including the H6. Check the garage floor and the exhaust for oil burning smell. Often cosmetic until it isn't."
+  - item: "Wheel bearings, struts and bushings"
+    note: "A hum that changes with speed or a loose, floaty ride is normal at this age. Replace when failing, not preemptively."
+  - item: "Coolant hoses, radiator, and water pump area"
+    note: "The one failure that can total a high-mileage engine. Check the coolant level and look for crust/leaks at every oil change."
+  - item: "Power steering and AC"
+    note: "Both are known to leak/age on this generation. Fix only if it affects driving."
+
+tire_note: >
+  Buy the next good tires for the Forester, not this car. If you want to buy
+  once, pick a size both cars share (the Outback's 17-inch size matches the
+  Forester Base/Premium/Limited 225/60R17) — tires move between wheels for
+  a ~$80-120 remount and balance. The wheels themselves will NOT swap because
+  the bolt patterns differ.
