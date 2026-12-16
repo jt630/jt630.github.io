@@ -111,6 +111,15 @@ datasets:
     refreshed_by: "by hand"
     description: "Dated service records with odometer readings."
     export: true
+  - id: outback-history
+    title: "Outback service log"
+    section: "/outback/"
+    group: Make
+    data: [outback_history]
+    records: service_log
+    refreshed_by: "by hand"
+    description: "Dated service notes for the 2011 Outback 3.6R."
+    export: false
   - id: forester-maintenance
     title: "Forester maintenance schedule"
     section: "/forester/"

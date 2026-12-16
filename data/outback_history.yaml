@@ -1,0 +1,79 @@
+# The 2011 Outback 3.6R. Facts below are factory-spec from memory and flagged
+# "confirm" where they should be checked against the owner's manual or the
+# door-jamb sticker before being relied on. Fill in the nulls from the title
+# and the glovebox service booklet; the page hides null fields.
+year: 2011
+model: "Outback 3.6R"
+trim: null            # Premium or Limited — check the badge/interior
+vin: null             # fill in from the dash / door jamb
+engine: "3.6L EZ36 flat-six (H6), ~256 hp / ~247 lb-ft"
+transmission: "5-speed automatic (5EAT), with manual-shift gate"
+drivetrain: "Symmetrical AWD (3.6R + 5EAT uses variable torque distribution, VTD)"
+timing: "Timing chain (no belt to replace)"
+wheel_bolt_pattern: "5x100 (confirm) — does NOT match the 2019 Forester (5x114.3)"
+tire_size: "225/60R17 or 225/55R17 depending on trim (confirm on the door-jamb placard)"
+last_odometer: 267000
+last_odometer_date: "2026-12-06"
+status: "Daily/second car — run it until it dies, then the Forester takes over"
+owner_notes: >
+  ~267k miles is far past where a normal car is a safe bet, so the posture is
+  "maintain what's cheap, don't invest in what's expensive". Fix things that
+  strand you (cooling, brakes, tires, fluids). Don't pay for things that only
+  make it nicer (premium tires, suspension upgrades).
+
+watch_list:
+  - item: "5EAT automatic transmission fluid"
+    note: "At this mileage a drain-and-fill (not a high-pressure flush) is the usual advice if it was never done. If it's been neglected for 200k+ miles, some mechanics prefer to leave it alone — ask a Subaru specialist before touching it."
+  - item: "Front & rear differential / VTD transfer fluids"
+    note: "Separate from the transmission fluid and easy to forget. Gear oil is cheap; worth doing at this age if there's no record. Confirm fluid types in the manual."
+  - item: "Valve-cover / camshaft-carrier oil leaks"
+    note: "Common on high-mileage Subaru flat engines, including the H6. Check the garage floor and the exhaust for oil burning smell. Often cosmetic until it isn't."
+  - item: "Wheel bearings, struts and bushings"
+    note: "A hum that changes with speed or a loose, floaty ride is normal at this age. Replace when failing, not preemptively."
+  - item: "Coolant hoses, radiator, and water pump area"
+    note: "The one failure that can total a high-mileage engine. Check the coolant level and look for crust/leaks at every oil change."
+  - item: "Power steering and AC"
+    note: "Both are known to leak/age on this generation. Power steering is fixed as of 2026-12 (new washer, see service log). AC: fix only if it affects driving."
+
+tire_note: >
+  Buy the next good tires for the Forester, not this car. If you want to buy
+  once, pick a size both cars share (the Outback's 17-inch size matches the
+  Forester Base/Premium/Limited 225/60R17) — tires move between wheels for
+  a ~$80-120 remount and balance. The wheels themselves will NOT swap because
+  the bolt patterns differ.
+
+# Dated log of what's been done and what's been noticed. Newest last.
+service_log:
+  - {date: "2026-12", note: "Replaced the power steering washer (the sealing washer at the pump/hose fitting). That fixed both the power steering problem and the belt squeal."}
+  - {date: "2026-12", note: "Oil and filter changed (exact date/mileage not recorded -- add it)."}
+
+symptoms:
+  - item: "Lift-off shudder (\"bump, bump\")"
+    status: "open"
+    note: "A bump-bump felt when letting off the gas. First suspects are old 5EAT fluid (torque-converter lockup shudder) and driveline slack; the fluid change below is the cheap first test. If it persists afterward, look at engine/trans mounts, rear differential and driveshaft U-joints, and the VTD transfer clutch. Note the speed and gear when it happens."
+  - item: "\"Christmas tree\" dash lights"
+    status: "quiet"
+    note: "All the dash warning lights lit at once, repeatedly, with no real fault behind them. None in the last ~2 months. That pattern usually points to a brief voltage drop or a weak ground/battery/alternator connection rather than the transmission. If it returns, note whether it happens at startup, over bumps, or under electrical load, and have the battery and ground straps checked."
+
+planned_service:
+  title: "5EAT drain and fill, twice"
+  status: "planned"
+  parts_on_hand:
+    - "10 qt Subaru ATF (ATF-HP)"
+    - "2 crush washers (one per drain)"
+  note: "Two drain-and-fills a short drive apart, rather than a flush, since the fluid history is unknown. Specs below are from memory and flagged verify: check the service manual or a Subaru specialist before relying on them."
+  steps:
+    - "Level ground, parking brake, wheels chocked. Drive 5 minutes to warm the fluid slightly."
+    - "Pull the pan drain plug and drain completely into a pan. Measure exactly what came out."
+    - "Look at the fluid and the plug magnet. Fine fuzz is normal. Metal chunks or a burnt smell means the transmission is already worn, and you should stop and get advice."
+    - "Reinstall the drain plug with a NEW crush washer, torqued to spec (verify)."
+    - "Refill through the dipstick tube with the same volume you drained (about 3-4 qt, verify)."
+    - "Start the engine and, with your foot on the brake, hold each of P-R-N-D for a few seconds."
+    - "With the engine running, in Park, on level ground, at operating temperature, check the dipstick and top up in small amounts to the hot mark (verify the exact conditions). Do not overfill."
+    - "Check for leaks. Drive a short while, then recheck the level."
+    - "Second drain and fill: repeat after a short drive (some people wait a day or a few hundred miles). Use the second crush washer."
+    - "Log both fills here: date, mileage, quarts out, quarts in, fluid color, and whether the shudder changed."
+  cautions:
+    - "Drain-and-fill only, no pressure flush."
+    - "Check the front and rear differential fluid too: it is separate gear oil (80W-90 GL-5 for the front differential, verify), and easy to forget."
+    - "Ten quarts covers two drain-and-fills (about 7-8 qt) with a little left over to top up."
