@@ -66,6 +66,43 @@ table.fst-tbl th { background: var(--black); color: var(--gold); text-transform:
   </div>
   <p class="fst-note">General notes on a high-mileage Subaru H6, not a diagnosis of this car &mdash; verify against the owner's manual and a mechanic.</p>
 
+  <h2>Service log &amp; symptoms</h2>
+  <div class="fst-table-wrap">
+    <table class="fst-tbl">
+      <thead><tr><th>Date</th><th>Done</th></tr></thead>
+      <tbody>
+        {{ range $h.service_log }}
+        <tr><td>{{ .date }}</td><td>{{ .note }}</td></tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <div class="fst-table-wrap">
+    <table class="fst-tbl">
+      <thead><tr><th>Symptom</th><th>Status</th><th>Note</th></tr></thead>
+      <tbody>
+        {{ range $h.symptoms }}
+        <tr><td>{{ .item }}</td><td>{{ .status }}</td><td>{{ .note }}</td></tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+
+  {{ with $h.planned_service }}
+  <h2>{{ .title }}</h2>
+  <div class="fst-callout">
+    <strong>Status: {{ .status }}.</strong> On hand: {{ delimit .parts_on_hand ", " }}.
+    {{ .note }}
+  </div>
+  <ol class="prose">
+    {{ range .steps }}<li>{{ . }}</li>{{ end }}
+  </ol>
+  <h3 class="prose">Cautions</h3>
+  <ul class="prose">
+    {{ range .cautions }}<li>{{ . }}</li>{{ end }}
+  </ul>
+  {{ end }}
+
   <h2>Tires: Outback vs. Forester</h2>
   <div class="fst-callout">
     <strong>Buy for the Forester.</strong> {{ $h.tire_note }}

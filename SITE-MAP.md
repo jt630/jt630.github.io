@@ -10,42 +10,42 @@ _Spec doc is a whole-word name match against a fixed doc list — a heuristic, n
 
 | Section | URL | Menu? | Card? | Layout? | Tags? | Spec doc | Inbound links |
 |---|---|---|---|---|---|---|---|
-| about | `/about/` | — | — | — | — | PRICE-DISCOVERY.md, THESIS.md, GODDARD.md, docs/AUCTION-MONITORING.md | 111 |
-| API Map | `/apis/` | ✔ | ✔ | ✔ | — | — | 227 |
-| Auction Watch | `/auctions/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md, DASHBOARDS.md, docs/AUCTION-MONITORING.md | 247 |
-| Backpacking | `/backpacking/` | ✔ | ✔ | — | ✔ | docs/RECREATION-API.md | 226 |
-| Beer Sheet | `/beer-sheet/` | ✔ | ✔ | ✔ | — | BEER_SHEET.md | 227 |
-| Blog | `/blog/` | ✔ | ✔ | ✔ | ✔ | CUNTY-THEME-GUIDE.md | 227 |
-| Books | `/books/` | ✔ | ✔ | — | — | CUNTY-THEME-GUIDE.md, BEER_SHEET.md, MARKETS.md | 222 |
-| Brain Lab | `/brain/` | ✔ | ✔ | ✔ | — | GODDARD.md | 229 |
-| Calendar | `/calendar/` | ✔ | ✔ | ✔ | — | THESIS.md, BEER_SHEET.md, DASHBOARDS.md, docs/RECREATION-API.md | 230 |
+| about | `/about/` | — | — | — | — | PRICE-DISCOVERY.md, THESIS.md, GODDARD.md, docs/AUCTION-MONITORING.md | 112 |
+| API Map | `/apis/` | ✔ | ✔ | ✔ | — | — | 229 |
+| Auction Watch | `/auctions/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md, DASHBOARDS.md, docs/AUCTION-MONITORING.md | 249 |
+| Backpacking | `/backpacking/` | ✔ | ✔ | — | ✔ | docs/RECREATION-API.md | 228 |
+| Beer Sheet | `/beer-sheet/` | ✔ | ✔ | ✔ | — | BEER_SHEET.md | 229 |
+| Blog | `/blog/` | ✔ | ✔ | ✔ | ✔ | CUNTY-THEME-GUIDE.md | 229 |
+| Books | `/books/` | ✔ | ✔ | — | — | CUNTY-THEME-GUIDE.md, BEER_SHEET.md, MARKETS.md | 224 |
+| Brain Lab | `/brain/` | ✔ | ✔ | ✔ | — | GODDARD.md | 231 |
+| Calendar | `/calendar/` | ✔ | ✔ | ✔ | — | THESIS.md, BEER_SHEET.md, DASHBOARDS.md, docs/RECREATION-API.md | 232 |
 | cars | `/cars/` | — | — | ✔ | — | PRICE-DISCOVERY.md, docs/AUCTION-MONITORING.md | 5 |
-| Coasters | `/coasters/` | ✔ | ✔ | ✔ | — | — | 227 |
-| Cooking | `/cooking/` | ✔ | ✔ | — | ✔ | CUNTY-THEME-GUIDE.md | 229 |
-| Data Hub | `/data-hub/` | ✔ | ✔ | ✔ | — | DASHBOARDS.md | 223 |
-| Dinger Palooza | `/dinger-palooza/` | ✔ | ✔ | ✔ | — | DINGER_PALOOZA.md, BEER_SHEET.md | 241 |
-| Drinks | `/drinks/` | ✔ | ✔ | ✔ | — | — | 224 |
-| Farming | `/farming/` | ✔ | ✔ | — | ✔ | — | 223 |
-| Fishing Report | `/fishing/` | ✔ | ✔ | ✔ | — | — | 225 |
-| The Forester | `/forester/` | ✔ | ✔ | ✔ | — | — | 227 |
-| Machines & Inventions | `/gadgets/` | ✔ | ✔ | — | ✔ | — | 224 |
-| Project Truck | `/garage/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md | 225 |
-| Grandpa's Shop | `/grandpas-shop/` | ✔ | ✔ | ✔ | — | docs/AUCTION-MONITORING.md | 226 |
-| Home Theater | `/home-theater/` | ✔ | ✔ | ✔ | — | — | 223 |
-| Hubs | `/hubs/` | ✔ | ✔ | ✔ | — | — | 333 |
-| Lab Insights | `/insights/` | ✔ | ✔ | ✔ | ✔ | DASHBOARDS.md | 226 |
-| lab | `/lab/` | — | — | — | — | THESIS.md, DASHBOARDS.md | 113 |
-| make | `/make/` | — | — | — | — | MONKEYS.md, PRICE-DISCOVERY.md, THESIS.md, CUNTY-THEME-GUIDE.md, MARKETS.md, docs/AUCTION-MONITORING.md | 113 |
-| Markets | `/markets/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md, THESIS.md, MARKETS.md, DASHBOARDS.md | 223 |
-| Monkeys | `/monkeys/` | ✔ | ✔ | ✔ | — | MONKEYS.md, PRICE-DISCOVERY.md, MARKETS.md | 224 |
-| Music | `/music/` | ✔ | ✔ | — | — | PRICE-DISCOVERY.md, CUNTY-THEME-GUIDE.md, MARKETS.md | 222 |
-| News | `/news/` | ✔ | ✔ | ✔ | — | DASHBOARDS.md | 223 |
-| operations | `/operations/` | — | — | — | — | DASHBOARDS.md | 113 |
+| Coasters | `/coasters/` | ✔ | ✔ | ✔ | — | — | 229 |
+| Cooking | `/cooking/` | ✔ | ✔ | — | ✔ | CUNTY-THEME-GUIDE.md | 231 |
+| Data Hub | `/data-hub/` | ✔ | ✔ | ✔ | — | DASHBOARDS.md | 225 |
+| Dinger Palooza | `/dinger-palooza/` | ✔ | ✔ | ✔ | — | DINGER_PALOOZA.md, BEER_SHEET.md | 243 |
+| Drinks | `/drinks/` | ✔ | ✔ | ✔ | — | — | 226 |
+| Farming | `/farming/` | ✔ | ✔ | — | ✔ | — | 225 |
+| Fishing Report | `/fishing/` | ✔ | ✔ | ✔ | — | — | 227 |
+| The Forester | `/forester/` | ✔ | ✔ | ✔ | — | — | 231 |
+| Machines & Inventions | `/gadgets/` | ✔ | ✔ | — | ✔ | — | 226 |
+| Project Truck | `/garage/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md | 227 |
+| Grandpa's Shop | `/grandpas-shop/` | ✔ | ✔ | ✔ | — | docs/AUCTION-MONITORING.md | 228 |
+| Home Theater | `/home-theater/` | ✔ | ✔ | ✔ | — | — | 225 |
+| Hubs | `/hubs/` | ✔ | ✔ | ✔ | — | — | 336 |
+| Lab Insights | `/insights/` | ✔ | ✔ | ✔ | ✔ | DASHBOARDS.md | 228 |
+| lab | `/lab/` | — | — | — | — | THESIS.md, DASHBOARDS.md | 114 |
+| make | `/make/` | — | — | — | — | MONKEYS.md, PRICE-DISCOVERY.md, THESIS.md, CUNTY-THEME-GUIDE.md, MARKETS.md, docs/AUCTION-MONITORING.md | 114 |
+| Markets | `/markets/` | ✔ | ✔ | ✔ | — | PRICE-DISCOVERY.md, THESIS.md, MARKETS.md, DASHBOARDS.md | 225 |
+| Monkeys | `/monkeys/` | ✔ | ✔ | ✔ | — | MONKEYS.md, PRICE-DISCOVERY.md, MARKETS.md | 226 |
+| Music | `/music/` | ✔ | ✔ | — | — | PRICE-DISCOVERY.md, CUNTY-THEME-GUIDE.md, MARKETS.md | 224 |
+| News | `/news/` | ✔ | ✔ | ✔ | — | DASHBOARDS.md | 225 |
+| operations | `/operations/` | — | — | — | — | DASHBOARDS.md | 114 |
 | outback | `/outback/` | — | — | ✔ | — | — | 0 |
-| play | `/play/` | — | — | — | — | MONKEYS.md, PRICE-DISCOVERY.md | 113 |
-| Public Health | `/public-health/` | ✔ | ✔ | ✔ | — | — | 224 |
-| search | `/search/` | — | — | ✔ | — | MONKEYS.md, PRICE-DISCOVERY.md, THESIS.md, DINGER_PALOOZA.md, MARKETS.md, docs/AUCTION-MONITORING.md, docs/RECREATION-API.md | 111 |
-| Videos | `/videos/` | ✔ | ✔ | ✔ | — | — | 223 |
+| play | `/play/` | — | — | — | — | MONKEYS.md, PRICE-DISCOVERY.md | 114 |
+| Public Health | `/public-health/` | ✔ | ✔ | ✔ | — | — | 226 |
+| search | `/search/` | — | — | ✔ | — | MONKEYS.md, PRICE-DISCOVERY.md, THESIS.md, DINGER_PALOOZA.md, MARKETS.md, docs/AUCTION-MONITORING.md, docs/RECREATION-API.md | 112 |
+| Videos | `/videos/` | ✔ | ✔ | ✔ | — | — | 225 |
 
 **Menu/card mismatches:** 0
 

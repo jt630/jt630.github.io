@@ -33,7 +33,7 @@ watch_list:
   - item: "Coolant hoses, radiator, and water pump area"
     note: "The one failure that can total a high-mileage engine. Check the coolant level and look for crust/leaks at every oil change."
   - item: "Power steering and AC"
-    note: "Both are known to leak/age on this generation. Fix only if it affects driving."
+    note: "Both are known to leak/age on this generation. Power steering is fixed as of 2026-12 (new washer, see service log). AC: fix only if it affects driving."
 
 tire_note: >
   Buy the next good tires for the Forester, not this car. If you want to buy
@@ -41,3 +41,39 @@ tire_note: >
   Forester Base/Premium/Limited 225/60R17) — tires move between wheels for
   a ~$80-120 remount and balance. The wheels themselves will NOT swap because
   the bolt patterns differ.
+
+# Dated log of what's been done and what's been noticed. Newest last.
+service_log:
+  - {date: "2026-12", note: "Replaced the power steering washer (the sealing washer at the pump/hose fitting). That fixed both the power steering problem and the belt squeal."}
+  - {date: "2026-12", note: "Oil and filter changed (exact date/mileage not recorded -- add it)."}
+
+symptoms:
+  - item: "Lift-off shudder (\"bump, bump\")"
+    status: "open"
+    note: "A bump-bump felt when letting off the gas. First suspects are old 5EAT fluid (torque-converter lockup shudder) and driveline slack; the fluid change below is the cheap first test. If it persists afterward, look at engine/trans mounts, rear differential and driveshaft U-joints, and the VTD transfer clutch. Note the speed and gear when it happens."
+  - item: "\"Christmas tree\" dash lights"
+    status: "quiet"
+    note: "All the dash warning lights lit at once, repeatedly, with no real fault behind them. None in the last ~2 months. That pattern usually points to a brief voltage drop or a weak ground/battery/alternator connection rather than the transmission. If it returns, note whether it happens at startup, over bumps, or under electrical load, and have the battery and ground straps checked."
+
+planned_service:
+  title: "5EAT drain and fill, twice"
+  status: "planned"
+  parts_on_hand:
+    - "10 qt Subaru ATF (ATF-HP)"
+    - "2 crush washers (one per drain)"
+  note: "Two drain-and-fills a short drive apart, rather than a flush, since the fluid history is unknown. Specs below are from memory and flagged verify: check the service manual or a Subaru specialist before relying on them."
+  steps:
+    - "Level ground, parking brake, wheels chocked. Drive 5 minutes to warm the fluid slightly."
+    - "Pull the pan drain plug and drain completely into a pan. Measure exactly what came out."
+    - "Look at the fluid and the plug magnet. Fine fuzz is normal. Metal chunks or a burnt smell means the transmission is already worn, and you should stop and get advice."
+    - "Reinstall the drain plug with a NEW crush washer, torqued to spec (verify)."
+    - "Refill through the dipstick tube with the same volume you drained (about 3-4 qt, verify)."
+    - "Start the engine and, with your foot on the brake, hold each of P-R-N-D for a few seconds."
+    - "With the engine running, in Park, on level ground, at operating temperature, check the dipstick and top up in small amounts to the hot mark (verify the exact conditions). Do not overfill."
+    - "Check for leaks. Drive a short while, then recheck the level."
+    - "Second drain and fill: repeat after a short drive (some people wait a day or a few hundred miles). Use the second crush washer."
+    - "Log both fills here: date, mileage, quarts out, quarts in, fluid color, and whether the shudder changed."
+  cautions:
+    - "Drain-and-fill only, no pressure flush."
+    - "Check the front and rear differential fluid too: it is separate gear oil (80W-90 GL-5 for the front differential, verify), and easy to forget."
+    - "Ten quarts covers two drain-and-fills (about 7-8 qt) with a little left over to top up."
