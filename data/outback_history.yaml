@@ -46,21 +46,28 @@ tire_note: >
 service_log:
   - {date: "2026-12", note: "Replaced the power steering washer (the sealing washer at the pump/hose fitting). That fixed both the power steering problem and the belt squeal."}
   - {date: "2026-12", note: "Oil and filter changed (exact date/mileage not recorded -- add it)."}
+  - {date: "2026-12-16", note: "5EAT drain and fill #1: drained 4.5 qt of brown fluid, refilled about 4.1 qt Subaru ATF. No magnet on the drain plug (normal for this one). Reused the old crush washer because the dealer sold the wrong size. After warm-up it drove well and hit every gear. Dipstick read at the hot minimum when level and barely warm, then looked over-full after driving (aeration or warm expansion suspected). Cold-then-hot recheck planned. Lift-off shudder not yet re-tested."}
 
 symptoms:
   - item: "Lift-off shudder (\"bump, bump\")"
     status: "open"
     note: "A bump-bump felt when letting off the gas. First suspects are old 5EAT fluid (torque-converter lockup shudder) and driveline slack; the fluid change below is the cheap first test. If it persists afterward, look at engine/trans mounts, rear differential and driveshaft U-joints, and the VTD transfer clutch. Note the speed and gear when it happens."
+  - item: "Dipstick level after fill #1"
+    status: "open"
+    note: "Read at the hot minimum while level but barely warm. Over-full after driving, though 4.1 qt went in against 4.5 qt out. Likely foam or warm expansion. Recheck cold first, then hot, level, idle in Park. Remove a quarter quart at a time only if still above the hot max."
+  - item: "Drain plug seep (reused washer)"
+    status: "watching"
+    note: "Old crush washer reused. Check cardboard under the plug for drips. Replace the washer if it weeps."
   - item: "\"Christmas tree\" dash lights"
     status: "quiet"
     note: "All the dash warning lights lit at once, repeatedly, with no real fault behind them. None in the last ~2 months. That pattern usually points to a brief voltage drop or a weak ground/battery/alternator connection rather than the transmission. If it returns, note whether it happens at startup, over bumps, or under electrical load, and have the battery and ground straps checked."
 
 planned_service:
   title: "5EAT drain and fill, twice"
-  status: "planned"
+  status: "fill #1 done 2026-12-16; fill #2 pending"
   parts_on_hand:
-    - "10 qt Subaru ATF (ATF-HP)"
-    - "2 crush washers (one per drain)"
+    - "10 qt Subaru ATF (ATF-HP), about 5-6 qt left after fill #1"
+    - "Right-size crush washers NOT yet in hand: the dealer gave the wrong ones. Match the old washer's size at a parts counter before fill #2."
   note: "Two drain-and-fills a short drive apart, rather than a flush, since the fluid history is unknown. Specs below are from memory and flagged verify: check the service manual or a Subaru specialist before relying on them."
   steps:
     - "Level ground, parking brake, wheels chocked. Drive 5 minutes to warm the fluid slightly."
