@@ -1,6 +1,6 @@
 # Written by scripts/hub_snapshot.py - do not hand-edit; re-run instead.
 date: '2026-12-16'
-captured_at: '2026-12-16T06:53:17Z'
+captured_at: '2026-12-16T22:01:49Z'
 producer: scripts/hub_snapshot.py
 metrics:
 - key: auctions.live_lots
