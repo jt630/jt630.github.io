@@ -102,10 +102,20 @@ title = "Almond Farm"
       tone = "gold"
       shelf = "gadgets"
   [[menu.main]]
+    name = "Sewing"
+    url = "/sewing/"
+    parent = "make"
+    weight = 7
+    [menu.main.params]
+      icon = "&#129525;"
+      blurb = "The Pfaff 1467 and the quilts"
+      tone = "gold-light"
+      shelf = "gadgets"
+  [[menu.main]]
     name = "Farming"
     url = "/farming/"
     parent = "make"
-    weight = 7
+    weight = 8
     [menu.main.params]
       icon = "&#127793;"
       blurb = "Dispatches from the dirt"
@@ -115,7 +125,7 @@ title = "Almond Farm"
     name = "Cooking"
     url = "/cooking/"
     parent = "make"
-    weight = 8
+    weight = 9
     [menu.main.params]
       icon = "&#127859;"
       blurb = "Recipes that go off"
@@ -125,7 +135,7 @@ title = "Almond Farm"
     name = "Drinks"
     url = "/drinks/"
     parent = "make"
-    weight = 9
+    weight = 10
     [menu.main.params]
       icon = "&#127864;"
       blurb = "What we're sipping"

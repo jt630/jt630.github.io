@@ -158,7 +158,7 @@ page also lists the latest posts from every section on its shelves.
 | Collection | Gadgets | Journal |
 |---|---|---|
 | Work (held back until after Christmas) | AI Consulting | — |
-| Make | Machines & Inventions (`/gadgets/`), Project Truck, The Forester, Grandpa's Shop, Auction Watch, Home Theater | Farming, Cooking, Drinks |
+| Make | Machines & Inventions (`/gadgets/`), Project Truck, The Forester, Grandpa's Shop, Auction Watch, Home Theater, Sewing (`/sewing/`: the Pfaff 1467 and the quilts) | Farming, Cooking, Drinks |
 | Play | Fishing Report, Coasters, Dinger Palooza, Beer Sheet | Backpacking, Blog, Music, Books, Videos |
 | Operations | Markets, News, Calendar, API Map, Data Hub | Hubs |
 | Lab | Brain Lab, Monkeys, Public Health (no shelves) | |
