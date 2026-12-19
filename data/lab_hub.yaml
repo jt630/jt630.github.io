@@ -140,6 +140,17 @@ datasets:
     refreshed_by: "by hand"
     description: "Spots with USGS gauge ids and coordinates, plus the scoring weights."
     export: true
+  - id: fishing-weather
+    title: "Fishing forecast"
+    section: "/fishing/"
+    group: Play
+    data: [fishing_weather]
+    records: spots
+    stamp: generated
+    refreshed_by: "fishing-weather.yml (every 6 hours)"
+    description: "Saved OpenWeatherMap forecast per fishing spot, read before the live NWS call."
+    cadence: 6
+    export: true
   - id: fishing-log
     title: "Fishing log"
     section: "/fishing/"

@@ -14,8 +14,9 @@
     <p class="fish-note">
       Sources: <a href="https://waterdata.usgs.gov/nwis/rt" rel="noopener">USGS</a> gauges (flow, water temp;
       provisional data) and the <a href="https://www.weather.gov/" rel="noopener">National Weather Service</a>
-      forecast grid plus Boise airport pressure. Both are fetched live in your browser, nothing is cached on the
-      site. Forecast days assume today's flow holds, which is a real guess below a dam: check the 24h change before
+      forecast grid plus Boise airport pressure, fetched live in your browser. The weather forecast is read first
+      from a copy saved every 6 hours from <a href="https://openweathermap.org/" rel="noopener">OpenWeatherMap</a>,
+      so the page still has weather when NWS turns a browser away; the live NWS forecast is the fallback. Forecast days assume today's flow holds, which is a real guess below a dam: check the 24h change before
       you commit to a long drive. Ratings, flow ranges and "what to throw" are starting heuristics in
       <code>data/fishing.yaml</code>, and the log below is how they get corrected.
     </p>
@@ -119,6 +120,9 @@
 (function () {
   var CFG = {{ site.Data.fishing | jsonify | safeJS }};
   var COMMITTED = {{ (site.Data.fishing_log.trips | default slice) | jsonify | safeJS }};
+  // Forecast saved by .github/workflows/fishing-weather.yml (OpenWeatherMap). Read first; live NWS is the fallback.
+  var SAVED_WX = {{ (site.Data.fishing_weather | default dict) | jsonify | safeJS }};
+  var SAVED_WX_MAX_AGE_H = 12;
   var TZ = 'America/Boise';
   var USGS = 'https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items';
   var NWS = 'https://api.weather.gov/';
@@ -179,6 +183,29 @@
     var cut = pts[pts.length - 1].t - msAgo, hit = null;
     for (var i = 0; i < pts.length; i++) { if (pts[i].t <= cut) hit = pts[i]; else break; }
     return hit ? hit.v : null;
+  }
+
+  // ---------- saved forecast ----------
+  // Blocks from data/fishing_weather.json -> the same {dayKey: {hour: {...}}} shape loadForecast returns.
+  // Null when there is no saved forecast for the spot or it is older than SAVED_WX_MAX_AGE_H.
+  function savedForecast(spot) {
+    if (!SAVED_WX || !SAVED_WX.generated || !SAVED_WX.spots) return null;
+    var age = Date.now() - Date.parse(SAVED_WX.generated);
+    if (!(age >= 0 && age < SAVED_WX_MAX_AGE_H * 3600e3)) return null;
+    var hit = null;
+    SAVED_WX.spots.forEach(function (s) { if (s.id === spot.id) hit = s; });
+    if (!hit || !hit.blocks || !hit.blocks.length) return null;
+    var byDay = {};
+    hit.blocks.forEach(function (b) {
+      var n = b.hours || 3;
+      for (var i = 0; i < n; i++) {
+        var pt = parts(new Date(b.t * 1000 + i * 3600e3));
+        (byDay[pt.key] = byDay[pt.key] || {})[pt.h] = {
+          temp: b.temp_f, cloud: b.cloud, wind: b.wind_mph, gust: b.gust_mph, pop: b.pop, qpf: (b.qpf_mm || 0) / n
+        };
+      }
+    });
+    return byDay;
   }
 
   // ---------- NWS ----------
@@ -399,7 +426,7 @@
         conf++;
         var bits = [Math.round(wxo.tempLo) + '-' + Math.round(wxo.tempHi) + ' °F air', Math.round(wxo.wind) + ' mph wind (gusts ' + Math.round(wxo.gust) + ')',
           Math.round(wxo.cloud) + '% cloud', Math.round(wxo.pop) + '% rain'];
-        factors.push({ key: 'Weather', s: wxS, txt: bits.join(', ') });
+        factors.push({ key: 'Weather', s: wxS, txt: bits.join(', ') + (d.wxSrc === 'saved' ? ' (saved forecast)' : '') });
         if (pd != null) {
           var ptxt = Math.abs(pd) < 1.5 ? 'steady' : pd > 0 ? (pd >= 4 ? 'rising fast (post-front, often slow)' : 'rising') : (pd <= -4 ? 'dropping fast (front arriving, mixed)' : 'falling slowly (often a good bite)');
           factors.push({ key: 'Pressure', s: pressureScore(pd), txt: state.pressure.hpa.toFixed(0) + ' hPa, ' + ptxt });
@@ -741,9 +768,10 @@
     // NWS calls are queued one at a time (see nwsGet); render again once the weather is in.
     var nws = [loadPressure().then(function (p) { state.pressure = p; })];
     CFG.spots.forEach(function (s) {
-      nws.push(loadForecast(s).then(function (wx) {
+      var saved = savedForecast(s);
+      nws.push((saved ? Promise.resolve(saved) : loadForecast(s)).then(function (wx) {
         var d = state.data[s.id] = state.data[s.id] || {};
-        d.wx = wx; d.wxFailed = !wx;
+        d.wx = wx; d.wxFailed = !wx; d.wxSrc = saved ? 'saved' : 'nws';
       }));
     });
     Promise.all(usgs.concat(nws)).then(function () {
