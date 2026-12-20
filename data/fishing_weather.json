@@ -1,24 +1,14 @@
 {
- "generated": "2026-12-20T15:53:35Z",
+ "generated": "2026-12-20T20:21:35Z",
  "source": "OpenWeatherMap 5-day / 3-hour forecast",
  "spots": [
   {
    "id": "sf-boise-dam",
    "blocks": [
     {
-     "t": 1797789600,
-     "hours": 3,
-     "temp_f": 46.5,
-     "wind_mph": 5.7,
-     "gust_mph": 16.6,
-     "cloud": 97,
-     "pop": 0,
-     "qpf_mm": 0.0
-    },
-    {
      "t": 1797800400,
      "hours": 3,
-     "temp_f": 46.7,
+     "temp_f": 53.4,
      "wind_mph": 5.6,
      "gust_mph": 18.8,
      "cloud": 97,
@@ -28,20 +18,20 @@
     {
      "t": 1797811200,
      "hours": 3,
-     "temp_f": 44.8,
+     "temp_f": 50.7,
      "wind_mph": 4.5,
      "gust_mph": 17.6,
-     "cloud": 91,
+     "cloud": 95,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797822000,
      "hours": 3,
-     "temp_f": 45.3,
+     "temp_f": 48.0,
      "wind_mph": 5.7,
      "gust_mph": 25.5,
-     "cloud": 83,
+     "cloud": 88,
      "pop": 0,
      "qpf_mm": 0.0
     },
@@ -404,6 +394,16 @@
      "cloud": 100,
      "pop": 99,
      "qpf_mm": 1.89
+    },
+    {
+     "t": 1798221600,
+     "hours": 3,
+     "temp_f": 30.2,
+     "wind_mph": 1.8,
+     "gust_mph": 8.9,
+     "cloud": 100,
+     "pop": 100,
+     "qpf_mm": 0.84
     }
    ]
   },
@@ -411,42 +411,32 @@
    "id": "sf-boise-featherville",
    "blocks": [
     {
-     "t": 1797789600,
-     "hours": 3,
-     "temp_f": 40.9,
-     "wind_mph": 0.2,
-     "gust_mph": 11.7,
-     "cloud": 99,
-     "pop": 0,
-     "qpf_mm": 0.0
-    },
-    {
      "t": 1797800400,
      "hours": 3,
-     "temp_f": 44.5,
+     "temp_f": 44.1,
      "wind_mph": 1.9,
      "gust_mph": 15.4,
-     "cloud": 98,
+     "cloud": 97,
      "pop": 46,
      "qpf_mm": 0.29
     },
     {
      "t": 1797811200,
      "hours": 3,
-     "temp_f": 44.6,
+     "temp_f": 44.1,
      "wind_mph": 0.7,
      "gust_mph": 14.1,
-     "cloud": 93,
+     "cloud": 96,
      "pop": 20,
      "qpf_mm": 0.1
     },
     {
      "t": 1797822000,
      "hours": 3,
-     "temp_f": 44.8,
+     "temp_f": 44.6,
      "wind_mph": 3.2,
      "gust_mph": 20.1,
-     "cloud": 85,
+     "cloud": 89,
      "pop": 0,
      "qpf_mm": 0.0
     },
@@ -809,6 +799,16 @@
      "cloud": 100,
      "pop": 100,
      "qpf_mm": 3.18
+    },
+    {
+     "t": 1798221600,
+     "hours": 3,
+     "temp_f": 30.3,
+     "wind_mph": 0.7,
+     "gust_mph": 6.7,
+     "cloud": 100,
+     "pop": 100,
+     "qpf_mm": 1.62
     }
    ]
   },
@@ -816,42 +816,32 @@
    "id": "boise-glenwood",
    "blocks": [
     {
-     "t": 1797789600,
-     "hours": 3,
-     "temp_f": 50.5,
-     "wind_mph": 13.9,
-     "gust_mph": 25.9,
-     "cloud": 15,
-     "pop": 0,
-     "qpf_mm": 0.0
-    },
-    {
      "t": 1797800400,
      "hours": 3,
-     "temp_f": 53.0,
+     "temp_f": 58.4,
      "wind_mph": 14.4,
      "gust_mph": 26.9,
-     "cloud": 63,
+     "cloud": 0,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797811200,
      "hours": 3,
-     "temp_f": 53.6,
+     "temp_f": 57.1,
      "wind_mph": 16.0,
      "gust_mph": 29.5,
-     "cloud": 87,
+     "cloud": 29,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797822000,
      "hours": 3,
-     "temp_f": 55.6,
+     "temp_f": 56.5,
      "wind_mph": 20.0,
      "gust_mph": 37.7,
-     "cloud": 4,
+     "cloud": 3,
      "pop": 0,
      "qpf_mm": 0.0
     },
@@ -1214,6 +1204,16 @@
      "cloud": 100,
      "pop": 85,
      "qpf_mm": 0.87
+    },
+    {
+     "t": 1798221600,
+     "hours": 3,
+     "temp_f": 35.0,
+     "wind_mph": 7.3,
+     "gust_mph": 14.1,
+     "cloud": 89,
+     "pop": 20,
+     "qpf_mm": 0.33
     }
    ]
   },
@@ -1221,19 +1221,9 @@
    "id": "silver-creek",
    "blocks": [
     {
-     "t": 1797789600,
-     "hours": 3,
-     "temp_f": 41.5,
-     "wind_mph": 4.0,
-     "gust_mph": 9.9,
-     "cloud": 99,
-     "pop": 0,
-     "qpf_mm": 0.0
-    },
-    {
      "t": 1797800400,
      "hours": 3,
-     "temp_f": 44.0,
+     "temp_f": 40.8,
      "wind_mph": 4.0,
      "gust_mph": 9.3,
      "cloud": 100,
@@ -1243,20 +1233,20 @@
     {
      "t": 1797811200,
      "hours": 3,
-     "temp_f": 43.5,
+     "temp_f": 41.8,
      "wind_mph": 3.8,
      "gust_mph": 9.9,
-     "cloud": 99,
+     "cloud": 100,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797822000,
      "hours": 3,
-     "temp_f": 44.2,
+     "temp_f": 43.1,
      "wind_mph": 4.8,
      "gust_mph": 12.9,
-     "cloud": 91,
+     "cloud": 94,
      "pop": 0,
      "qpf_mm": 0.0
     },
@@ -1619,6 +1609,16 @@
      "cloud": 100,
      "pop": 100,
      "qpf_mm": 1.47
+    },
+    {
+     "t": 1798221600,
+     "hours": 3,
+     "temp_f": 24.5,
+     "wind_mph": 0.1,
+     "gust_mph": 5.4,
+     "cloud": 100,
+     "pop": 72,
+     "qpf_mm": 0.66
     }
    ]
   },
@@ -1626,42 +1626,32 @@
    "id": "owyhee-tailwater",
    "blocks": [
     {
-     "t": 1797789600,
-     "hours": 3,
-     "temp_f": 39.5,
-     "wind_mph": 6.9,
-     "gust_mph": 16.4,
-     "cloud": 0,
-     "pop": 0,
-     "qpf_mm": 0.0
-    },
-    {
      "t": 1797800400,
      "hours": 3,
-     "temp_f": 48.6,
+     "temp_f": 60.8,
      "wind_mph": 7.5,
      "gust_mph": 16.9,
-     "cloud": 55,
+     "cloud": 82,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797811200,
      "hours": 3,
-     "temp_f": 51.2,
+     "temp_f": 57.9,
      "wind_mph": 11.4,
      "gust_mph": 25.6,
-     "cloud": 91,
+     "cloud": 85,
      "pop": 0,
      "qpf_mm": 0.0
     },
     {
      "t": 1797822000,
      "hours": 3,
-     "temp_f": 47.0,
+     "temp_f": 51.6,
      "wind_mph": 12.3,
      "gust_mph": 29.0,
-     "cloud": 10,
+     "cloud": 34,
      "pop": 0,
      "qpf_mm": 0.0
     },
@@ -2024,6 +2014,16 @@
      "cloud": 98,
      "pop": 20,
      "qpf_mm": 0.12
+    },
+    {
+     "t": 1798221600,
+     "hours": 3,
+     "temp_f": 34.0,
+     "wind_mph": 1.8,
+     "gust_mph": 6.5,
+     "cloud": 14,
+     "pop": 0,
+     "qpf_mm": 0.0
     }
    ]
   }
