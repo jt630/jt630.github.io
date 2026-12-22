@@ -1,15 +1,1100 @@
-generated: '2026-12-21'
+generated: '2026-12-22'
 lots:
 - platform: musick
-  title: MERIDIAN - 963 - CHRISTMAS COUNTDOWN! TRUCKS, CARS, GUNS, COINS, JEWELRY,
-    SLIVER BARS, KNIVES, RAY BANS, BARBIES, AND MORE!!  **DECEMBER 21, 2026 - 1PM**
-  url: https://bid.musickauction.com/auctions/catalog/id/966
-  image_url: https://bid.musickauction.com/images/auction/933_m.jpg?ts=1797629325
-  current_bid: null
-  num_bids: null
-  close_time: Monday - Dec 21, 2026  1:00pm
+  title: 'Lot #103: 2016 DODGE CHARGER - GOVERNMENT SURPLUS!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550208/2016-DODGE-CHARGER-GOVERNMENT-SURPLUS?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283036_m.jpg?ts=1797905063
+  current_bid: 700
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: Musick Auction event in Meridian, ID
+  description: 'Asking bid $750 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Runs, Drives, and Shifts Correctly, Has 5.7L
+    8-cylinder Gas Engine. Has Bluetooth, AM/FM Radio, Power Hatch, Power Windows,
+    Power Locks, and Power Driver''s Seat. disclaimer: on the auction that Idaho State
+    Police employees cannot bid on ISP assets'
+  vin: 2C3CDXAT9GH155854
+  mileage: 131550
+  title_status: Clear
+  year: 2016
+  make: DODGE
+  model: Charger
+  color: Black
+  engine: Gas
+  cylinders: '8'
+  transmission: Auto
+  drivetrain: RWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 13155
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 4000
+  estimated_value_high: 5600
+  estimated_value_mid: 4400
+  deal_score: 3700
+  deal_pct: 0.841
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 4400
+  comp_wavg: 5733
+  comp_low: 4000
+  comp_high: 5600
+  comp_30d: null
+  comp_90d: 5600
+  comp_span_days: 144
+  comp_note: 5 past closes since Jul 31 · median $4,400
+- platform: musick
+  title: 'Lot #409: 2013 FORD EDGE - AWD!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547807/2013-FORD-EDGE-AWD?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268513_m.jpg?ts=1797380529
+  current_bid: 1100
+  num_bids: 7
+  close_time: null
+  auction_ends_at: '2026-12-23T00:04:59Z'
+  category: Vehicles
+  description: 'Asking bid $1,150 · Time left: 4h 15m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5-MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 3.5L 6 Cylinder,
+    AWD, Automatic Transmission, Good Tires, Beige Leather Interior, AM/FM Radio.'
+  vin: 2FMDK4KC8DBB71413
+  mileage: 229304
+  title_status: Clear
+  year: 2013
+  make: Ford
+  model: Edge
+  color: Gold
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: AWD
+  body: SUVs
+  clean_title: true
+  miles_per_year: 17639
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 3700
+  estimated_value_high: 4100
+  estimated_value_mid: 3800
+  deal_score: 2700
+  deal_pct: 0.711
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 3800
+  comp_wavg: 2702
+  comp_low: 3700
+  comp_high: 4100
+  comp_30d: 4100
+  comp_90d: 2725
+  comp_span_days: 147
+  comp_note: 5 past closes since Jul 27 · median $3,800
+- platform: musick
+  title: 'Lot #414: 2010 SUBARU LEGACY: AWD- HEATED SEATS!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547812/2010-SUBARU-LEGACY-AWD-HEATED-SEATS?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3276/3276758_m.jpg?ts=1797521799
+  current_bid: 750
+  num_bids: 6
+  close_time: null
+  auction_ends_at: '2026-12-23T00:03:01Z'
+  category: Vehicles
+  description: 'Asking bid $800 · Time left: 4h 13m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 2.5L 4 Cylinder,
+    AWD, Automatic Transmission, Manual Shift Mode, Black Cloth Seats, Heated Seats.'
+  vin: 4S3BMBH67A3240566
+  mileage: 182806
+  title_status: Clear
+  year: 2010
+  make: SUBARU
+  model: LEGACY
+  color: SILVER
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: AWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 11425
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 2125
+  estimated_value_high: 2850
+  estimated_value_mid: 2800
+  deal_score: 2050
+  deal_pct: 0.732
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 3
+  comp_median: 2800
+  comp_wavg: 2412
+  comp_low: 2125
+  comp_high: 2850
+  comp_30d: 2800
+  comp_90d: 2850
+  comp_span_days: 103
+  comp_note: 3 past closes since Sep 10 · median $2,800
+- platform: musick
+  title: 'Lot #407: 2015 FORD FUSION - BACKUP CAMERA!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547805/2015-FORD-FUSION-BACKUP-CAMERA?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268456_m.jpg?ts=1797380202
+  current_bid: 500
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-23T00:05:00Z'
+  category: Vehicles
+  description: 'Asking bid $550 · Time left: 4h 15m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts, Does Not Accelerate
+    Correctly. 1.5L 4 Cylinder, FWD, Automatic Transmission, Black Cloth Interior,
+    Reverse Camera, Bluetooth Stereo, Sport Mode.'
+  vin: 3FA6P0HD5FR127855
+  mileage: 197247
+  title_status: Clear
+  year: 2015
+  make: Ford
+  model: Fusion
+  color: Grey
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 17932
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 1975
+  estimated_value_high: 2850
+  estimated_value_mid: 2350
+  deal_score: 1850
+  deal_pct: 0.787
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 8
+  comp_median: 2350
+  comp_wavg: 2550
+  comp_low: 1975
+  comp_high: 2850
+  comp_30d: 2350
+  comp_90d: 2350
+  comp_span_days: 133
+  comp_note: 8 past closes since Aug 10 · median $2,350
+- platform: musick
+  title: 2016 NISSAN ALTIMA - 90K MILES!
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549793/2016-NISSAN-ALTIMA-90K-MILES?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3280/3280596_m.jpg?ts=1797893299
+  current_bid: 550
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $600 · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts Correctly : 2.5L 4-Cylinder,Drivetrain:
+    Front-Wheel Drive (FWD),Interior, Black, Cloth Seats. Wheels: 17-Inch Alloy Wheels,
+    Tires: 215/55R17, Tinted Rear Windows, Push-Button Start. Backup Camera. Dual-Zone
+    Automatic Climate Control,Bluetooth Connectivity AM/FM/SiriusXM Audio Power Windows
+    & Locks Buyers are welcome to inspect the vehicle before bidding.'
+  vin: 1N4AL3AP4GC194023
+  mileage: 90713
+  title_status: Clear
+  year: 2016
+  make: NISSAN
+  model: ALTIMA
+  color: SILVER
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 9071
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 1900
+  estimated_value_high: 2800
+  estimated_value_mid: 2250
+  deal_score: 1700
+  deal_pct: 0.756
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 2250
+  comp_wavg: 2124
+  comp_low: 1900
+  comp_high: 2800
+  comp_30d: 2450
+  comp_90d: 1900
+  comp_span_days: 133
+  comp_note: 5 past closes since Aug 10 · median $2,250
+- platform: musick
+  title: 2015 NISSAN ALTIMA - BACKUP CAMERA
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549795/2015-NISSAN-ALTIMA-BACKUP-CAMERA?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3280/3280664_m.jpg?ts=1797893682
+  current_bid: 500
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $550 · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts 2.5L 4-Cylinder, Front-Wheel
+    Drive (FWD), Interior: Beige Leather-Appointed Seats,Wheels: 17-Inch Alloy Wheels,Tires:
+    Farroad 215/55R17, Backup Camera, Heated Front Seats, Dual-Zone Automatic Climate
+    Control, Push-Button Start, USB/AUX, Fog Lights, Chrome Accents & Tinted Rear
+    Windows..'
+  vin: 1N4AL3AP5FC249920
+  mileage: 126856
+  title_status: null
+  year: 2015
+  make: NISSAN
+  model: ALTIMA
+  color: GOLD
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: FWD
+  body: Sedans
+  clean_title: false
+  miles_per_year: 11532
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: 1862
+  estimated_value_high: 2662
+  estimated_value_mid: 2075
+  deal_score: 1575
+  deal_pct: 0.759
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 6
+  comp_median: 2075
+  comp_wavg: 2258
+  comp_low: 1862
+  comp_high: 2662
+  comp_30d: 2450
+  comp_90d: 1875
+  comp_span_days: 133
+  comp_note: 6 past closes since Aug 10 · median $2,075
+- platform: musick
+  title: 'Lot #699: Winchester Model 12 12-Gauge Pump-Action Shotgun, 30" Barrel,
+    Full Choke, 1947 Manufacture'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/549786/Winchester-Model-12-12-Gauge-Pump-Action-Shotgun-30-Barrel-Full-Choke-1947-Manufacture?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3280/3280236_m.jpg?ts=1797608676
+  current_bid: 80
+  num_bids: 6
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $85 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Shotgun (birds)
+  rare: false
+  estimated_value_low: 208
+  estimated_value_high: 315
+  estimated_value_mid: 280
+  deal_score: 200
+  deal_pct: 0.714
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 23
+  comp_median: 280
+  comp_wavg: 276
+  comp_low: 208
+  comp_high: 315
+  comp_30d: 285
+  comp_90d: 280
+  comp_span_days: 144
+  comp_note: 23 past closes since Jul 31 · median $280
+- platform: musick
+  title: 'Beretta APX 9mm Pistol, Striker-Fired, 4.25" Barrel, 3 Magazines, Hard Case,
+    SN: A081102X'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548564/Beretta-APX-9mm-Pistol-Striker-Fired-4-25-Barrel-3-Magazines-Hard-Case-SN-A081102X?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273863_m.jpg?ts=1797468307
+  current_bid: 170
+  num_bids: 8
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $175 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 249
+  estimated_value_high: 480
+  estimated_value_mid: 350
+  deal_score: 180
+  deal_pct: 0.514
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 4
+  comp_median: 350
+  comp_wavg: 387
+  comp_low: 249
+  comp_high: 480
+  comp_30d: 440
+  comp_90d: 440
+  comp_span_days: 102
+  comp_note: 4 past closes since Sep 11 · median $350
+- platform: musick
+  title: 'Lot #1001: Ruger 9E 9mm Semi-Auto Pistol, 4.14" Barrel, 17-Round Magazine,
+    Serial #335-54556'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550236/Ruger-9E-9mm-Semi-Auto-Pistol-4-14-Barrel-17-Round-Magazine-Serial-335-54556?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283754_m.jpg?ts=1797908455
+  current_bid: 50
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $55 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 175
+  estimated_value_high: 258
+  estimated_value_mid: 202
+  deal_score: 152
+  deal_pct: 0.752
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 26
+  comp_median: 202
+  comp_wavg: 230
+  comp_low: 175
+  comp_high: 258
+  comp_30d: 190
+  comp_90d: 192
+  comp_span_days: 144
+  comp_note: 26 past closes since Jul 31 · median $202
+- platform: musick
+  title: 'Lot #1002: Taurus G2C 9mm Semi-Automatic Pistol, 12+1 Capacity, Adjustable
+    3-Dot Sights'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550237/Taurus-G2C-9mm-Semi-Automatic-Pistol-12-1-Capacity-Adjustable-3-Dot-Sights?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283764_m.jpg?ts=1797908569
+  current_bid: 60
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $65 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 160
+  estimated_value_high: 232
+  estimated_value_mid: 192
+  deal_score: 132
+  deal_pct: 0.688
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 32
+  comp_median: 192
+  comp_wavg: 202
+  comp_low: 160
+  comp_high: 232
+  comp_30d: 192
+  comp_90d: 180
+  comp_span_days: 124
+  comp_note: 32 past closes since Aug 20 · median $192
+- platform: musick
+  title: 'Lot #1000: Stevens Model 95 12 Gauge Single-Shot Shotgun with 28" Barrel
+    and Allen Soft Case'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550235/Stevens-Model-95-12-Gauge-Single-Shot-Shotgun-with-28-Barrel-and-Allen-Soft-Case?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283745_m.jpg?ts=1797908450
+  current_bid: 50
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $55 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Shotgun (birds)
+  rare: false
+  estimated_value_low: 116
+  estimated_value_high: 241
+  estimated_value_mid: 168
+  deal_score: 118
+  deal_pct: 0.702
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 4
+  comp_median: 168
+  comp_wavg: 247
+  comp_low: 116
+  comp_high: 241
+  comp_30d: 278
+  comp_90d: 278
+  comp_span_days: 144
+  comp_note: 4 past closes since Jul 31 · median $168
+- platform: musick
+  title: 'Lot #4000: Smith & Wesson SD9 VE 9MM Pistol, 4" Barrel, Stainless Slide'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547822/Smith-Wesson-SD9-VE-9MM-Pistol-4-Barrel-Stainless-Slide?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268928_m.jpg?ts=1797382519
+  current_bid: 155
+  num_bids: 7
+  close_time: null
+  auction_ends_at: '2026-12-23T00:00:01Z'
+  category: Firearms
+  description: 'Asking bid $160 · Time left: 4h 10m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 205
+  estimated_value_high: 270
+  estimated_value_mid: 230
+  deal_score: 75
+  deal_pct: 0.326
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 13
+  comp_median: 230
+  comp_wavg: 231
+  comp_low: 205
+  comp_high: 270
+  comp_30d: 230
+  comp_90d: 230
+  comp_span_days: 146
+  comp_note: 13 past closes since Jul 28 · median $230
+- platform: musick
+  title: 'Lot #4002: SCCY CPX-2 9MM Pistol, 3.1" Barrel, DAO, Polymer Frame, Serial
+    C003594'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547824/SCCY-CPX-2-9MM-Pistol-3-1-Barrel-DAO-Polymer-Frame-Serial-C003594?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268946_m.jpg?ts=1797382607
+  current_bid: 115
+  num_bids: 11
+  close_time: null
+  auction_ends_at: '2026-12-22T23:59:01Z'
+  category: Firearms
+  description: 'Asking bid $120 · Time left: 4h 9m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 155
+  estimated_value_high: 190
+  estimated_value_mid: 165
+  deal_score: 50
+  deal_pct: 0.303
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 9
+  comp_median: 165
+  comp_wavg: 184
+  comp_low: 155
+  comp_high: 190
+  comp_30d: 180
+  comp_90d: 180
+  comp_span_days: 139
+  comp_note: 9 past closes since Aug 4 · median $165
+- platform: musick
+  title: 'Lot #4003: Taurus G3 9MM Semi-Automatic Pistol, 4" Barrel, Polymer Frame,
+    Matte Black, SN: ADD244506'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547825/Taurus-G3-9MM-Semi-Automatic-Pistol-4-Barrel-Polymer-Frame-Matte-Black-SN-ADD244506?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268955_m.jpg?ts=1797382616
+  current_bid: 155
+  num_bids: 16
+  close_time: null
+  auction_ends_at: '2026-12-22T23:59:01Z'
+  category: Firearms
+  description: 'Asking bid $160 · Time left: 4h 9m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 160
+  estimated_value_high: 232
+  estimated_value_mid: 192
+  deal_score: 37
+  deal_pct: 0.193
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 32
+  comp_median: 192
+  comp_wavg: 203
+  comp_low: 160
+  comp_high: 232
+  comp_30d: 192
+  comp_90d: 180
+  comp_span_days: 124
+  comp_note: 32 past closes since Aug 20 · median $192
+- platform: musick
+  title: 'Lot #4004: Hi-Point C9 9MM Semi-Automatic Pistol, 3.5" Barrel, Serial Number:
+    P1789864'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547826/Hi-Point-C9-9MM-Semi-Automatic-Pistol-3-5-Barrel-Serial-Number-P1789864?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268964_m.jpg?ts=1797382710
+  current_bid: 65
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-22T23:59:01Z'
+  category: Firearms
+  description: 'Asking bid $70 · Time left: 4h 9m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 75
+  estimated_value_high: 85
+  estimated_value_mid: 85
+  deal_score: 20
+  deal_pct: 0.235
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 85
+  comp_wavg: 85
+  comp_low: 75
+  comp_high: 85
+  comp_30d: 85
+  comp_90d: 80
+  comp_span_days: 119
+  comp_note: 5 past closes since Aug 24 · median $85
+- platform: musick
+  title: 'Lot #4111: High lift jack. Shop-Vac 10 Gallon 4.0 Peak HP Wet/Dry Vacuum,
+    Corded Electric, No Accessories, ( powered on)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547973/High-lift-jack-Shop-Vac-10-Gallon-4-0-Peak-HP-Wet-Dry-Vacuum-Corded-Electric-No-Accessories-powered-on?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D2
+  image_url: https://bid.musickauction.com/images/lot/3269/3269695_m.jpg?ts=1797386219
+  current_bid: 24
+  num_bids: 17
+  close_time: null
+  auction_ends_at: '2026-12-22T23:10:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $25 · Time left: 3h 12m 19s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 21
+  estimated_value_high: 55
+  estimated_value_mid: 35
+  deal_score: 11
+  deal_pct: 0.314
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: true
+  fetched_at: '2026-12-22'
+  comp_n: 3
+  comp_median: 35
+  comp_wavg: 33
+  comp_low: 21
+  comp_high: 55
+  comp_30d: null
+  comp_90d: 55
+  comp_span_days: 97
+  comp_note: 3 past closes since Sep 15 · median $35
+- platform: musick
+  title: 'Lot #4333: (No compression) Cub Cadet CC148 Garden Tiller, 29cc 4-Cycle
+    Engine, Adjustable 6-12" Tilling Width, Lasko Box Fan (Tested and Works), Ozark
+    Trail lunch box'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548179/No-compression-Cub-Cadet-CC148-Garden-Tiller-29cc-4-Cycle-Engine-Adjustable-6-12-Tilling-Width-Lasko-Box-Fan-Tested-and-Works-Oz?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3270/3270994_m.jpg?ts=1797392419
+  current_bid: 37
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-22T22:01:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $39 · Time left: 2h 3m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 35
+  estimated_value_high: 90
+  estimated_value_mid: 47
+  deal_score: 10
+  deal_pct: 0.213
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 47
+  comp_wavg: 59
+  comp_low: 35
+  comp_high: 90
+  comp_30d: 62
+  comp_90d: 62
+  comp_span_days: 138
+  comp_note: 5 past closes since Aug 6 · median $47
+- platform: musick
+  title: 'Lot #4355: RIDGID HD1200 12-Gallon 5.0 HP Wet/Dry Vacuum with Attachments'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548197/RIDGID-HD1200-12-Gallon-5-0-HP-Wet-Dry-Vacuum-with-Attachments?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D5
+  image_url: https://bid.musickauction.com/images/lot/3271/3271080_m.jpg?ts=1797392847
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-22T21:55:00Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 1h 56m 53s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 5
+  estimated_value_high: 21
+  estimated_value_mid: 14
+  deal_score: 9
+  deal_pct: 0.643
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 19
+  comp_median: 14
+  comp_wavg: 14
+  comp_low: 5
+  comp_high: 21
+  comp_30d: 8
+  comp_90d: 8
+  comp_span_days: 140
+  comp_note: 19 past closes since Aug 3 · median $14
+- platform: musick
+  title: 'Lot #4302: Weed Eater WEB150 7.5A 150 MPH Electric Leaf Blower & Craftsman
+    CMEST900 12" 3.5A String Trimmer'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548153/Weed-Eater-WEB150-7-5A-150-MPH-Electric-Leaf-Blower-Craftsman-CMEST900-12-3-5A-String-Trimmer?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3270/3270865_m.jpg?ts=1797391863
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-22T22:10:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 2h 12m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 10
+  estimated_value_high: 24
+  estimated_value_mid: 13
+  deal_score: 8
+  deal_pct: 0.615
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 3
+  comp_median: 13
+  comp_wavg: 15
+  comp_low: 10
+  comp_high: 24
+  comp_30d: 10
+  comp_90d: 13
+  comp_span_days: 55
+  comp_note: 3 past closes since Oct 27 · median $13
+- platform: musick
+  title: 'Lot #6024: (7) 1943 Lincoln Steel Wheat Cents – San Francisco and Denver
+    Mints'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548596/7-1943-Lincoln-Steel-Wheat-Cents-San-Francisco-and-Denver-Mints?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3274/3274072_m.jpg?ts=1797469221
+  current_bid: 6
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $7 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '1943 Lincoln Steel Wheat Cents from San Francisco and Denver Mints,
+    featuring a zinc-coated steel composition, 0.75-inch (19.05 mm) diameter, 0.095-ounce
+    (2.70 grams) weight, plain edge, and designs by Victor D. Brenner. 7 Coins Coin
+    Make: United States Model: Lincoln Wheat Cent Year: 1943 Mint Mark: S (San Francisco)
+    and D (Denver) Material / Composition: 99% steel with a thin layer of zinc Diameter:
+    0.75 inches (19.05 mm) Weight: 0.095 ounces (2.70 grams) Edge: Plain Obverse Design:
+    Portrait of Abraham Lincoln, inscriptions “IN GOD WE TRUST”, “LIBERTY”, and year
+    “1943” Reverse Design: Two wheat ears flanking “ONE CENT” and “UNITED STATES OF
+    AMERICA”, with “E PLURIBUS UNUM” above Condition / Grade: Circulated, exhibits
+    typical signs of wear Mintage (Number Made): San Francisco Mint: 191,5'
+  vin: null
+  mileage: null
+  title_status: null
+  year: null
+  make: null
+  model: null
+  color: null
+  engine: null
+  cylinders: null
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Manual Car
+  - Classic Project (<=10k)
+  rare: false
+  estimated_value_low: 8
+  estimated_value_high: 16
+  estimated_value_mid: 13
+  deal_score: 7
+  deal_pct: 0.538
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 24
+  comp_median: 13
+  comp_wavg: 15
+  comp_low: 8
+  comp_high: 16
+  comp_30d: null
+  comp_90d: 10
+  comp_span_days: 147
+  comp_note: 24 past closes since Jul 27 · median $13
+- platform: musick
+  title: Milwaukee 0960-20 M12 FUEL Cordless 1.6 Gal Wet/Dry Vacuum, Brushless Motor,
+    12V, (Tested And Powers On) L54AB204879787K
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547831/Milwaukee-0960-20-M12-FUEL-Cordless-1-6-Gal-Wet-Dry-Vacuum-Brushless-Motor-12V-Tested-And-Powers-On-L54AB204879787K?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268988_m.jpg?ts=1797382834
+  current_bid: 41
+  num_bids: 17
+  close_time: null
+  auction_ends_at: '2026-12-22T23:57:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $43 · Time left: 4h 7m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 19
+  estimated_value_high: 81
+  estimated_value_mid: 44
+  deal_score: 3
+  deal_pct: 0.068
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 8
+  comp_median: 44
+  comp_wavg: 57
+  comp_low: 19
+  comp_high: 81
+  comp_30d: 80
+  comp_90d: 27
+  comp_span_days: 104
+  comp_note: 8 past closes since Sep 8 · median $44
+- platform: musick
+  title: 'Lot #4399: Bissell Little Green 1653-4 Portable Deep Cleaner, 48oz Tank
+    with Hose + Propane Weed Torch Kit'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548234/Bissell-Little-Green-1653-4-Portable-Deep-Cleaner-48oz-Tank-with-Hose-Propane-Weed-Torch-Kit?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D5
+  image_url: https://bid.musickauction.com/images/lot/3271/3271408_m.jpg?ts=1797394367
+  current_bid: 22
+  num_bids: 19
+  close_time: null
+  auction_ends_at: '2026-12-22T21:43:00Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $23 · Time left: 1h 44m 53s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 15
+  estimated_value_high: 24
+  estimated_value_mid: 21
+  deal_score: -1
+  deal_pct: -0.048
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 7
+  comp_median: 21
+  comp_wavg: 20
+  comp_low: 15
+  comp_high: 24
+  comp_30d: null
+  comp_90d: 21
+  comp_span_days: 147
+  comp_note: 7 past closes since Jul 27 · median $21
+- platform: musick
+  title: Scotts Elite 415-16SG 16" Manual Reel Lawn Mower with Grass Catcher, 5-Blade
+    Steel Reel, Adjustable Cutting Height (FN D)
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547946/Scotts-Elite-415-16SG-16-Manual-Reel-Lawn-Mower-with-Grass-Catcher-5-Blade-Steel-Reel-Adjustable-Cutting-Height-FN-D?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D2
+  image_url: https://bid.musickauction.com/images/lot/3269/3269565_m.jpg?ts=1797385591
+  current_bid: 14
+  num_bids: 7
+  close_time: null
+  auction_ends_at: '2026-12-22T23:19:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $15 · Time left: 3h 21m 19s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 8
+  estimated_value_high: 11
+  estimated_value_mid: 10
+  deal_score: -4
+  deal_pct: -0.4
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 3
+  comp_median: 10
+  comp_wavg: 10
+  comp_low: 8
+  comp_high: 11
+  comp_30d: 12
+  comp_90d: 11
+  comp_span_days: 133
+  comp_note: 3 past closes since Aug 10 · median $10
+- platform: musick
+  title: 'Lot #4352: Bissell CrossWave Multi-Surface Wet/Dry Vacuum & Mop, 12" Cleaning
+    Path, 25'' Cord'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548194/Bissell-CrossWave-Multi-Surface-Wet-Dry-Vacuum-Mop-12-Cleaning-Path-25-Cord?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3271/3271067_m.jpg?ts=1797392833
+  current_bid: 29
+  num_bids: 17
+  close_time: null
+  auction_ends_at: '2026-12-22T21:56:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $31 · Time left: 1h 58m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: 5
+  estimated_value_high: 21
+  estimated_value_mid: 12
+  deal_score: -17
+  deal_pct: -1.417
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 10
+  comp_median: 12
+  comp_wavg: 14
+  comp_low: 5
+  comp_high: 21
+  comp_30d: 6
+  comp_90d: 15
+  comp_span_days: 147
+  comp_note: 10 past closes since Jul 27 · median $12
+- platform: musick
+  title: 'Lot #6004: Glock 19 Gen 4 9mm Pistol, Austria, 15rd Mag, Original Case,
+    Serial BBFF314'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548567/Glock-19-Gen-4-9mm-Pistol-Austria-15rd-Mag-Original-Case-Serial-BBFF314?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273895_m.jpg?ts=1797468389
+  current_bid: 380
+  num_bids: 29
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $390 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 315
+  estimated_value_high: 400
+  estimated_value_mid: 360
+  deal_score: -20
+  deal_pct: -0.056
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 20
+  comp_median: 360
+  comp_wavg: 355
+  comp_low: 315
+  comp_high: 400
+  comp_30d: 400
+  comp_90d: 360
+  comp_span_days: 144
+  comp_note: 20 past closes since Jul 31 · median $360
+- platform: musick
+  title: Springfield Armory Ronin 4.25" .45 ACP Semi-Automatic Pistol
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548566/Springfield-Armory-Ronin-4-25-45-ACP-Semi-Automatic-Pistol?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273881_m.jpg?ts=1797468323
+  current_bid: 410
+  num_bids: 44
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $420 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: 295
+  estimated_value_high: 410
+  estimated_value_mid: 330
+  deal_score: -80
+  deal_pct: -0.242
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 11
+  comp_median: 330
+  comp_wavg: 401
+  comp_low: 295
+  comp_high: 410
+  comp_30d: 395
+  comp_90d: 370
+  comp_span_days: 146
+  comp_note: 11 past closes since Jul 28 · median $330
+- platform: musick
+  title: 'Lot #401: 2017 FORD FOCUS - TURBOCHARGED!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547797/2017-FORD-FOCUS-TURBOCHARGED?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268214_m.jpg?ts=1797379111
+  current_bid: 3300
+  num_bids: 27
+  close_time: null
+  auction_ends_at: '2026-12-23T00:08:00Z'
+  category: Vehicles
+  description: 'Asking bid $3,400 · Time left: 4h 18m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 - MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 2.0L Turbocharged
+    4 Cylinder, FWD, 6-Speed Manual Transmission, Aftermarket Cold Air Intake, Exhaust
+    Modifications, COBB Tuner Installed W/ Stage 1 & Stage 2 Tunes W/ Various Fuel
+    Type Tunes, Clean Interior, Runs Great, Good Tires!'
+  vin: 1FADP3L97HL284557
+  mileage: null
+  title_status: Clear
+  year: 2017
+  make: FORD
+  model: FOCUS
+  color: BLACK
+  engine: Gas
+  cylinders: '4'
+  transmission: Manual
+  drivetrain: FWD
+  body: Hatchbacks
+  clean_title: true
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: 2075
+  estimated_value_high: 2925
+  estimated_value_mid: 2575
+  deal_score: -725
+  deal_pct: -0.282
+  ai_note: null
+  value_source: closes
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 6
+  comp_median: 2575
+  comp_wavg: 2972
+  comp_low: 2075
+  comp_high: 2925
+  comp_30d: null
+  comp_90d: 2575
+  comp_span_days: 84
+  comp_note: 6 past closes since Sep 28 · median $2,575
+- platform: musick
+  title: 'Lot #1009: 2010 Denver U.S. Mint Uncirculated Coin Set, 14 Coins incl. National
+    Parks and Presidential Dollars'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550244/2010-Denver-U-S-Mint-Uncirculated-Coin-Set-14-Coins-incl-National-Parks-and-Presidential-Dollars?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283807_m.jpg?ts=1797908666
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $6 · Time left: 6d 0h 8m 27s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Old Coins
@@ -24,7 +1109,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-21'
+  fetched_at: '2026-12-22'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -35,15 +1120,632 @@ lots:
   comp_span_days: null
   comp_note: null
 - platform: musick
-  title: NAMPA - 1719 - RIGS, RIDES, & RIFLES SALE!!*** DECEMBER 21, 2026 - 6PM***
-  url: https://bid.musickauction.com/auctions/catalog/id/965
-  image_url: https://bid.musickauction.com/images/auction/932_m.jpg?ts=1797869303
-  current_bid: null
-  num_bids: null
-  close_time: Monday - Dec 21, 2026  6:00pm
-  category: Firearms
-  description: Musick Auction event in Nampa, ID
+  title: 'Lot #1015: 2014 United States Mint Uncirculated Coin Set (Denver Mint)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550250/2014-United-States-Mint-Uncirculated-Coin-Set-Denver-Mint?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283833_m.jpg?ts=1797908795
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $6 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Old Coins
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #1081: (1) Baotree 80CC Gas Backpack Leaf Blower, Model YYJ25065-2'
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549826/1-Baotree-80CC-Gas-Backpack-Leaf-Blower-Model-YYJ25065-2?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3281/3281135_m.jpg?ts=1797895950
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 44
+  comp_wavg: 44
+  comp_low: 42
+  comp_high: 46
+  comp_30d: 44
+  comp_90d: 44
+  comp_span_days: 0
+  comp_note: 2 past closes since Dec 22 · median $44
+- platform: musick
+  title: 'Lot #1093: (1) Baotree 80CC Gas Backpack Leaf Blower, Model YYJ25065-2'
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549838/1-Baotree-80CC-Gas-Backpack-Leaf-Blower-Model-YYJ25065-2?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3281/3281193_m.jpg?ts=1797896211
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 44
+  comp_wavg: 44
+  comp_low: 42
+  comp_high: 46
+  comp_30d: 44
+  comp_90d: 44
+  comp_span_days: 0
+  comp_note: 2 past closes since Dec 22 · median $44
+- platform: musick
+  title: 'Lot #4135: Avanti Black Compact Mini Fridge 3.3 Cu Ft with Locking Bracket,
+    Single Door, Model RM3306B size, doesn''t function,'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547998/Avanti-Black-Compact-Mini-Fridge-3-3-Cu-Ft-with-Locking-Bracket-Single-Door-Model-RM3306B-size-doesn-t-function?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D3
+  image_url: https://bid.musickauction.com/images/lot/3269/3269827_m.jpg?ts=1797386837
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-22T23:01:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 3h 3m 11s'
   agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4277: Mixed Lot: Spark Plugs, Mower Filter, Gerber 4lb, Mariners Stickers,
+    Food Trays, New/Sealed'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548133/Mixed-Lot-Spark-Plugs-Mower-Filter-Gerber-4lb-Mariners-Stickers-Food-Trays-New-Sealed?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3270/3270762_m.jpg?ts=1797391379
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-22T22:16:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 2h 18m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4451: Shop-Vac All Around EZ 4.5 HP 4.5 Gal,( powered on) Folding Hand
+    Truck 300lb, 46" Mulch Cover, Aluminum Crutch, lawn mower mulch cover, crutches,
+    (shelf A)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548279/Shop-Vac-All-Around-EZ-4-5-HP-4-5-Gal-powered-on-Folding-Hand-Truck-300lb-46-Mulch-Cover-Aluminum-Crutch-lawn-mower-mulch-cover-?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D5
+  image_url: https://bid.musickauction.com/images/lot/3271/3271650_m.jpg?ts=1797395551
+  current_bid: 5
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-22T21:28:00Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $6 · Time left: 1h 29m 53s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #6021: Lot of 12 U.S. Buffalo & Shield Nickels, 5¢ Coins (1917–1935,
+    1866–1883), 2 Types, Circulated'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548592/Lot-of-12-U-S-Buffalo-Shield-Nickels-5-Coins-1917-1935-1866-1883-2-Types-Circulated?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3274/3274047_m.jpg?ts=1797469138
+  current_bid: 6
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $7 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Old Coins
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4183: ARROBO Robot Vacuum,'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548046/ARROBO-Robot-Vacuum?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D3
+  image_url: https://bid.musickauction.com/images/lot/3270/3270186_m.jpg?ts=1797388571
+  current_bid: 6
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-22T22:45:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $7 · Time left: 2h 47m 11s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #6012: 1980 Royal Mint Proof Coin Set – 6 Coins, Queen Elizabeth II,
+    Complete in Case'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548579/1980-Royal-Mint-Proof-Coin-Set-6-Coins-Queen-Elizabeth-II-Complete-in-Case?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273968_m.jpg?ts=1797468780
+  current_bid: 8
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $9 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Old Coins
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4159: Mattress Vacuum Cleaner, Portable Electric Lunch Box, 1.5L, 12V/24V/110V/220V,
+    Food Heater, Blue/Gray, CE RoHS Certified, Quest Peanut Butter Coated Candies,
+    Decorative Throw, and Outdoor American Flag'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548022/Mattress-Vacuum-Cleaner-Portable-Electric-Lunch-Box-1-5L-12V-24V-110V-220V-Food-Heater-Blue-Gray-CE-RoHS-Certified-Quest-Peanut-?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D3
+  image_url: https://bid.musickauction.com/images/lot/3269/3269957_m.jpg?ts=1797387406
+  current_bid: 8
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-22T22:53:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $9 · Time left: 2h 55m 11s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 8
+  comp_wavg: 7
+  comp_low: 7
+  comp_high: 9
+  comp_30d: null
+  comp_90d: 6
+  comp_span_days: 111
+  comp_note: 2 past closes since Sep 1 · median $8
+- platform: musick
+  title: 'Lot #4179: Handyhot Model 96 Portable Electric Washer, Chicago Electric
+    Mfg. Co., 115-120V, 1940s-50s, 6lb Capacity (tested, works)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548042/Handyhot-Model-96-Portable-Electric-Washer-Chicago-Electric-Mfg-Co-115-120V-1940s-50s-6lb-Capacity-tested-works?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D3
+  image_url: https://bid.musickauction.com/images/lot/3270/3270168_m.jpg?ts=1797388472
+  current_bid: 8
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-22T22:47:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $9 · Time left: 2h 49m 11s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4516: JET JV-10 Industrial 10-Gallon Wet/Dry Vacuum Cleaner, 120V,
+    1.5 HP, Stainless Steel, Taiwan( powered on)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548338/JET-JV-10-Industrial-10-Gallon-Wet-Dry-Vacuum-Cleaner-120V-1-5-HP-Stainless-Steel-Taiwan-powered-on?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D6
+  image_url: https://bid.musickauction.com/images/lot/3271/3271965_m.jpg?ts=1797397112
+  current_bid: 11
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-22T21:08:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $12 · Time left: 1h 9m 45s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 5
+  comp_wavg: 5
+  comp_low: 5
+  comp_high: 5
+  comp_30d: 5
+  comp_90d: 5
+  comp_span_days: 13
+  comp_note: 1 past close since Dec 9 · median $5
+- platform: musick
+  title: 4-Gauge Carburetor Vacuum Synchronizer Kit, Multi-Adapter Set, 0-30psi Range,
+    for Multi-Cylinder Engines
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547875/4-Gauge-Carburetor-Vacuum-Synchronizer-Kit-Multi-Adapter-Set-0-30psi-Range-for-Multi-Cylinder-Engines?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D1
+  image_url: https://bid.musickauction.com/images/lot/3269/3269217_m.jpg?ts=1797383911
+  current_bid: 14
+  num_bids: 6
+  close_time: null
+  auction_ends_at: '2026-12-22T23:42:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $15 · Time left: 3h 44m 28s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #6018: 10 Eisenhower Dollar Coins - 1776-1976, 1977, 1978, Mixed Circulated
+    Lot, Bicentennial Included'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548588/10-Eisenhower-Dollar-Coins-1776-1976-1977-1978-Mixed-Circulated-Lot-Bicentennial-Included?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3274/3274025_m.jpg?ts=1797468984
+  current_bid: 15
+  num_bids: 7
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $16 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Old Coins
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4199: Homeika All-in-One Pet Grooming Vacuum Kit, 400W, 13kPa Suction,
+    6 Attachments, Light Green'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548062/Homeika-All-in-One-Pet-Grooming-Vacuum-Kit-400W-13kPa-Suction-6-Attachments-Light-Green?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D3
+  image_url: https://bid.musickauction.com/images/lot/3270/3270259_m.jpg?ts=1797388940
+  current_bid: 18
+  num_bids: 5
+  close_time: null
+  auction_ends_at: '2026-12-22T22:40:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $19 · Time left: 2h 42m 11s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4469: Atlas 322 Single-Stage Gas Snow Blower, 3.0 HP, 21" Clearing
+    Width( tested and primed)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548297/Atlas-322-Single-Stage-Gas-Snow-Blower-3-0-HP-21-Clearing-Width-tested-and-primed?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D6
+  image_url: https://bid.musickauction.com/images/lot/3271/3271761_m.jpg?ts=1797396167
+  current_bid: 18
+  num_bids: 4
+  close_time: null
+  auction_ends_at: '2026-12-22T21:22:01Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $19 · Time left: 1h 23m 45s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #6015: Lot of Brilliant Uncirculated US Dollar Coins: Sacagawea 2000-P,
+    2011-P & Susan B. Anthony 1979'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548582/Lot-of-Brilliant-Uncirculated-US-Dollar-Coins-Sacagawea-2000-P-2011-P-Susan-B-Anthony-1979?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273991_m.jpg?ts=1797468898
+  current_bid: 21
+  num_bids: 9
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Jewelry & Valuables
+  description: 'Asking bid $22 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Old Coins
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4740: Remington 14" Limb N'' Trim Electric Chainsaw that is functioning
+    & Shooting Chrony F-1 Chronograph on Heavy Tripod'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548531/Remington-14-Limb-N-Trim-Electric-Chainsaw-that-is-functioning-Shooting-Chrony-F-1-Chronograph-on-Heavy-Tripod?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D8
+  image_url: https://bid.musickauction.com/images/lot/3273/3273221_m.jpg?ts=1797403107
+  current_bid: 31
+  num_bids: 9
+  close_time: null
+  auction_ends_at: '2026-12-22T20:03:59Z'
+  category: Small Engines & Appliances
+  description: 'Asking bid $33 · Time left: 5m 26s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #1003: Czech Brno ZKM 451 Bolt-Action Rifle, .22 LR, Wood Stock, Serial
+    a13466 (Without Bolt)'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550238/Czech-Brno-ZKM-451-Bolt-Action-Rifle-22-LR-Wood-Stock-Serial-a13466-Without-Bolt?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283773_m.jpg?ts=1797908577
+  current_bid: 50
+  num_bids: 1
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Firearms
+  description: 'Asking bid $55 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Rifle (deer)
   rare: false
@@ -57,30 +1759,30 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-21'
-  comp_n: null
-  comp_median: null
-  comp_wavg: null
-  comp_low: null
-  comp_high: null
-  comp_30d: null
-  comp_90d: null
-  comp_span_days: null
-  comp_note: null
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 750
+  comp_wavg: 750
+  comp_low: 750
+  comp_high: 750
+  comp_30d: 750
+  comp_90d: 750
+  comp_span_days: 0
+  comp_note: 1 past close since Dec 22 · median $750
 - platform: musick
-  title: MERIDIAN - 964 - TIMELESS TREASURES! CARS, SUVS, GUNS, STARWARS TROOPER HELMET,
-    PAC-MAN ARCADE CABINET, FINE AUTIQUES, RARE COINS, AND MORE!!  **DECEMBER 28,
-    2026 - 6PM**
-  url: https://bid.musickauction.com/auctions/catalog/id/968
-  image_url: https://bid.musickauction.com/images/auction/935_m.jpg?ts=1797870340
-  current_bid: null
-  num_bids: null
-  close_time: Monday - Dec 28, 2026  6:00pm
-  category: Vehicles
-  description: Musick Auction event in Meridian, ID
+  title: North American Arms .22LR Mini Revolver, Stainless, 1.13" Barrel, 5-Shot,
+    Rosewood Grip, SN G24960
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548562/North-American-Arms-22LR-Mini-Revolver-Stainless-1-13-Barrel-5-Shot-Rosewood-Grip-SN-G24960?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273845_m.jpg?ts=1797468168
+  current_bid: 105
+  num_bids: 12
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $110 · Time left: 6d 5h 5m 46s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
-  - Old Coins
+  - Handguns (other)
   rare: false
   estimated_value_low: null
   estimated_value_high: null
@@ -92,7 +1794,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-21'
+  fetched_at: '2026-12-22'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -102,3 +1804,1063 @@ lots:
   comp_90d: null
   comp_span_days: null
   comp_note: null
+- platform: musick
+  title: 'Lot #4001: Taurus G2S .40 S&W Semi-Automatic Handgun, Serial ABM240578,
+    3.2" Barrel'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547823/Taurus-G2S-40-S-W-Semi-Automatic-Handgun-Serial-ABM240578-3-2-Barrel?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268937_m.jpg?ts=1797382598
+  current_bid: 130
+  num_bids: 6
+  close_time: null
+  auction_ends_at: '2026-12-23T00:00:01Z'
+  category: Firearms
+  description: 'Asking bid $135 · Time left: 4h 10m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 230
+  comp_wavg: 230
+  comp_low: 230
+  comp_high: 230
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: 124
+  comp_note: 1 past close since Aug 20 · median $230
+- platform: musick
+  title: 'Lot #6005: Rossi Rio Bravo .22 LR Lever-Action Rifle, 18" Barrel, Synthetic
+    Stock, Fiber Optic Sights'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548568/Rossi-Rio-Bravo-22-LR-Lever-Action-Rifle-18-Barrel-Synthetic-Stock-Fiber-Optic-Sights?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273906_m.jpg?ts=1797468399
+  current_bid: 215
+  num_bids: 14
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $220 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Rifle (deer)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: Kimber KDS9c 9mm Pistol, Black/Orange G10 Grips, 4.09" Barrel, 2 Mags, Case,
+    SN AD000064
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548560/Kimber-KDS9c-9mm-Pistol-Black-Orange-G10-Grips-4-09-Barrel-2-Mags-Case-SN-AD000064?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273827_m.jpg?ts=1797468079
+  current_bid: 390
+  num_bids: 29
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $400 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Handguns (other)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 650
+  comp_wavg: 650
+  comp_low: 650
+  comp_high: 650
+  comp_30d: 650
+  comp_90d: 650
+  comp_span_days: 21
+  comp_note: 1 past close since Dec 1 · median $650
+- platform: musick
+  title: 'Lot #6001: Rossi R92 Stainless Lever Action Rifle .38/.357, 20" Barrel,
+    Wood Stock, Serial 5GM002432'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548561/Rossi-R92-Stainless-Lever-Action-Rifle-38-357-20-Barrel-Wood-Stock-Serial-5GM002432?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273837_m.jpg?ts=1797468164
+  current_bid: 420
+  num_bids: 19
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $430 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Rifle (deer)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #6003: Remington R-25 Semi-Automatic Rifle, .308 Win, 20" Barrel, Mossy
+    Oak Camo'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548565/Remington-R-25-Semi-Automatic-Rifle-308-Win-20-Barrel-Mossy-Oak-Camo?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273873_m.jpg?ts=1797468316
+  current_bid: 470
+  num_bids: 22
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Firearms
+  description: 'Asking bid $480 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches:
+  - Rifle (deer)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 9
+  comp_wavg: 9
+  comp_low: 9
+  comp_high: 9
+  comp_30d: 9
+  comp_90d: 9
+  comp_span_days: 21
+  comp_note: 1 past close since Dec 1 · median $9
+- platform: musick
+  title: 'Lot #108: 1994 FORD RANGER - LOCAL GOVERNMENT FLEET!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550213/1994-FORD-RANGER-LOCAL-GOVERNMENT-FLEET?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283121_m.jpg?ts=1797905458
+  current_bid: 550
+  num_bids: 2
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $600 · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.3l 4-Cylinder
+    Engine, ( Power Steering Issue) Grey Interior with Grey Leather Bench Seats, Windows
+    Roll Down Smoothly. PREVIEW / PHYSICAL INSPECTION IS STRONGLY RECOMMENDED BEFORE
+    BIDDING. Disclaimer: Ada County employees are not allowed to bid on any Ada County
+    auctions.'
+  vin: 1FTCR10A4RUD66163
+  mileage: 25965
+  title_status: Clear
+  year: 1994
+  make: FORD
+  model: RANGER
+  color: WHITE
+  engine: Gas
+  cylinders: '4'
+  transmission: Manual
+  drivetrain: 2WD
+  body: Trucks
+  clean_title: true
+  miles_per_year: 811
+  car_candidate: true
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 900
+  comp_wavg: 900
+  comp_low: 900
+  comp_high: 900
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: 130
+  comp_note: 1 past close since Aug 14 · median $900
+- platform: musick
+  title: 'Lot #909: 2001 FORD RANGER RUNS GOOD - SHIFTS GREAT!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/969/lot/549291/2001-FORD-RANGER-RUNS-GOOD-SHIFTS-GREAT?url=%2Fauctions%2Fcatalog%2Fid%2F969
+  image_url: https://bid.musickauction.com/images/lot/3277/3277085_m.jpg?ts=1797557780
+  current_bid: 600
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-30T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $650 · Time left: 7d 5h 3m 25s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 2.3L 4 Cylinder,
+    RWD, 5-Speed Manual Transmission, Decent Tires, Runs Good, Shifts Great.'
+  vin: 1FTYR10D51PB52303
+  mileage: 119748
+  title_status: Clear
+  year: 2001
+  make: Ford
+  model: Ranger
+  color: White
+  engine: Gas
+  cylinders: '4'
+  transmission: Manual
+  drivetrain: RWD
+  body: Trucks
+  clean_title: true
+  miles_per_year: 4790
+  car_candidate: true
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 4800
+  comp_wavg: 6878
+  comp_low: 2950
+  comp_high: 6650
+  comp_30d: null
+  comp_90d: 8500
+  comp_span_days: 132
+  comp_note: 2 past closes since Aug 11 · median $4,800
+- platform: musick
+  title: 2017 HONDA PILOT -
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549791/2017-HONDA-PILOT?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3280/3280496_m.jpg?ts=1797892865
+  current_bid: 1250
+  num_bids: 15
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $1,300 · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts Drives & Shifts.3.5L V6 (6-Cylinder).All-Wheel
+    Drive (AWD) White Exterior Black Leather Interior 18-Inch Alloy Wheels 245/60R18
+    Tires Power Sunroof Heated Front Seats Power Driver’s Seat Push-Button Start Touchscreen
+    Infotainment System Bluetooth Connectivity Tri-Zone Automatic Climate Control
+    Third-Row Seating Tinted Rear Windows / Privacy Glass Roof Rails Fog Lights Trailer
+    Hitch Receiver.Buyers are welcome to inspect the vehicle before bidding.'
+  vin: 5FNYF6H53HB076605
+  mileage: null
+  title_status: null
+  year: 2017
+  make: HONDA
+  model: PILOT
+  color: null
+  engine: null
+  cylinders: '6'
+  transmission: null
+  drivetrain: null
+  body: null
+  clean_title: false
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #417: 2009 NISSAN MURANO:4X4 - GOOD TIRES - RUNS GOOD!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547815/2009-NISSAN-MURANO-4X4-GOOD-TIRES-RUNS-GOOD?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268728_m.jpg?ts=1797381504
+  current_bid: 2050
+  num_bids: 30
+  close_time: null
+  auction_ends_at: '2026-12-23T00:02:00Z'
+  category: Vehicles
+  description: 'Asking bid $2,100 · Time left: 4h 12m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 3.5L 6 Cylinder,
+    4x4, Automatic Transmission, Good Tires, Automatic Tailgate, Runs Good.'
+  vin: JN8AZ18W59W148426
+  mileage: 148308
+  title_status: Clear
+  year: 2009
+  make: NISSAN
+  model: MURANO
+  color: WHITE
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: 4x4
+  body: SUVs
+  clean_title: true
+  miles_per_year: 8724
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 1150
+  comp_wavg: 1111
+  comp_low: 925
+  comp_high: 1375
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: 147
+  comp_note: 2 past closes since Jul 27 · median $1,150
+- platform: musick
+  title: 'Lot #402: 2015 FORD F 250 -'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547798/2015-FORD-F-250?url=%2Fauctions%2Fcatalog%2Fid%2F967
+  image_url: https://bid.musickauction.com/images/lot/3268/3268244_m.jpg?ts=1797379234
+  current_bid: 2600
+  num_bids: 34
+  close_time: null
+  auction_ends_at: '2026-12-23T00:07:59Z'
+  category: Vehicles
+  description: 'Asking bid $2,700 · Time left: 4h 18m 49s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Runs, Drives, & Shifts Correctly. 8 Cylinder,
+    Automatic Transmission, Good Tires, Great Utility Truck, Running Lights On Roof,
+    Runs Great.'
+  vin: 1FT7X2B6XFEB59739
+  mileage: null
+  title_status: Clear
+  year: 2015
+  make: FORD
+  model: F 250
+  color: SILVER
+  engine: null
+  cylinders: '8'
+  transmission: null
+  drivetrain: 4x4
+  body: null
+  clean_title: true
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #610: 1977 JEEP CJ-5 - 4X4! MANUAL!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/968/lot/548557/1977-JEEP-CJ-5-4X4-MANUAL?url=%2Fauctions%2Fcatalog%2Fid%2F968
+  image_url: https://bid.musickauction.com/images/lot/3273/3273759_m.jpg?ts=1797467817
+  current_bid: 2600
+  num_bids: 13
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $2,700 · Time left: 6d 5h 5m 46s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts Drives Shifts 3.2L 6 Cylinders. Manual
+    transmission, Drivetrain: 4x4 with manual transfer-case shifter, Roof: Tan/brown
+    soft top with flexible rear and side windows , Interior: Two front bucket seats
+    with two-tone cloth seat covers, basic dashboard and roll bar ,Infotainment: Aftermarket
+    Sony stereo. Wheels/Tires: T/A, 33x12.50R15LT, mounted on black 15-inch aftermarket
+    wheels, Suspension: Lifted suspension / raised off-road stance. Soft brakes noticed.
+    Buyers are strongly encouraged to inspect the vehicle, verify its mechanical and
+    cosmetic condition, and perform their own due diligence before bidding.'
+  vin: null
+  mileage: 61932
+  title_status: Clear
+  year: 1977
+  make: JEEP
+  model: CJ-5
+  color: RED
+  engine: Gas
+  cylinders: '6'
+  transmission: Manual
+  drivetrain: 4x4
+  body: SUVs
+  clean_title: true
+  miles_per_year: 1264
+  car_candidate: true
+  watchlist_matches:
+  - Manual 4x4 Truck
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #105: 2009 DODGE CHARGER - LOCAL POLICE AGENCY!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550210/2009-DODGE-CHARGER-LOCAL-POLICE-AGENCY?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283064_m.jpg?ts=1797905187
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts Drives & Shifts Correctly,5,7L , 8 Cylinders,
+    Retired Police Vehicle, Infotainment Am/ Fm/CD , Manual Knob Climate Control.
+    ..'
+  vin: 2B3LA43T09H533855
+  mileage: 154862
+  title_status: Clear
+  year: 2009
+  make: Dodge
+  model: Charger
+  color: White
+  engine: Gas
+  cylinders: '8'
+  transmission: Auto
+  drivetrain: RWD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 9110
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 13
+  comp_median: 2000
+  comp_wavg: 2201
+  comp_low: 1650
+  comp_high: 2600
+  comp_30d: 1250
+  comp_90d: 1800
+  comp_span_days: 132
+  comp_note: 13 past closes since Aug 11 · median $2,000
+- platform: musick
+  title: 'Lot #110: 2018 HYUNDAI SANTA FE - BLUETOOTH CONNECTIVITY!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550216/2018-HYUNDAI-SANTA-FE-BLUETOOTH-CONNECTIVITY?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283181_m.jpg?ts=1797905696
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.4L GDI 4-Cylinder .All-Wheel
+    Drive (AWD),Light Gray Cloth Interior, 5-Passenger Seating,5-Inch Touchscreen
+    Infotainment System,Bluetooth Connectivity,AM/FM Radio & CD Player,Backup Camera,Steering
+    Wheel Audio & Hands-Free Phone Controls, Cruise Control, Power Windows, Locks
+    & Mirrors,Air Conditioning, 17-Inch Factory Alloy Wheels-Tires: 235/65R17 , Tinted
+    Rear Windows.Buyers are strongly encouraged to perform a thorough mechanical inspection
+    and verify the vehicle’s overall condition and equipment prior to bidding.'
+  vin: 5XYZTDLB4JG542961
+  mileage: 128529
+  title_status: null
+  year: 2018
+  make: HYUNDAI
+  model: SANTA FE
+  color: SILVER
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: AWD
+  body: SUVs
+  clean_title: false
+  miles_per_year: 16066
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 3450
+  comp_wavg: 3394
+  comp_low: 3075
+  comp_high: 3825
+  comp_30d: null
+  comp_90d: 2700
+  comp_span_days: 125
+  comp_note: 2 past closes since Aug 18 · median $3,450
+- platform: musick
+  title: 2017 KIA SORENTO - WHEEL-MOUNTED AUDIO! AWD!
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550218/2017-KIA-SORENTO-WHEEL-MOUNTED-AUDIO-AWD?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283247_m.jpg?ts=1797906026
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: STARTS, DRIVES & SHIFTS. CORRECTLY .3L , 6 Cylinders.All-Wheel
+    Drive (AWD) Interior Beige Leather-Trimmed Interior, Perforated Leather Seat Inserts,Heated
+    Front Seats Push-Button Engine Start/Stop, Dual-Zone Automatic Climate Control,
+    Rear Air Conditioning Controls, Leather-Wrapped Multifunction Steering Wheel Steering-Wheel-Mounted
+    Audio, Phone & Cruise Controls,Woodgrain Interior Trim Accents,Center Console
+    Storage & Cupholders,Power Windows, Door Locks & Mirrors,INFOTAINMENT & Touchscreen
+    Infotainment System,Apple CarPlay & Android Auto Compatibility, Rearview Backup
+    Camera with Parking Guidelines,Bluetooth Hands-Free Phone Connectivity, AM/FM/HD
+    Radio,USB & Auxiliary Audio Inputs,18-inch alloy wheels and 235/60R18. Tires.
+    Buyers are strongly encouraged to conduct a t'
+  vin: 5XYPHDA50HG234833
+  mileage: 158173
+  title_status: Clear
+  year: 2017
+  make: KIA
+  model: Sorento
+  color: MAROON
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: AWD
+  body: SUVs
+  clean_title: true
+  miles_per_year: 17575
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 1
+  comp_median: 1250
+  comp_wavg: 1250
+  comp_low: 1250
+  comp_high: 1250
+  comp_30d: null
+  comp_90d: 1250
+  comp_span_days: 48
+  comp_note: 1 past close since Nov 4 · median $1,250
+- platform: musick
+  title: 'Lot #124: 2002 VOLKSWAGEN PASSAT - ROOF RACKS! HITCH RECEIVER!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550233/2002-VOLKSWAGEN-PASSAT-ROOF-RACKS-HITCH-RECEIVER?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283711_m.jpg?ts=1797908328
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 6d 0h 8m 27s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts. 2.8L V6, Drivetrain:
+    AWD Interior: Gray leather seats, woodgrain trim. Infotainment: AM/FM radio, CD
+    and cassette player. Climate: Automatic climate control.glass sunroof, roof rails
+    and hitch receiver.Wheels / Tires: 16-inch alloys, P205/55R16. An Exhaust noise
+    coming from the front of the vehicle. Buyers are strongly encouraged to conduct
+    a thorough mechanical and cosmetic inspection prior to bidding.'
+  vin: WVWYH63B32E388570
+  mileage: 132475
+  title_status: Clear
+  year: 2002
+  make: VOLKSWAGEN
+  model: PASSAT GLX
+  color: RED
+  engine: Gas
+  cylinders: '6'
+  transmission: Auto
+  drivetrain: AWD
+  body: null
+  clean_title: true
+  miles_per_year: 5520
+  car_candidate: true
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 2013 CHEVROLET MALIBU - CRUISE CONTROL!
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549802/2013-CHEVROLET-MALIBU-CRUISE-CONTROL?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3280/3280918_m.jpg?ts=1797894914
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:00Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.5l 4-Cylinder
+    Engine, Black and Grey Interior with Chrome Accents, Black Cloth Seats, Good Fuel
+    Mileage, Cruise Control'
+  vin: 1G11C5SA9DF309413
+  mileage: 196353
+  title_status: Clear
+  year: 2013
+  make: CHEVROLET
+  model: MALIBU
+  color: Blue
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: 2WD
+  body: Sedans
+  clean_title: true
+  miles_per_year: 15104
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 5
+  comp_median: 2400
+  comp_wavg: 1927
+  comp_low: 1950
+  comp_high: 2450
+  comp_30d: 1450
+  comp_90d: 2400
+  comp_span_days: 75
+  comp_note: 5 past closes since Oct 8 · median $2,400
+- platform: musick
+  title: 'Lot #1087: (1) Baotree 80CC Gas Backpack Leaf Blower, Model YYJ25065-2'
+  url: https://bid.musickauction.com/lot-details/index/catalog/970/lot/549832/1-Baotree-80CC-Gas-Backpack-Leaf-Blower-Model-YYJ25065-2?url=%2Fauctions%2Fcatalog%2Fid%2F970
+  image_url: https://bid.musickauction.com/images/lot/3281/3281164_m.jpg?ts=1797896053
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-29T01:00:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 6d 5h 4m 47s'
+  agency: Musick Auction Co. (Meridian, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 44
+  comp_wavg: 44
+  comp_low: 42
+  comp_high: 46
+  comp_30d: 44
+  comp_90d: 44
+  comp_span_days: 0
+  comp_note: 2 past closes since Dec 22 · median $44
+- platform: musick
+  title: 'Lot #907: 2004 FORD RANGER: GOOD TIRES!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/969/lot/549289/2004-FORD-RANGER-GOOD-TIRES?url=%2Fauctions%2Fcatalog%2Fid%2F969
+  image_url: https://bid.musickauction.com/images/lot/3277/3277046_m.jpg?ts=1797557598
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-30T01:00:01Z'
+  category: Vehicles
+  description: 'Starting bid $500 · no bids yet · Time left: 7d 5h 3m 25s'
+  agency: Musick Auction Co. (Nampa, ID)
+  condition_text: '5 MILE TEST DRIVE: Unable To Start, 2.3L 4 Cylinder, RWD, Manual
+    Transmission, Good Tires, Grey Interior, City Of Caldwell Fleet Vehicle!'
+  vin: 1FTYR10D34PB53874
+  mileage: null
+  title_status: Clear
+  year: 2004
+  make: Ford
+  model: Ranger
+  color: White
+  engine: Gas
+  cylinders: '4'
+  transmission: Manual
+  drivetrain: RWD
+  body: Trucks
+  clean_title: true
+  miles_per_year: null
+  car_candidate: false
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 7500
+  comp_wavg: 7312
+  comp_low: 7000
+  comp_high: 8000
+  comp_30d: null
+  comp_90d: 7500
+  comp_span_days: 82
+  comp_note: 2 past closes since Oct 1 · median $7,500
+- platform: musick
+  title: 'Lot #4114: (2) WORX Gas-Powered String Trimmer with Straight Shaft and Recoil
+    Starter'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547976/2-WORX-Gas-Powered-String-Trimmer-with-Straight-Shaft-and-Recoil-Starter?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D2
+  image_url: https://bid.musickauction.com/images/lot/3269/3269714_m.jpg?ts=1797386333
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T23:09:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 3h 11m 19s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4133: Homelite Gas String Trimmer, Curved Shaft,( primed) plus Blue
+    Student Driver Go-Kart Bumper, Mount Plate'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/547996/Homelite-Gas-String-Trimmer-Curved-Shaft-primed-plus-Blue-Student-Driver-Go-Kart-Bumper-Mount-Plate?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D2
+  image_url: https://bid.musickauction.com/images/lot/3269/3269809_m.jpg?ts=1797386818
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T23:02:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 3h 4m 19s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 2
+  comp_median: 5
+  comp_wavg: 5
+  comp_low: 5
+  comp_high: 5
+  comp_30d: null
+  comp_90d: 5
+  comp_span_days: 146
+  comp_note: 2 past closes since Jul 28 · median $5
+- platform: musick
+  title: 'Lot #4271: Mixed Lot: Spark Plugs, Mower Filter, Gerber 4lb, Mariners Stickers,
+    Food Trays, New/Sealed'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548128/Mixed-Lot-Spark-Plugs-Mower-Filter-Gerber-4lb-Mariners-Stickers-Food-Trays-New-Sealed?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3270/3270738_m.jpg?ts=1797391261
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T22:18:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 2h 20m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4274: Mixed Lot: Spark Plugs, Mower Filter, Gerber 4lb, Mariners Stickers,
+    Food Trays, New/Sealed'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548130/Mixed-Lot-Spark-Plugs-Mower-Filter-Gerber-4lb-Mariners-Stickers-Food-Trays-New-Sealed?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D4
+  image_url: https://bid.musickauction.com/images/lot/3270/3270748_m.jpg?ts=1797391273
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T22:17:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 2h 19m 2s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4432: 48cm Car Wash High Pressure Washer Wand LI-0802001L, Stainless,
+    Max 4350 PSI, Yellow Handle, Four Leather Wallets, Two Ornaments, and Miscellaneous
+    Tools, Jierku Men''s Suspenders, ALUMAWALLET Red RFID, Snap Wallet, Palm Style
+    Pouch – Accessories Lot'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548265/48cm-Car-Wash-High-Pressure-Washer-Wand-LI-0802001L-Stainless-Max-4350-PSI-Yellow-Handle-Four-Leather-Wallets-Two-Ornaments-and-?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D5
+  image_url: https://bid.musickauction.com/images/lot/3271/3271558_m.jpg?ts=1797395120
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T21:32:00Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 1h 33m 53s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: null
+  comp_median: null
+  comp_wavg: null
+  comp_low: null
+  comp_high: null
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: null
+  comp_note: null
+- platform: musick
+  title: 'Lot #4510: Craftsman 20" Manual Reel Mower, Homelite 25cc Gas Trimmer, Curved
+    Shaft, 17" Cut Width( tested and primed'
+  url: https://bid.musickauction.com/lot-details/index/catalog/967/lot/548332/Craftsman-20-Manual-Reel-Mower-Homelite-25cc-Gas-Trimmer-Curved-Shaft-17-Cut-Width-tested-and-primed?url=%2Fauctions%2Fcatalog%2Fid%2F967%3Fitems%3D100%26page%3D6
+  image_url: https://bid.musickauction.com/images/lot/3271/3271928_m.jpg?ts=1797396903
+  current_bid: null
+  num_bids: 0
+  close_time: null
+  auction_ends_at: '2026-12-22T21:10:01Z'
+  category: Small Engines & Appliances
+  description: 'Starting bid $5 · no bids yet · Time left: 1h 11m 45s'
+  agency: Musick Auction Co. (Nampa, ID)
+  watchlist_matches: []
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-22'
+  comp_n: 8
+  comp_median: 29
+  comp_wavg: 31
+  comp_low: 18
+  comp_high: 42
+  comp_30d: null
+  comp_90d: 27
+  comp_span_days: 146
+  comp_note: 8 past closes since Jul 28 · median $29
