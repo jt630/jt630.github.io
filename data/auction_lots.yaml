@@ -1,15 +1,15 @@
-generated: '2026-12-23'
+generated: '2026-12-24'
 lots:
 - platform: musick
   title: 'Lot #103: 2016 DODGE CHARGER - GOVERNMENT SURPLUS!'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550208/2016-DODGE-CHARGER-GOVERNMENT-SURPLUS?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283036_m.jpg?ts=1797905063
-  current_bid: 1050
-  num_bids: 12
+  current_bid: 2450
+  num_bids: 37
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $1,100 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $2,500 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Runs, Drives, and Shifts Correctly, Has 5.7L
     8-cylinder Gas Engine. Has Bluetooth, AM/FM Radio, Power Hatch, Power Windows,
@@ -36,14 +36,14 @@ lots:
   estimated_value_low: 4000
   estimated_value_high: 5600
   estimated_value_mid: 4400
-  deal_score: 3350
-  deal_pct: 0.761
+  deal_score: 1950
+  deal_pct: 0.443
   ai_note: null
   value_source: closes
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 5
   comp_median: 4400
   comp_wavg: 5733
@@ -51,7 +51,7 @@ lots:
   comp_high: 5600
   comp_30d: null
   comp_90d: 5600
-  comp_span_days: 145
+  comp_span_days: 146
   comp_note: 5 past closes since Jul 31 · median $4,400
 - platform: musick
   title: 'Lot #105: 2009 DODGE CHARGER - LOCAL POLICE AGENCY!'
@@ -60,9 +60,9 @@ lots:
   current_bid: 550
   num_bids: 2
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:00Z'
+  auction_ends_at: '2026-12-28T20:00:01Z'
   category: Vehicles
-  description: 'Asking bid $600 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $600 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts Drives & Shifts Correctly,5,7L , 8 Cylinders,
     Retired Police Vehicle, Infotainment Am/ Fm/CD , Manual Knob Climate Control.
@@ -95,7 +95,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 13
   comp_median: 2000
   comp_wavg: 2201
@@ -103,7 +103,7 @@ lots:
   comp_high: 2600
   comp_30d: 1250
   comp_90d: 1800
-  comp_span_days: 133
+  comp_span_days: 134
   comp_note: 13 past closes since Aug 11 · median $2,000
 - platform: musick
   title: 'Lot #1000: Stevens Model 95 12 Gauge Single-Shot Shotgun with 28" Barrel
@@ -115,7 +115,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $55 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $55 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Shotgun (birds)
@@ -130,7 +130,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 4
   comp_median: 168
   comp_wavg: 247
@@ -138,7 +138,7 @@ lots:
   comp_high: 241
   comp_30d: 278
   comp_90d: 278
-  comp_span_days: 145
+  comp_span_days: 146
   comp_note: 4 past closes since Jul 31 · median $168
 - platform: musick
   title: 'Lot #1001: Ruger 9E 9mm Semi-Auto Pistol, 4.14" Barrel, 17-Round Magazine,
@@ -150,7 +150,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $95 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $95 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Handguns (other)
@@ -165,7 +165,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 26
   comp_median: 202
   comp_wavg: 230
@@ -173,7 +173,7 @@ lots:
   comp_high: 258
   comp_30d: 190
   comp_90d: 192
-  comp_span_days: 145
+  comp_span_days: 146
   comp_note: 26 past closes since Jul 31 · median $202
 - platform: musick
   title: 'Lot #1002: Taurus G2C 9mm Semi-Automatic Pistol, 12+1 Capacity, Adjustable
@@ -185,7 +185,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $120 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $120 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Handguns (other)
@@ -200,7 +200,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 32
   comp_median: 192
   comp_wavg: 202
@@ -208,7 +208,7 @@ lots:
   comp_high: 232
   comp_30d: 192
   comp_90d: 180
-  comp_span_days: 125
+  comp_span_days: 126
   comp_note: 32 past closes since Aug 20 · median $192
 - platform: musick
   title: 'Lot #1009: 2010 Denver U.S. Mint Uncirculated Coin Set, 14 Coins incl. National
@@ -220,7 +220,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Jewelry & Valuables
-  description: 'Asking bid $8 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $8 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Old Coins
@@ -235,7 +235,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -254,7 +254,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Jewelry & Valuables
-  description: 'Asking bid $8 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $8 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Old Coins
@@ -269,7 +269,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -289,7 +289,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $55 · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $55 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Rifle (deer)
@@ -304,7 +304,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 1
   comp_median: 750
   comp_wavg: 750
@@ -312,128 +312,18 @@ lots:
   comp_high: 750
   comp_30d: 750
   comp_90d: 750
-  comp_span_days: 1
+  comp_span_days: 2
   comp_note: 1 past close since Dec 22 · median $750
-- platform: musick
-  title: 'Lot #110: 2018 HYUNDAI SANTA FE - BLUETOOTH CONNECTIVITY!'
-  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550216/2018-HYUNDAI-SANTA-FE-BLUETOOTH-CONNECTIVITY?url=%2Fauctions%2Fcatalog%2Fid%2F971
-  image_url: https://bid.musickauction.com/images/lot/3283/3283181_m.jpg?ts=1797905696
-  current_bid: 550
-  num_bids: 2
-  close_time: null
-  auction_ends_at: '2026-12-28T20:00:00Z'
-  category: Vehicles
-  description: 'Asking bid $600 · Time left: 5d 0h 32m 2s'
-  agency: Musick Auction Co. (Meridian, ID)
-  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.4L GDI 4-Cylinder .All-Wheel
-    Drive (AWD),Light Gray Cloth Interior, 5-Passenger Seating,5-Inch Touchscreen
-    Infotainment System,Bluetooth Connectivity,AM/FM Radio & CD Player,Backup Camera,Steering
-    Wheel Audio & Hands-Free Phone Controls, Cruise Control, Power Windows, Locks
-    & Mirrors,Air Conditioning, 17-Inch Factory Alloy Wheels-Tires: 235/65R17 , Tinted
-    Rear Windows.Buyers are strongly encouraged to perform a thorough mechanical inspection
-    and verify the vehicle’s overall condition and equipment prior to bidding.'
-  vin: 5XYZTDLB4JG542961
-  mileage: 128529
-  title_status: null
-  year: 2018
-  make: HYUNDAI
-  model: SANTA FE
-  color: SILVER
-  engine: Gas
-  cylinders: '4'
-  transmission: Auto
-  drivetrain: AWD
-  body: SUVs
-  clean_title: false
-  miles_per_year: 16066
-  car_candidate: false
-  watchlist_matches:
-  - Commuter Car (for sister)
-  rare: false
-  estimated_value_low: null
-  estimated_value_high: null
-  estimated_value_mid: null
-  deal_score: null
-  deal_pct: null
-  ai_note: null
-  value_source: null
-  ebay_n: null
-  ebay_median: null
-  flagged: false
-  fetched_at: '2026-12-23'
-  comp_n: 2
-  comp_median: 3450
-  comp_wavg: 3394
-  comp_low: 3075
-  comp_high: 3825
-  comp_30d: null
-  comp_90d: 2700
-  comp_span_days: 126
-  comp_note: 2 past closes since Aug 18 · median $3,450
-- platform: musick
-  title: 'Lot #108: 1994 FORD RANGER - LOCAL GOVERNMENT FLEET!'
-  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550213/1994-FORD-RANGER-LOCAL-GOVERNMENT-FLEET?url=%2Fauctions%2Fcatalog%2Fid%2F971
-  image_url: https://bid.musickauction.com/images/lot/3283/3283121_m.jpg?ts=1797905458
-  current_bid: 1300
-  num_bids: 18
-  close_time: null
-  auction_ends_at: '2026-12-28T20:00:00Z'
-  category: Vehicles
-  description: 'Asking bid $1,350 · Time left: 5d 0h 32m 2s'
-  agency: Musick Auction Co. (Meridian, ID)
-  condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.3l 4-Cylinder
-    Engine, ( Power Steering Issue) Grey Interior with Grey Leather Bench Seats, Windows
-    Roll Down Smoothly. PREVIEW / PHYSICAL INSPECTION IS STRONGLY RECOMMENDED BEFORE
-    BIDDING. Disclaimer: Ada County employees are not allowed to bid on any Ada County
-    auctions.'
-  vin: 1FTCR10A4RUD66163
-  mileage: 25965
-  title_status: Clear
-  year: 1994
-  make: FORD
-  model: RANGER
-  color: WHITE
-  engine: Gas
-  cylinders: '4'
-  transmission: Manual
-  drivetrain: 2WD
-  body: Trucks
-  clean_title: true
-  miles_per_year: 811
-  car_candidate: true
-  watchlist_matches:
-  - Manual Car
-  rare: false
-  estimated_value_low: null
-  estimated_value_high: null
-  estimated_value_mid: null
-  deal_score: null
-  deal_pct: null
-  ai_note: null
-  value_source: null
-  ebay_n: null
-  ebay_median: null
-  flagged: false
-  fetched_at: '2026-12-23'
-  comp_n: 1
-  comp_median: 900
-  comp_wavg: 900
-  comp_low: 900
-  comp_high: 900
-  comp_30d: null
-  comp_90d: null
-  comp_span_days: 131
-  comp_note: 1 past close since Aug 14 · median $900
 - platform: musick
   title: 2017 KIA SORENTO - WHEEL-MOUNTED AUDIO! AWD!
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550218/2017-KIA-SORENTO-WHEEL-MOUNTED-AUDIO-AWD?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283247_m.jpg?ts=1797906026
-  current_bid: null
-  num_bids: 0
+  current_bid: 550
+  num_bids: 2
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:00Z'
+  auction_ends_at: '2026-12-28T20:00:01Z'
   category: Vehicles
-  description: 'Starting bid $500 · no bids yet · Time left: 5d 0h 32m 2s'
+  description: 'Asking bid $600 · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: STARTS, DRIVES & SHIFTS. CORRECTLY .3L , 6 Cylinders.All-Wheel
     Drive (AWD) Interior Beige Leather-Trimmed Interior, Perforated Leather Seat Inserts,Heated
@@ -473,7 +363,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: 1
   comp_median: 1250
   comp_wavg: 1250
@@ -481,8 +371,118 @@ lots:
   comp_high: 1250
   comp_30d: null
   comp_90d: 1250
-  comp_span_days: 49
+  comp_span_days: 50
   comp_note: 1 past close since Nov 4 · median $1,250
+- platform: musick
+  title: 'Lot #110: 2018 HYUNDAI SANTA FE - BLUETOOTH CONNECTIVITY!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550216/2018-HYUNDAI-SANTA-FE-BLUETOOTH-CONNECTIVITY?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283181_m.jpg?ts=1797905696
+  current_bid: 600
+  num_bids: 3
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:00Z'
+  category: Vehicles
+  description: 'Asking bid $650 · Time left: 4d 0h 36m 13s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.4L GDI 4-Cylinder .All-Wheel
+    Drive (AWD),Light Gray Cloth Interior, 5-Passenger Seating,5-Inch Touchscreen
+    Infotainment System,Bluetooth Connectivity,AM/FM Radio & CD Player,Backup Camera,Steering
+    Wheel Audio & Hands-Free Phone Controls, Cruise Control, Power Windows, Locks
+    & Mirrors,Air Conditioning, 17-Inch Factory Alloy Wheels-Tires: 235/65R17 , Tinted
+    Rear Windows.Buyers are strongly encouraged to perform a thorough mechanical inspection
+    and verify the vehicle’s overall condition and equipment prior to bidding.'
+  vin: 5XYZTDLB4JG542961
+  mileage: 128529
+  title_status: null
+  year: 2018
+  make: HYUNDAI
+  model: SANTA FE
+  color: SILVER
+  engine: Gas
+  cylinders: '4'
+  transmission: Auto
+  drivetrain: AWD
+  body: SUVs
+  clean_title: false
+  miles_per_year: 16066
+  car_candidate: false
+  watchlist_matches:
+  - Commuter Car (for sister)
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-24'
+  comp_n: 2
+  comp_median: 3450
+  comp_wavg: 3394
+  comp_low: 3075
+  comp_high: 3825
+  comp_30d: null
+  comp_90d: 2700
+  comp_span_days: 127
+  comp_note: 2 past closes since Aug 18 · median $3,450
+- platform: musick
+  title: 'Lot #108: 1994 FORD RANGER - LOCAL GOVERNMENT FLEET!'
+  url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550213/1994-FORD-RANGER-LOCAL-GOVERNMENT-FLEET?url=%2Fauctions%2Fcatalog%2Fid%2F971
+  image_url: https://bid.musickauction.com/images/lot/3283/3283121_m.jpg?ts=1797905458
+  current_bid: 1300
+  num_bids: 18
+  close_time: null
+  auction_ends_at: '2026-12-28T20:00:01Z'
+  category: Vehicles
+  description: 'Asking bid $1,350 · Time left: 4d 0h 36m 13s'
+  agency: Musick Auction Co. (Meridian, ID)
+  condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.3l 4-Cylinder
+    Engine, ( Power Steering Issue) Grey Interior with Grey Leather Bench Seats, Windows
+    Roll Down Smoothly. PREVIEW / PHYSICAL INSPECTION IS STRONGLY RECOMMENDED BEFORE
+    BIDDING. Disclaimer: Ada County employees are not allowed to bid on any Ada County
+    auctions.'
+  vin: 1FTCR10A4RUD66163
+  mileage: 25965
+  title_status: Clear
+  year: 1994
+  make: FORD
+  model: RANGER
+  color: WHITE
+  engine: Gas
+  cylinders: '4'
+  transmission: Manual
+  drivetrain: 2WD
+  body: Trucks
+  clean_title: true
+  miles_per_year: 811
+  car_candidate: true
+  watchlist_matches:
+  - Manual Car
+  rare: false
+  estimated_value_low: null
+  estimated_value_high: null
+  estimated_value_mid: null
+  deal_score: null
+  deal_pct: null
+  ai_note: null
+  value_source: null
+  ebay_n: null
+  ebay_median: null
+  flagged: false
+  fetched_at: '2026-12-24'
+  comp_n: 1
+  comp_median: 900
+  comp_wavg: 900
+  comp_low: 900
+  comp_high: 900
+  comp_30d: null
+  comp_90d: null
+  comp_span_days: 132
+  comp_note: 1 past close since Aug 14 · median $900
 - platform: musick
   title: 'Lot #124: 2002 VOLKSWAGEN PASSAT - ROOF RACKS! HITCH RECEIVER!'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550233/2002-VOLKSWAGEN-PASSAT-ROOF-RACKS-HITCH-RECEIVER?url=%2Fauctions%2Fcatalog%2Fid%2F971
@@ -492,7 +492,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Starting bid $500 · no bids yet · Time left: 5d 0h 32m 2s'
+  description: 'Starting bid $500 · no bids yet · Time left: 4d 0h 36m 13s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.2.8L V6, Drivetrain:
     AWD. Interior: Gray leather seats, woodgrain trim. Infotainment: AM/FM radio,
@@ -528,7 +528,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -543,7 +543,7 @@ lots:
     PAC-MAN ARCADE CABINET, FINE AUTIQUES, RARE COINS, AND MORE!!  **DECEMBER 28,
     2026 - 6PM**
   url: https://bid.musickauction.com/auctions/catalog/id/968
-  image_url: https://bid.musickauction.com/images/auction/935_m.jpg?ts=1797870340
+  image_url: https://bid.musickauction.com/images/auction/935_m.jpg?ts=1798073839
   current_bid: null
   num_bids: null
   close_time: Monday - Dec 28, 2026  6:00pm
@@ -563,7 +563,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -577,7 +577,7 @@ lots:
   title: NAMPA - 1721 - CARS, TRUCKS, BANK REPOS, FORKLIFT, GUNS, TOOLS, KNIVES, COINS,
     JEWELRY, AND MORE!! ***DECEMBER 29, 2026 - 1PM***
   url: https://bid.musickauction.com/auctions/catalog/id/972
-  image_url: https://bid.musickauction.com/images/auction/939_m.jpg?ts=1797987314
+  image_url: https://bid.musickauction.com/images/auction/939_m.jpg?ts=1798071406
   current_bid: null
   num_bids: null
   close_time: Tuesday - Dec 29, 2026  1:00pm
@@ -597,7 +597,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -612,7 +612,7 @@ lots:
     BLOWER, SINE WAVE INVERTER, GARDEN STATUES, MASSAGE MATS AND MORE!! **DECEMBER
     30, 2026 - 6PM**
   url: https://bid.musickauction.com/auctions/catalog/id/970
-  image_url: https://bid.musickauction.com/images/auction/937_m.jpg?ts=1797987930
+  image_url: https://bid.musickauction.com/images/auction/937_m.jpg?ts=1798070342
   current_bid: null
   num_bids: null
   close_time: Wednesday - Dec 30, 2026  6:00pm
@@ -631,7 +631,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-23'
+  fetched_at: '2026-12-24'
   comp_n: null
   comp_median: null
   comp_wavg: null
