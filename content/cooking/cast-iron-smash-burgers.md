@@ -2,6 +2,7 @@
 title: "Cast Iron Smash Burgers"
 date: 2026-04-16
 description: "No grill, no problem. A cast iron smash burger method that hits hard — plus my sous chef's oven fries that steal the show."
+tags: ["recipe", "cast-iron", "beef"]
 draft: false
 ---
 
