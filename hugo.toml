@@ -328,11 +328,22 @@ title = "Almond Farm"
     [menu.main.params]
       blurb = "A sandbox for experiments that haven't found a home yet"
       page = "/lab/"
+  # Graph is the site-wide link graph of the second brain
+  # (content/graph.md, layouts/page/graph.html, assets/js/brain-graph.js).
+  [[menu.main]]
+    name = "Graph"
+    url = "/graph/"
+    parent = "lab"
+    weight = 2
+    [menu.main.params]
+      icon = "&#128376;"
+      blurb = "Every page and how they link"
+      tone = "pink-light"
   [[menu.main]]
     name = "Brain Lab"
     url = "/brain/"
     parent = "lab"
-    weight = 1
+    weight = 3
     [menu.main.params]
       icon = "&#129504;"
       blurb = "Experiments & WIP"
@@ -341,7 +352,7 @@ title = "Almond Farm"
     name = "Monkeys"
     url = "/monkeys/"
     parent = "lab"
-    weight = 2
+    weight = 4
     [menu.main.params]
       icon = "&#128018;"
       blurb = "Infinite Monkey Theorem"
@@ -350,7 +361,7 @@ title = "Almond Farm"
     name = "Public Health"
     url = "/public-health/"
     parent = "lab"
-    weight = 3
+    weight = 5
     [menu.main.params]
       icon = "&#128300;"
       blurb = "Hidden health–environment links"

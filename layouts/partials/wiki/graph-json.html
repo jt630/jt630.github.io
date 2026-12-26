@@ -1,0 +1,6 @@
+{{- /* Publishes the link graph as /graph/data.json for the graph explorer
+       and the small graph on each note. Returns the resource; reading its
+       .RelPermalink is what writes the file. */ -}}
+{{- $g := partialCached "wiki/graph.html" site -}}
+{{- $json := dict "nodes" $g.nodes "edges" $g.edges | jsonify -}}
+{{- return (resources.FromString "graph/data.json" $json) -}}
