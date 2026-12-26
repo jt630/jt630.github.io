@@ -46,6 +46,7 @@ tire_note: >
 service_log:
   - {date: "2026-12", note: "Replaced the power steering washer (the sealing washer at the pump/hose fitting). That fixed both the power steering problem and the belt squeal."}
   - {date: "2026-12", note: "Oil and filter changed (exact date/mileage not recorded -- add it)."}
+  - {date: "2026-12-11", note: "Bought Subaru ATF for the drain-and-fills and a fuel additive (both mentioned by owner Dec 11)."}
   - {date: "2026-12-16", note: "5EAT drain and fill #1: drained 4.5 qt of brown fluid, refilled about 4.1 qt Subaru ATF. No magnet on the drain plug (normal for this one). Reused the old crush washer because the dealer sold the wrong size. After warm-up it drove well and hit every gear. Dipstick read at the hot minimum when level and barely warm, then looked over-full after driving (aeration or warm expansion suspected). Cold-then-hot recheck planned. Lift-off shudder not yet re-tested."}
 
 symptoms:
@@ -67,6 +68,7 @@ planned_service:
   status: "fill #1 done 2026-12-16; fill #2 pending"
   parts_on_hand:
     - "10 qt Subaru ATF (ATF-HP), about 5-6 qt left after fill #1"
+    - "Fuel additive (bought by 2026-12-11, not yet logged as used)"
     - "Right-size crush washers NOT yet in hand: the dealer gave the wrong ones. Match the old washer's size at a parts counter before fill #2."
   note: "Two drain-and-fills a short drive apart, rather than a flush, since the fluid history is unknown. Specs below are from memory and flagged verify: check the service manual or a Subaru specialist before relying on them."
   steps:
