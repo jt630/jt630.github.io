@@ -1,4 +1,4 @@
-generated: '2026-12-25'
+generated: '2026-12-26'
 lots:
 - platform: musick
   title: 'Lot #103: 2016 DODGE CHARGER - GOVERNMENT SURPLUS!'
@@ -7,9 +7,9 @@ lots:
   current_bid: 2600
   num_bids: 38
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $2,700 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $2,700 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Runs, Drives, and Shifts Correctly, Has 5.7L
     8-cylinder Gas Engine. Has Bluetooth, AM/FM Radio, Power Hatch, Power Windows,
@@ -43,7 +43,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 5
   comp_median: 4400
   comp_wavg: 5733
@@ -51,7 +51,7 @@ lots:
   comp_high: 5600
   comp_30d: null
   comp_90d: 5600
-  comp_span_days: 147
+  comp_span_days: 148
   comp_note: 5 past closes since Jul 31 · median $4,400
 - platform: musick
   title: 'Lot #105: 2009 DODGE CHARGER - LOCAL POLICE AGENCY!'
@@ -60,9 +60,9 @@ lots:
   current_bid: 550
   num_bids: 2
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T19:59:59Z'
   category: Vehicles
-  description: 'Asking bid $600 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $600 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts Drives & Shifts Correctly,5,7L , 8 Cylinders,
     Retired Police Vehicle, Infotainment Am/ Fm/CD , Manual Knob Climate Control.
@@ -95,7 +95,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 13
   comp_median: 2000
   comp_wavg: 2201
@@ -103,19 +103,19 @@ lots:
   comp_high: 2600
   comp_30d: 1250
   comp_90d: 1800
-  comp_span_days: 135
+  comp_span_days: 136
   comp_note: 13 past closes since Aug 11 · median $2,000
 - platform: musick
   title: 'Lot #1000: Stevens Model 95 12 Gauge Single-Shot Shotgun with 28" Barrel
     and Allen Soft Case'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550235/Stevens-Model-95-12-Gauge-Single-Shot-Shotgun-with-28-Barrel-and-Allen-Soft-Case?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283745_m.jpg?ts=1797908450
-  current_bid: 65
-  num_bids: 3
+  current_bid: 85
+  num_bids: 8
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $70 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $90 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Shotgun (birds)
@@ -123,14 +123,14 @@ lots:
   estimated_value_low: 116
   estimated_value_high: 241
   estimated_value_mid: 168
-  deal_score: 103
-  deal_pct: 0.613
+  deal_score: 83
+  deal_pct: 0.494
   ai_note: null
   value_source: closes
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 4
   comp_median: 168
   comp_wavg: 247
@@ -138,19 +138,19 @@ lots:
   comp_high: 241
   comp_30d: 278
   comp_90d: 278
-  comp_span_days: 147
+  comp_span_days: 148
   comp_note: 4 past closes since Jul 31 · median $168
 - platform: musick
   title: 'Lot #1001: Ruger 9E 9mm Semi-Auto Pistol, 4.14" Barrel, 17-Round Magazine,
     Serial #335-54556'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550236/Ruger-9E-9mm-Semi-Auto-Pistol-4-14-Barrel-17-Round-Magazine-Serial-335-54556?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283754_m.jpg?ts=1797908455
-  current_bid: 120
-  num_bids: 10
+  current_bid: 130
+  num_bids: 12
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $125 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $135 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Handguns (other)
@@ -158,14 +158,14 @@ lots:
   estimated_value_low: 175
   estimated_value_high: 258
   estimated_value_mid: 202
-  deal_score: 82
-  deal_pct: 0.406
+  deal_score: 72
+  deal_pct: 0.356
   ai_note: null
   value_source: closes
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 26
   comp_median: 202
   comp_wavg: 230
@@ -173,19 +173,19 @@ lots:
   comp_high: 258
   comp_30d: 190
   comp_90d: 192
-  comp_span_days: 147
+  comp_span_days: 148
   comp_note: 26 past closes since Jul 31 · median $202
 - platform: musick
   title: 'Lot #1002: Taurus G2C 9mm Semi-Automatic Pistol, 12+1 Capacity, Adjustable
     3-Dot Sights'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550237/Taurus-G2C-9mm-Semi-Automatic-Pistol-12-1-Capacity-Adjustable-3-Dot-Sights?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283764_m.jpg?ts=1797908569
-  current_bid: 125
-  num_bids: 11
+  current_bid: 140
+  num_bids: 14
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $130 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $145 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Handguns (other)
@@ -193,14 +193,14 @@ lots:
   estimated_value_low: 160
   estimated_value_high: 232
   estimated_value_mid: 192
-  deal_score: 67
-  deal_pct: 0.349
+  deal_score: 52
+  deal_pct: 0.271
   ai_note: null
   value_source: closes
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 32
   comp_median: 192
   comp_wavg: 202
@@ -208,7 +208,7 @@ lots:
   comp_high: 232
   comp_30d: 192
   comp_90d: 180
-  comp_span_days: 127
+  comp_span_days: 128
   comp_note: 32 past closes since Aug 20 · median $192
 - platform: musick
   title: 'Lot #1009: 2010 Denver U.S. Mint Uncirculated Coin Set, 14 Coins incl. National
@@ -218,9 +218,9 @@ lots:
   current_bid: 7
   num_bids: 4
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Jewelry & Valuables
-  description: 'Asking bid $8 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $8 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Old Coins
@@ -235,7 +235,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -249,12 +249,12 @@ lots:
   title: 'Lot #1015: 2014 United States Mint Uncirculated Coin Set (Denver Mint)'
   url: https://bid.musickauction.com/lot-details/index/catalog/971/lot/550250/2014-United-States-Mint-Uncirculated-Coin-Set-Denver-Mint?url=%2Fauctions%2Fcatalog%2Fid%2F971
   image_url: https://bid.musickauction.com/images/lot/3283/3283833_m.jpg?ts=1797908795
-  current_bid: 7
-  num_bids: 4
+  current_bid: 8
+  num_bids: 5
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Jewelry & Valuables
-  description: 'Asking bid $8 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $9 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Old Coins
@@ -269,7 +269,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -287,9 +287,9 @@ lots:
   current_bid: 50
   num_bids: 1
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Firearms
-  description: 'Asking bid $55 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $55 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   watchlist_matches:
   - Rifle (deer)
@@ -304,7 +304,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 1
   comp_median: 750
   comp_wavg: 750
@@ -312,7 +312,7 @@ lots:
   comp_high: 750
   comp_30d: 750
   comp_90d: 750
-  comp_span_days: 3
+  comp_span_days: 4
   comp_note: 1 past close since Dec 22 · median $750
 - platform: musick
   title: 'Lot #124: 2002 VOLKSWAGEN PASSAT - ROOF RACKS! HITCH RECEIVER!'
@@ -321,9 +321,9 @@ lots:
   current_bid: 500
   num_bids: 1
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $550 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $550 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.2.8L V6, Drivetrain:
     AWD. Interior: Gray leather seats, woodgrain trim. Infotainment: AM/FM radio,
@@ -359,7 +359,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -376,9 +376,9 @@ lots:
   current_bid: 750
   num_bids: 6
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $800 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $800 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts, Drives & Shifts.4L GDI 4-Cylinder .All-Wheel
     Drive (AWD),Light Gray Cloth Interior, 5-Passenger Seating,5-Inch Touchscreen
@@ -415,7 +415,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 2
   comp_median: 3450
   comp_wavg: 3394
@@ -423,7 +423,7 @@ lots:
   comp_high: 3825
   comp_30d: null
   comp_90d: 2700
-  comp_span_days: 128
+  comp_span_days: 129
   comp_note: 2 past closes since Aug 18 · median $3,450
 - platform: musick
   title: 2017 KIA SORENTO - WHEEL-MOUNTED AUDIO! AWD!
@@ -432,9 +432,9 @@ lots:
   current_bid: 800
   num_bids: 7
   close_time: null
-  auction_ends_at: '2026-12-28T20:00:01Z'
+  auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $850 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $850 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: STARTS, DRIVES & SHIFTS. CORRECTLY .3L , 6 Cylinders.All-Wheel
     Drive (AWD) Interior Beige Leather-Trimmed Interior, Perforated Leather Seat Inserts,Heated
@@ -474,7 +474,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 1
   comp_median: 1250
   comp_wavg: 1250
@@ -482,7 +482,7 @@ lots:
   comp_high: 1250
   comp_30d: null
   comp_90d: 1250
-  comp_span_days: 51
+  comp_span_days: 52
   comp_note: 1 past close since Nov 4 · median $1,250
 - platform: musick
   title: 'Lot #108: 1994 FORD RANGER - LOCAL GOVERNMENT FLEET!'
@@ -493,7 +493,7 @@ lots:
   close_time: null
   auction_ends_at: '2026-12-28T20:00:00Z'
   category: Vehicles
-  description: 'Asking bid $1,350 · Time left: 3d 0h 48m 9s'
+  description: 'Asking bid $1,350 · Time left: 2d 2h 4m 6s'
   agency: Musick Auction Co. (Meridian, ID)
   condition_text: '5-MILE TEST DRIVE: Starts, Drives, Shifts Correctly, 2.3l 4-Cylinder
     Engine, ( Power Steering Issue) Grey Interior with Grey Leather Bench Seats, Windows
@@ -528,7 +528,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: 1
   comp_median: 900
   comp_wavg: 900
@@ -536,7 +536,7 @@ lots:
   comp_high: 900
   comp_30d: null
   comp_90d: null
-  comp_span_days: 133
+  comp_span_days: 134
   comp_note: 1 past close since Aug 14 · median $900
 - platform: musick
   title: MERIDIAN - 964 - TIMELESS TREASURES! CARS, SUVS, GUNS, STARWARS TROOPER HELMET,
@@ -563,7 +563,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -597,7 +597,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
@@ -631,7 +631,7 @@ lots:
   ebay_n: null
   ebay_median: null
   flagged: false
-  fetched_at: '2026-12-25'
+  fetched_at: '2026-12-26'
   comp_n: null
   comp_median: null
   comp_wavg: null
