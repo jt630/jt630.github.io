@@ -378,3 +378,12 @@ title = "Almond Farm"
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+    # Math for the notes: $$ … $$ and \[ … \] for display, \( … \) inline.
+    # Passthrough keeps them out of the Markdown renderer; KaTeX draws them
+    # (layouts/partials/math.html). Single $ is deliberately not a
+    # delimiter, so prices on other pages are untouched.
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['\[', '\]'], ['$$', '$$']]
+        inline = [['\(', '\)']]
