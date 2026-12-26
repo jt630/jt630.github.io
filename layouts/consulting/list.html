@@ -52,7 +52,9 @@
     <div class="consult-services">
       {{ range .Params.services }}
       <div class="consult-service">
-        <h3>{{ .name }}</h3>
+        {{ $name := .name }}{{ $svc := false }}
+        {{ with .url }}{{ $svc = site.GetPage . }}{{ end }}
+        {{ if $svc }}<h3><a href="{{ $svc.RelPermalink }}">{{ $name }}</a></h3>{{ else }}<h3>{{ $name }}</h3>{{ end }}
         <p>{{ .text }}</p>
       </div>
       {{ end }}
