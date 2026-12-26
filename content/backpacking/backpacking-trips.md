@@ -15,7 +15,7 @@ Rugged range above Hells Canyon, west of Riggins. Big payoff views straight down
 
 The classic. Alice-Toxaway Loop and the Sawtooth Lake trail are the big ones. Closer to Stanley (~2.5-3 hrs from Boise). Permits/quotas may apply for some trailheads in peak season — need to check.
 
-Also worth noting: the west side out of Atlanta is a lot quieter than the Stanley trailheads, and permits there are free and self-issued with no quota. Full plan written up in [Queens River Loop]({{< ref "queens-river-loop" >}}).
+Also worth noting: the west side out of Atlanta is a lot quieter than the Stanley trailheads, and permits there are free and self-issued with no quota. Full plan written up in [Queens River Loop](/backpacking/queens-river-loop/).
 
 ## White Clouds
 
@@ -41,6 +41,7 @@ Went with the White Clouds. Route:
 - All fish caught were small (Fish and Game gave the go-ahead to keep a fire and eat what we caught, for the sizes/growth we were seeing).
 - Baker Lake had a lot of deadfall in the water — excellent trout fishing, also excellent snags.
 - Best flies: elk hair caddis and an Adams, both small — size 18 max.
+- For rivers closer to home, the [Fishing Report](/fishing/) rates spots by live flow, water temperature and weather.
 
 ### Other notes
 
@@ -52,7 +53,9 @@ Pending — someone tracked daily mileage, elevation gain/drop, and pace for thi
 
 ## Packing checklist
 
-Reusable list — check off before each trip, adjust per trip length/season.
+Reusable list — check off before each trip, adjust per trip length/season. For
+trips out of the car, the two-box [Car Camping Checklist](/backpacking/car-camping-checklist/)
+is the shorter list.
 
 **Shelter & sleep**
 

@@ -92,6 +92,7 @@ Budget 3–4 hours from Boise, not the 2 the distance implies. FSR 268 is narrow
 - [ ] Call Idaho City Ranger District — **(208) 392-6681** — for FSR 268 / FSR 206 conditions, current fire restriction stage, new closures
 - [ ] Confirm the Wapiti Fire closure doesn't reach this loop (it's affected the Grandjean side, far north end — shouldn't touch us, but confirm)
 - [ ] Lock dates and group size
+- [ ] Pack from the [Backpacking Trips checklist](/backpacking/backpacking-trips/#packing-checklist)
 - [ ] Verify Day 2 / Day 3 mileages against a real topo — those two are estimated from surrounding segments and mapped lake positions, unlike Days 1/4/5 which come from a logged trip report
 - [ ] Fishing licenses — no idea what's in these lakes yet, worth asking the ranger district
 
