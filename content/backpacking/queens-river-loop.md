@@ -81,7 +81,7 @@ Budget 3–4 hours from Boise, not the 2 the distance implies. FSR 268 is narrow
 ## Logistics
 
 - **Permit** — free, self-issued at the registration box at the trailhead or wilderness boundary. No quota, no reservation, no fee.
-- **Fire restrictions** — Boise NF was at **Stage 1** as of writing, which means no campfires at the lake camps. Stove only.
+- **Fire restrictions** — Boise NF was at **Stage 1** in August 2026 (check the current stage before you go), which means no campfires at the lake camps. Stove only.
 - **Water** — abundant at every lake and above the burn. Dry stretches are the lower Little Queens (Day 1) and lower Queens (Day 5).
 - **Bears** — black bear only, no grizzlies. Hang or canister.
 - **Navigation** — download offline maps before leaving pavement. No cell service in Atlanta, let alone the wilderness. The two spots the tread genuinely disappears: marshy ground below High Pass, and the deadfall on the Queens River side.
