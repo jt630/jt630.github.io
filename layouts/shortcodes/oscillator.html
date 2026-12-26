@@ -1,0 +1,104 @@
+{{- /* Playground: a second-order system's step response with live sliders.
+       Usage in a note: {{< oscillator >}} or {{< oscillator zeta="0.3" wn="2" >}}
+       Solves x'' + 2ζω x' + ω² x = ω² u(t) for a unit step u with RK4 and
+       shows overshoot, peak time and 2% settling time, plus the same system
+       as a mass–spring–damper (m = 1 kg) and a series RLC (L = 1 H). */ -}}
+{{- $id := printf "osc-%d" .Ordinal -}}
+{{- $zeta := .Get "zeta" | default "0.3" -}}
+{{- $wn := .Get "wn" | default "2" -}}
+<div class="playground" id="{{ $id }}">
+  <div class="playground-head">Playground · step response of a second-order system</div>
+  <canvas width="800" height="220" aria-label="Plot of x(t) after a unit step"></canvas>
+  <div class="playground-controls">
+    <label>Damping ratio ζ = <span data-out="zeta"></span>
+      <input type="range" data-in="zeta" min="0.02" max="2.5" step="0.01" value="{{ $zeta }}">
+    </label>
+    <label>Natural frequency ω<sub>n</sub> = <span data-out="wn"></span> rad/s
+      <input type="range" data-in="wn" min="0.5" max="6" step="0.1" value="{{ $wn }}">
+    </label>
+  </div>
+  <div class="playground-readout">
+    <span><b>regime</b> <span data-out="regime"></span></span>
+    <span><b>overshoot</b> <span data-out="os"></span></span>
+    <span><b>peak</b> <span data-out="tp"></span></span>
+    <span><b>settles (2%)</b> <span data-out="ts"></span></span>
+  </div>
+  <div class="playground-readout">
+    <span><b>mass–spring</b> m = 1 kg, c = <span data-out="c"></span> N·s/m, k = <span data-out="k"></span> N/m</span>
+    <span><b>series RLC</b> L = 1 H, R = <span data-out="r"></span> Ω, C = <span data-out="cap"></span> F</span>
+  </div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('{{ $id }}');
+  if (!root) return;
+  var cv = root.querySelector('canvas'), ctx = cv.getContext('2d');
+  var zIn = root.querySelector('[data-in=zeta]'), wIn = root.querySelector('[data-in=wn]');
+  function out(k, v) { root.querySelector('[data-out=' + k + ']').textContent = v; }
+  function fmt(v, d) { return isFinite(v) ? v.toFixed(d) : '—'; }
+
+  function simulate(z, w, T, N) {
+    var dt = T / N, x = 0, v = 0, xs = [0];
+    function acc(x, v) { return w * w * (1 - x) - 2 * z * w * v; }
+    for (var i = 0; i < N; i++) {
+      var k1x = v, k1v = acc(x, v);
+      var k2x = v + k1v * dt / 2, k2v = acc(x + k1x * dt / 2, v + k1v * dt / 2);
+      var k3x = v + k2v * dt / 2, k3v = acc(x + k2x * dt / 2, v + k2v * dt / 2);
+      var k4x = v + k3v * dt, k4v = acc(x + k3x * dt, v + k3v * dt);
+      x += dt / 6 * (k1x + 2 * k2x + 2 * k3x + k4x);
+      v += dt / 6 * (k1v + 2 * k2v + 2 * k3v + k4v);
+      xs.push(x);
+    }
+    return xs;
+  }
+
+  function draw() {
+    var z = parseFloat(zIn.value), w = parseFloat(wIn.value);
+    var dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var T = Math.min(60, Math.max(6, 10 / (z * w), 4 * 2 * Math.PI / w));
+    var N = 1200, xs = simulate(z, w, T, N), dt = T / N;
+    var peak = 0, tp = NaN, ts = 0;
+    xs.forEach(function (x, i) {
+      if (x > peak) { peak = x; tp = i * dt; }
+      if (Math.abs(x - 1) > 0.02) ts = (i + 1) * dt;
+    });
+    var yMax = Math.max(1.25, peak * 1.08), padL = 34, padB = 22, pw = W - padL - 8, ph = H - padB - 8;
+    function X(t) { return padL + t / T * pw; }
+    function Y(x) { return 8 + ph - x / yMax * ph; }
+
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(204,255,0,0.08)';
+    ctx.fillRect(padL, Y(1.02), pw, Y(0.98) - Y(1.02));
+    ctx.strokeStyle = 'rgba(245,240,235,0.25)'; ctx.lineWidth = 1;
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(padL, Y(1)); ctx.lineTo(padL + pw, Y(1)); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.beginPath(); ctx.moveTo(padL, 8); ctx.lineTo(padL, 8 + ph); ctx.lineTo(padL + pw, 8 + ph); ctx.stroke();
+    ctx.fillStyle = 'rgba(245,240,235,0.6)'; ctx.font = '11px Courier New, monospace';
+    ctx.textAlign = 'right'; ctx.fillText('1', padL - 6, Y(1) + 4); ctx.fillText('0', padL - 6, Y(0) + 4);
+    ctx.textAlign = 'center';
+    for (var s = 0; s <= 4; s++) ctx.fillText((T * s / 4).toFixed(1) + 's', X(T * s / 4), H - 6);
+    ctx.strokeStyle = '#FF2D8A'; ctx.lineWidth = 2;
+    ctx.beginPath();
+    xs.forEach(function (x, i) { var px = X(i * dt), py = Y(x); if (i) ctx.lineTo(px, py); else ctx.moveTo(px, py); });
+    ctx.stroke();
+    if (ts > 0 && ts < T) {
+      ctx.strokeStyle = 'rgba(212,175,55,0.7)'; ctx.setLineDash([2, 3]);
+      ctx.beginPath(); ctx.moveTo(X(ts), 8); ctx.lineTo(X(ts), 8 + ph); ctx.stroke(); ctx.setLineDash([]);
+    }
+
+    out('zeta', z.toFixed(2)); out('wn', w.toFixed(1));
+    out('regime', z < 0.995 ? 'underdamped: rings' : (z <= 1.005 ? 'critically damped' : 'overdamped: crawls'));
+    out('os', peak > 1.0005 ? fmt((peak - 1) * 100, 1) + '%' : 'none');
+    out('tp', peak > 1.0005 ? fmt(tp, 2) + ' s' : '—');
+    out('ts', ts < T ? fmt(ts, 2) + ' s' : '> ' + T.toFixed(0) + ' s');
+    out('c', fmt(2 * z * w, 2)); out('k', fmt(w * w, 2));
+    out('r', fmt(2 * z * w, 2)); out('cap', fmt(1 / (w * w), 3));
+  }
+  zIn.addEventListener('input', draw); wIn.addEventListener('input', draw);
+  window.addEventListener('resize', draw);
+  draw();
+})();
+</script>

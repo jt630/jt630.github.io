@@ -1,0 +1,9 @@
+{{- /* KaTeX for pages with math: every note, and any page with math: true.
+       Write display math as $$ … $$ or \[ … \], inline math as \( … \).
+       Single $ is left alone so prices stay prices. The goldmark
+       passthrough extension in hugo.toml keeps these spans out of the
+       Markdown renderer; KaTeX's auto-render draws them in the browser. */ -}}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.getElementById('main'), {delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}], throwOnError: false});"></script>
