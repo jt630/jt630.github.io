@@ -5,7 +5,7 @@
 year: 2011
 model: "Outback 3.6R"
 trim: null            # Premium or Limited — check the badge/interior
-vin: null             # fill in from the dash / door jamb
+vin: null             # leave empty: the repo and site are public (see forester_history.yaml)
 engine: "3.6L EZ36 flat-six (H6), ~256 hp / ~247 lb-ft"
 transmission: "5-speed automatic (5EAT), with manual-shift gate"
 drivetrain: "Symmetrical AWD (3.6R + 5EAT uses variable torque distribution, VTD)"
