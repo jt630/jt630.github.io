@@ -282,7 +282,9 @@ Pulled from the menu and packing notes above — what to actually buy before Fri
 
 ## Packing — the glamping delta
 
-Everything the ultralight list deliberately leaves at home:
+Everything the ultralight list ([Backpacking Trips](/backpacking/backpacking-trips/#packing-checklist))
+deliberately leaves at home. The two boxes that stay packed for every car trip are on the
+[Car Camping Checklist](/backpacking/car-camping-checklist/).
 
 - [ ] Cot or thick air mattress, real pillows, actual blanket
 - [ ] Canopy or shade tarp
