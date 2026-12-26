@@ -73,14 +73,24 @@ showcase:
   - path: "/brain/"
     note: "Experiments and works in progress, out in the open."
 
-# Draft offers, to confirm or replace before this page goes live.
+# Draft offers, to confirm or replace before this page goes live. Names
+# match the launch plan's packages; prices stay off the page until set.
+# A service's url links its card when that page exists (a draft page
+# doesn't, so the card shows unlinked rather than as a dead link).
 services:
-  - name: "Getting started"
-    text: "One-on-one sessions to pick the right AI tools for how you already work and learn to use them well."
-  - name: "Get organized"
-    text: "Set up notes, checklists and small automations so your projects, home or business keep track of themselves."
-  - name: "Explore a project"
-    text: "Take one idea you've been curious about and build it out together, learning the AI workflow as we go."
+  - name: "Systems and AI Bottleneck Audit"
+    text: "Half a day at your business and a one-page roadmap of the top 3 places work gets stuck, with the fix and the time saved for each."
+    url: "/consulting/audit"
+  - name: "AI Jumpstart"
+    text: "A 90-minute one-on-one, a written plan of 3 to 5 quick wins, and one tool set up live."
+  - name: "Fix and Automate"
+    text: "I build the fixes your roadmap calls for, like missed-call text-back, guides from a retiring tech's know-how, and quote and invoice follow-ups."
+  - name: "Team AI Workshop"
+    text: "A half-day hands-on session for up to 15 staff, built around their own daily tasks."
+  - name: "Plans, research and data rooms"
+    text: "Business plans, lender packages and data rooms, with every number traced to its source."
+  - name: "Monthly support"
+    text: "A monthly call, fixes and new ideas as the tools change."
 
 contact: "[How to reach you: email address or booking link]"
 ---
