@@ -46,22 +46,22 @@ Entry template:
     live oscillator demo; #190 Notes section with the Taylor × Shannon
     notes (MOC, translation table, six concept notes, plus the
     damping-ratio note); #197 delayed-correction demo on the feedback
-    delay note. Merge in order, 186 first.
+    delay note; #202 wikilink hover previews. Merge in order, 186 first.
   - Consulting: #187 Bottleneck Audit page and service lineup (owned by
     the work channel).
   - Site content: #192 link related pages across sections; #195 hubs
     (Trail & River, Inventions, Farm to Table refresh); #198 tags and
-    summaries for untagged pages.
+    summaries for untagged pages; #201 trim: stale registry list, repeated text and typos.
   - Project pages: #191 quilts; #193 Pfaff status and quilting
     checklist; #194 Forester next steps and log; #196 take the Forester
-    VIN off the public site; #199 Outback next steps.
+    VIN off the public site; #199 Outback next steps; #200 Project Truck listings age and status.
   - Research: new notes extending the knowledge base: still running.
-  - Handoff: #200 this file, `work-cycle.md`, the three reusable prompts,
+  - Handoff: #203 this file, `work-cycle.md`, the three reusable prompts,
     Claude Code slash commands, and a start-here section in `CLAUDE.md`.
 - What J did with the last cycle's PRs: no earlier cycle.
 - Try next cycle:
-  - Read what J did with #186 to #200 and any research PRs from tonight;
-    that is the first real signal. Fifteen PRs in one night is a lot to
+  - Read what J did with #186 to #203 and any research PRs from tonight;
+    that is the first real signal. Eighteen PRs in one night is a lot to
     review: if most are still open, open fewer and smaller next time.
   - If the stack #186 to #190 is still open, don't build on top of it:
     refine it, or ask whether to split it smaller.
