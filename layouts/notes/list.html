@@ -1,0 +1,58 @@
+{{ define "main" }}
+{{- $data := partialCached "wiki/graph-json.html" site -}}
+{{- $g := partialCached "wiki/graph.html" site -}}
+<div class="page-wrap notes-home">
+  <div class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </div>
+  {{ if .Content }}<div class="content notes-intro">{{ partial "wiki/content.html" . }}</div>{{ end }}
+
+  <div class="brain-graph brain-graph-mini" data-src="{{ $data.RelPermalink }}" data-mode="scope" data-scope="{{ .RelPermalink }}">
+    <canvas></canvas>
+    <div class="brain-graph-tip" hidden></div>
+  </div>
+  <p class="notes-graph-link"><a href="/graph/">Open the whole site graph &rarr;</a></p>
+
+  {{- $all := .RegularPagesRecursive -}}
+  {{- $kinds := slice
+      (dict "k" "moc" "h" "Maps of content" "b" "Start here: each one lays out a topic and links its notes.")
+      (dict "k" "concept" "h" "Concepts" "b" "One idea per note, with its math and where it shows up.")
+      (dict "k" "reference" "h" "Reference" "b" "Tables and lists other notes lean on.")
+      (dict "k" "seed" "h" "Seeds" "b" "Half-formed ideas, kept so they can grow.") -}}
+  {{- range $kinds -}}
+    {{- $k := .k -}}
+    {{- $list := where $all "Params.note" $k -}}
+    {{- if $list }}
+  <section class="notes-shelf">
+    <h2 class="notes-shelf-title">{{ .h }} <span>{{ len $list }}</span></h2>
+    <p class="notes-shelf-blurb">{{ .b }}</p>
+    <ul class="notes-list">
+      {{- range $list.ByTitle }}
+        {{- $n := len ($g.in.Get (printf "in:%s" .RelPermalink) | default slice | uniq) }}
+      <li class="notes-item notes-{{ $k }}">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ with .Description }}<span class="notes-desc">{{ . | plainify | htmlUnescape | truncate 140 }}</span>{{ end }}
+        {{ if $n }}<span class="notes-count" title="Pages that link here">{{ $n }} &larr;</span>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+    {{- end -}}
+  {{- end -}}
+  {{- $other := slice -}}
+  {{- range $all -}}{{- if not (in (slice "moc" "concept" "reference" "seed") .Params.note) -}}{{- $other = $other | append . -}}{{- end -}}{{- end -}}
+  {{- if $other }}
+  <section class="notes-shelf">
+    <h2 class="notes-shelf-title">Other notes <span>{{ len $other }}</span></h2>
+    <ul class="notes-list">
+      {{- range sort $other "Title" }}
+      <li class="notes-item"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<span class="notes-desc">{{ . | plainify | htmlUnescape | truncate 140 }}</span>{{ end }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{ $js := resources.Get "js/brain-graph.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

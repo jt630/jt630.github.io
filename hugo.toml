@@ -328,6 +328,17 @@ title = "Almond Farm"
     [menu.main.params]
       blurb = "A sandbox for experiments that haven't found a home yet"
       page = "/lab/"
+  # Notes is the second brain's atomic notes (content/notes/,
+  # layouts/notes/), linked by [[wikilinks]].
+  [[menu.main]]
+    name = "Notes"
+    url = "/notes/"
+    parent = "lab"
+    weight = 1
+    [menu.main.params]
+      icon = "&#128221;"
+      blurb = "The second brain: linked notes"
+      tone = "gold"
   # Graph is the site-wide link graph of the second brain
   # (content/graph.md, layouts/page/graph.html, assets/js/brain-graph.js).
   [[menu.main]]
