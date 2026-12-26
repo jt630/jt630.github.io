@@ -4322,3 +4322,69 @@ a.wikilink:hover { color: var(--pink-light); border-bottom-color: var(--pink-lig
   color: var(--white);
 }
 .playground-readout b { color: var(--gold-light); font-weight: 400; }
+
+/* ── Second brain: notes ──────────────────────────────────────────── */
+.note-kind {
+  display: inline-block;
+  font-family: 'Courier New', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--acid);
+  border: 1px solid rgba(204, 255, 0, 0.45);
+  padding: 2px 8px;
+  margin-bottom: 0.75rem;
+}
+.note-kind-moc { color: var(--gold-light); border-color: rgba(212, 175, 55, 0.5); }
+.note-kind-seed { color: var(--pink-light); border-color: rgba(255, 45, 138, 0.45); }
+.note-thesis {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--white);
+  border-left: 3px solid var(--acid);
+  padding: 0.25rem 0 0.25rem 1rem;
+  margin: 0.5rem 0 1.5rem;
+}
+.note-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: var(--white-faint);
+}
+.note-local { margin-top: 2rem; }
+
+.notes-intro { margin-bottom: 1.5rem; }
+.notes-graph-link { margin: 0.5rem 0 2rem; font-size: 0.9rem; }
+.notes-shelf { margin-bottom: 2rem; }
+.notes-shelf-title {
+  font-size: 1.1rem;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+.notes-shelf-blurb { color: var(--white-dim); font-size: 0.9rem; margin-bottom: 0.75rem; }
+.notes-list { list-style: none; display: grid; gap: 0.6rem; }
+.notes-item {
+  background: var(--black-card);
+  border: 1px solid rgba(245, 240, 235, 0.08);
+  border-left: 3px solid var(--acid);
+  border-radius: var(--radius);
+  padding: 0.65rem 0.9rem;
+  position: relative;
+}
+.notes-moc { border-left-color: var(--gold); }
+.notes-seed { border-left-color: var(--pink); }
+.notes-item > a { color: var(--white); font-weight: 600; }
+.notes-item > a:hover { color: var(--pink-light); }
+.notes-desc { display: block; font-size: 0.85rem; color: var(--white-dim); margin-top: 0.15rem; padding-right: 3rem; }
+.notes-count {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.9rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: var(--white-faint);
+}
+

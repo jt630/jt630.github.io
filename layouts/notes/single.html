@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{- $data := partialCached "wiki/graph-json.html" site -}}
+{{- $labels := dict "moc" "Map of content" "concept" "Concept" "seed" "Seed" "reference" "Reference" -}}
+{{- $up := "" -}}{{- $upTitle := "" -}}
+{{- with .Params.up -}}
+  {{- $p := partial "wiki/parse.html" (strings.TrimSpace .) -}}
+  {{- $up = partial "wiki/resolve.html" $p.target -}}
+  {{- with $up -}}{{- with site.GetPage . -}}{{- $upTitle = .Title -}}{{- end -}}{{- end -}}
+{{- end -}}
+<div class="page-wrap note-page">
+  {{ if $up }}<a class="back-link" href="{{ $up }}">&uarr; {{ $upTitle }}</a>{{ else }}<a class="back-link" href="/notes/">&larr; Notes</a>{{ end }}
+  <article class="single-post note">
+    <div class="note-kind note-kind-{{ .Params.note | default "note" }}">{{ index $labels (.Params.note | default "") | default "Note" }}</div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="note-thesis">{{ . }}</p>{{ end }}
+    <div class="content">
+      {{ partial "wiki/content.html" . }}
+    </div>
+    <div class="note-foot">
+      {{ with .Params.tags }}<div class="post-card-tags">{{ range . }}<a href="/tags/{{ . | urlize }}/" class="tag-pill">#{{ . }}</a>{{ end }}</div>{{ end }}
+      <span class="note-dates">{{ with .Date }}{{ if not .IsZero }}Planted {{ .Format "Jan 2, 2006" }}{{ end }}{{ end }}{{ if and (not .Lastmod.IsZero) (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) }} &middot; tended {{ .Lastmod.Format "Jan 2, 2006" }}{{ end }}</span>
+    </div>
+  </article>
+  <div class="note-local">
+    <h2 class="backlinks-title">Nearby</h2>
+    <div class="brain-graph brain-graph-local" data-src="{{ $data.RelPermalink }}" data-mode="local" data-center="{{ .RelPermalink }}" data-depth="2">
+      <canvas></canvas>
+      <div class="brain-graph-tip" hidden></div>
+    </div>
+  </div>
+</div>
+{{ $js := resources.Get "js/brain-graph.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}
