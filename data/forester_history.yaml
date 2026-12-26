@@ -1,6 +1,9 @@
 # Source: Experian AutoCheck report pulled at CarMax Meridian, 2026-09-09.
 # This is the actual car Jeremy bought.
-vin: "JF2SKAUC1KH571550"
+# VIN deliberately left out: this repo and site are public, and a VIN plus a
+# description of the car is what VIN-cloning scams need. It is on the door
+# jamb, the registration and the insurance card.
+vin: null
 year: 2019
 trim: "2.5i Limited"
 engine: "2.5L H4, AWD, CVT"

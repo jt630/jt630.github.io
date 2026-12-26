@@ -41,7 +41,6 @@ table.fst-tbl th { background: var(--black); color: var(--gold); text-transform:
   <h2>Vitals</h2>
   <div class="fst-vitals">
     {{ with $h.trim }}<div class="fst-vital"><div class="k">Trim</div><div class="v">{{ . }}</div></div>{{ end }}
-    {{ with $h.vin }}<div class="fst-vital"><div class="k">VIN</div><div class="v">{{ . }}</div></div>{{ end }}
     <div class="fst-vital"><div class="k">Engine</div><div class="v">{{ $h.engine }}</div></div>
     <div class="fst-vital"><div class="k">Transmission</div><div class="v">{{ $h.transmission }}</div></div>
     <div class="fst-vital"><div class="k">Drivetrain</div><div class="v">{{ $h.drivetrain }}</div></div>
