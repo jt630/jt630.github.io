@@ -1,0 +1,31 @@
+{{- /* A page's rendered content with [[wikilinks]] turned into links.
+       Context: the page. Text inside <code> and <pre> is left alone, so a
+       note can show the syntax. A link to a page that doesn't exist yet
+       renders as a dashed "not written yet" label. */ -}}
+{{- $c := string .Content -}}
+{{- if in $c "[[" -}}
+  {{- $codes := findRE `(?s)<pre[^>]*>.*?</pre>|<code[^>]*>.*?</code>` $c -}}
+  {{- range $i, $code := $codes -}}
+    {{- $c = replace $c $code (printf "\x00WIKICODE%d\x00" $i) 1 -}}
+  {{- end -}}
+  {{- range (findRE `\[\[[^\[\]\n]+?\]\]` $c | uniq) -}}
+    {{- $m := . -}}
+    {{- $p := partial "wiki/parse.html" $m -}}
+    {{- $u := "" -}}
+    {{- if $p.target -}}{{- $u = partial "wiki/resolve.html" $p.target -}}{{- else -}}{{- $u = "" -}}{{- end -}}
+    {{- $html := "" -}}
+    {{- if and $u $p.target -}}
+      {{- $hash := "" -}}{{- with $p.anchor -}}{{- $hash = printf "#%s" (anchorize (htmlUnescape .)) -}}{{- end -}}
+      {{- $html = printf `<a class="wikilink" href="%s%s">%s</a>` $u $hash $p.label -}}
+    {{- else if and (not $p.target) $p.anchor -}}
+      {{- $html = printf `<a class="wikilink" href="#%s">%s</a>` (anchorize (htmlUnescape $p.anchor)) ($p.label | default $p.anchor) -}}
+    {{- else -}}
+      {{- $html = printf `<span class="wikilink wikilink-missing" title="Not written yet">%s</span>` $p.label -}}
+    {{- end -}}
+    {{- $c = replace $c $m $html -}}
+  {{- end -}}
+  {{- range $i, $code := $codes -}}
+    {{- $c = replace $c (printf "\x00WIKICODE%d\x00" $i) $code 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $c | safeHTML -}}

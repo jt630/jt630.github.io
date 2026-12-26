@@ -4192,3 +4192,40 @@ textarea:focus-visible,
     scroll-behavior: auto !important;
   }
 }
+
+/* ── Second brain: wikilinks, backlinks, notes, graph ───────────────── */
+a.wikilink {
+  color: var(--gold-light);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+}
+a.wikilink:hover { color: var(--pink-light); border-bottom-color: var(--pink-light); }
+.wikilink-missing {
+  color: var(--white-faint);
+  border-bottom: 1px dashed var(--white-faint);
+  cursor: help;
+}
+
+.backlinks {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+}
+.backlinks-title {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+.backlinks-title span,
+.notes-shelf-title span {
+  color: var(--white-faint);
+  margin-left: 0.4rem;
+}
+.backlinks-list { list-style: none; display: grid; gap: 0.5rem; }
+.backlinks-list a { color: var(--white); font-weight: 600; }
+.backlinks-list a:hover { color: var(--pink-light); }
+.backlinks-desc { display: block; font-size: 0.85rem; color: var(--white-dim); }
+

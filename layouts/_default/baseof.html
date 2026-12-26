@@ -45,6 +45,7 @@
   <main id="main" tabindex="-1">
     {{ partial "hub-backlink.html" . }}
     {{ block "main" . }}{{ end }}
+    {{ partial "wiki/backlinks.html" . }}
   </main>
   {{ partial "footer.html" . }}
   <script>
