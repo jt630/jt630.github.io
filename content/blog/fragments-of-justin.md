@@ -6,7 +6,7 @@ description: "The best quotes from Justin of Walnut, Mississippi."
 tags: ["wildfire", "people", "quotes"]
 ---
 
-> "In Haver, Montana if you have a dog you can watch that joker run away for a week."
+> "In Havre, Montana if you have a dog you can watch that joker run away for a week."
 
 > "I asked somebody how bad the mosquitoes are in Alaska, and the man responded that they're the state bird."
 

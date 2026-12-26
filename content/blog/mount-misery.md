@@ -18,6 +18,6 @@ The descent was a serious one, the steep slope and rocky terrain heightened the 
 
 Following the completion of the oval, Tuzaga was tasked with cutting down a handful of trees to assist in creating a new heli-base and I was his swamper. Swamper is a fancy term for someone who moves cut down limbs and trunks into a place that is out of the way. It's a monotonous task, but dangerous nonetheless due to working in close proximity with the chainsaw. Tuzaga showed his strength and experience with the chainsaw, but continued to reveal his closed off view of the world. At one point he shared that he believes that teachers don't work hard, which sent me into a spiral of rage but I settled down after explaining to him my favorite Abraham Lincoln quote that has been passed down to me from my father:
 
-> "It is better to keep your mouth shut and let people presume you are ignorant, then open it and remove all doubt."
+> "It is better to keep your mouth shut and let people presume you are ignorant, than open it and remove all doubt."
 
 Time and time again Tuzaga reveals his ignorance towards the world of public education.

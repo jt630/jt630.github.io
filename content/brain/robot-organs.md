@@ -88,10 +88,7 @@ On-body skills (tiers 1–2) are top priority. Storage-accessible skills cost
 time to reach, and the planner accounts for that cost. This lets Goddard
 carry a large skill library — only a few skills stay resident at any moment.
 
-The "CD-changer" name lives on as an aesthetic cue. Goddard's chassis leans
-**90s translucent plastic** — iMac G3, Gameboy Color, Tamagotchi. Colorful,
-see-through, approachable. Nothing about Goddard should look tactical or
-intimidating. Full spec in `docs/goddard/SKILL-DIRECTORY.md`.
+Full spec in [`docs/goddard/SKILL-DIRECTORY.md`](https://github.com/jt630/jt630.github.io/blob/main/docs/goddard/SKILL-DIRECTORY.md).
 
 ## Manifest schema
 
@@ -136,11 +133,15 @@ bespoke code per combination.
 
 ### Current registry
 
-- **`GODDARD.md`** (repo root) — the agent identity spec
+- **[`GODDARD.md`](https://github.com/jt630/jt630.github.io/blob/main/GODDARD.md)** (repo root) — the agent identity spec
+- **[`data/robots/organs/`](https://github.com/jt630/jt630.github.io/tree/main/data/robots/organs)** — 37 organ manifests across all eight regions: brain 9, arm 7, core 5, skin 5, guts 3, hands 3, legs 3, thighs 2. `arm_3d_printer.yaml` is still the canonical schema example.
 - **`data/robots/skill_groups.yaml`** — functional taxonomy
 - **`data/robots/sci_fi_catalog.yaml`** — canon robots tagged
-- **`data/robots/organs/arm_3d_printer.yaml`** — canonical schema example
-- **`data/robots/organs/skin_vacuum.yaml`** — retractable suction
+- **`data/robots/chassis_budgets.yaml`** — storage caps per chassis, read at boot
+- **`data/robots/morality_profile.yaml`** — a reference deployment profile for the morality module
+
+What the core runs (reflex loop, safety monitor, skill registry) is written
+up in [Goddard — Core Functions](/brain/goddard-core-functions/).
 
 ## Sci-fi catalog — finding gaps
 
@@ -160,9 +161,10 @@ is about scale and temperament only — not spy gadgetry. A scared grandma
 cannot see a scorpion. Goddard must look like something a 75-year-old
 would trust near their medication.
 
-**Chassis aesthetic: 90s translucent plastic.** iMac G3 lineage. Friendly,
-approachable, non-military. This is a deliberate mission constraint, not
-just a style preference.
+**Chassis aesthetic: 90s translucent plastic** (iMac G3, Gameboy Color,
+Tamagotchi). Friendly, approachable, non-military. This is a deliberate
+mission constraint, not just a style preference; the reasoning is under
+[Aesthetic](/brain/goddard-core-functions/#aesthetic) in Core Functions.
 
 Starter loadout focused on elderly care:
 - Retractable **vacuum** in skin (spills, dropped pills)
