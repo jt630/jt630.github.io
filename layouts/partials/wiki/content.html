@@ -1,8 +1,10 @@
 {{- /* A page's rendered content with [[wikilinks]] turned into links.
        Context: the page. Text inside <code> and <pre> is left alone, so a
        note can show the syntax. A link to a page that doesn't exist yet
-       renders as a dashed "not written yet" label. */ -}}
+       renders as a dashed "not written yet" label. Each link carries the
+       target's description in data-preview, shown on hover by CSS. */ -}}
 {{- $c := string .Content -}}
+{{- $idx := partialCached "wiki/index.html" site -}}
 {{- if in $c "[[" -}}
   {{- $codes := findRE `(?s)<pre[^>]*>.*?</pre>|<code[^>]*>.*?</code>` $c -}}
   {{- range $i, $code := $codes -}}
@@ -16,7 +18,14 @@
     {{- $html := "" -}}
     {{- if and $u $p.target -}}
       {{- $hash := "" -}}{{- with $p.anchor -}}{{- $hash = printf "#%s" (anchorize (htmlUnescape .)) -}}{{- end -}}
-      {{- $html = printf `<a class="wikilink" href="%s%s">%s</a>` $u $hash $p.label -}}
+      {{- $desc := "" -}}
+      {{- with index $idx.byurl $u -}}
+        {{- $desc = .Description | plainify | htmlUnescape | truncate 160 -}}
+        {{- if ne (partial "wiki/norm.html" .Title) (partial "wiki/norm.html" $p.label) -}}
+          {{- $desc = cond (ne $desc "") (printf "%s: %s" .Title $desc) .Title -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $html = printf `<a class="wikilink" href="%s%s"%s>%s</a>` $u $hash (cond (ne $desc "") (printf ` data-preview="%s"` (htmlEscape $desc)) "") $p.label -}}
     {{- else if and (not $p.target) $p.anchor -}}
       {{- $html = printf `<a class="wikilink" href="#%s">%s</a>` (anchorize (htmlUnescape $p.anchor)) ($p.label | default $p.anchor) -}}
     {{- else -}}
