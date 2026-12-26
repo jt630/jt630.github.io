@@ -4,6 +4,7 @@ type: "page"
 layout: "single"
 description: "Our reading list"
 tabTitle: "Perf"
+draft: true  # hidden until it has content — delete this line and restore its menu entry in hugo.toml to bring it back
 ---
 
 ## Currently Reading
