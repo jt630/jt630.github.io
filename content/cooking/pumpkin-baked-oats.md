@@ -2,6 +2,7 @@
 title: "Pumpkin Baked Oats"
 date: 2026-05-26
 description: "Creamy, spiced baked oats with canned pumpkin and sweetened condensed milk"
+tags: ["recipe", "breakfast", "make-ahead"]
 draft: false
 ---
 

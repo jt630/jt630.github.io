@@ -2,6 +2,7 @@
 title: "Robot Organs"
 date: 2026-04-19
 description: "Robot design theory — organs as YAML-manifest skills, modular like the ISS, governed by Goddard the AI conductor agent"
+tags: ["robots", "goddard", "design", "ai-agents"]
 draft: false
 ---
 
