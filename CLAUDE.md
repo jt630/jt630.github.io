@@ -168,7 +168,9 @@ under `research/inference/<name>/`. Nothing appends to
   `$$…$$` or `\[…\]` display, `\(…\)` inline, via goldmark passthrough.
   Single `$` is not math, so prices elsewhere are safe.
 - **Playground**: `{{</* oscillator zeta="0.3" wn="2" */>}}` is a live
-  second-order step response. New demos go in `layouts/shortcodes/`.
+  second-order step response; `{{</* delayloop k="0.4" d="1" */>}}` is
+  discrete correction with a reporting delay. New demos go in
+  `layouts/shortcodes/` and reuse the `.playground` styles.
 - The site is public; private notes don't belong here.
 
 ## Layouts

@@ -1,0 +1,88 @@
+{{- /* Playground: discrete correction with a reporting delay.
+       Usage: {{< delayloop >}} or {{< delayloop k="0.4" d="1" >}}
+       Iterates e(t+1) = e(t) − k·e(t−d) from a unit gap (e = 1 for t ≤ 0),
+       where k is the share of the observed gap corrected each period and d
+       the periods between the state and the report acted on. Stable iff
+       0 < k < 2·sin(π / (2(2d + 1))) (Levin & May, 1976). */ -}}
+{{- $id := printf "delay-%d" .Ordinal -}}
+<div class="playground" id="{{ $id }}">
+  <div class="playground-head">Playground · correcting a gap from a late report</div>
+  <canvas width="800" height="220" aria-label="Plot of the gap e(t) over 40 periods"></canvas>
+  <div class="playground-controls">
+    <label>Correction gain k = <span data-out="k"></span> of the gap per period
+      <input type="range" data-in="k" min="0.05" max="1.6" step="0.01" value="{{ .Get "k" | default "0.4" }}">
+    </label>
+    <label>Report delay d = <span data-out="d"></span> periods
+      <input type="range" data-in="d" min="0" max="6" step="1" value="{{ .Get "d" | default "1" }}">
+    </label>
+  </div>
+  <div class="playground-readout">
+    <span><b>behaviour</b> <span data-out="mode"></span></span>
+    <span><b>largest stable k at this delay</b> <span data-out="kmax"></span></span>
+    <span><b>within 5%</b> <span data-out="settle"></span></span>
+  </div>
+  <div class="playground-readout"><span>Faint line: the same k with no delay.</span></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('{{ $id }}');
+  if (!root) return;
+  var cv = root.querySelector('canvas'), ctx = cv.getContext('2d');
+  var kIn = root.querySelector('[data-in=k]'), dIn = root.querySelector('[data-in=d]');
+  var T = 40;
+  function out(n, v) { root.querySelector('[data-out=' + n + ']').textContent = v; }
+  function run(k, d) {
+    var e = [];
+    for (var i = 0; i <= d; i++) e.push(1);            // e(-d) … e(0) = 1
+    for (var t = 0; t < T; t++) {
+      var cur = e[e.length - 1], seen = e[e.length - 1 - d];
+      e.push(cur - k * seen);
+    }
+    return e.slice(d);                                    // e(0) … e(T)
+  }
+  function draw() {
+    var k = parseFloat(kIn.value), d = parseInt(dIn.value, 10);
+    var e = run(k, d), base = run(k, 0);
+    var kmax = 2 * Math.sin(Math.PI / (2 * (2 * d + 1)));
+    var dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var lim = 1.2;
+    e.forEach(function (v) { lim = Math.max(lim, Math.abs(v) * 1.05); });
+    lim = Math.min(lim, 6);
+    var padL = 34, padB = 22, pw = W - padL - 8, ph = H - padB - 8;
+    function X(t) { return padL + t / T * pw; }
+    function Y(v) { v = Math.max(-lim, Math.min(lim, v)); return 8 + ph / 2 - v / lim * (ph / 2); }
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(204,255,0,0.08)';
+    ctx.fillRect(padL, Y(0.05), pw, Y(-0.05) - Y(0.05));
+    ctx.strokeStyle = 'rgba(245,240,235,0.25)'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(padL, 8); ctx.lineTo(padL, 8 + ph); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(padL, Y(0)); ctx.lineTo(padL + pw, Y(0)); ctx.stroke();
+    ctx.fillStyle = 'rgba(245,240,235,0.6)'; ctx.font = '11px Courier New, monospace';
+    ctx.textAlign = 'right'; ctx.fillText('gap 1', padL - 4, Y(1) + 4); ctx.fillText('0', padL - 6, Y(0) + 4);
+    ctx.textAlign = 'center';
+    for (var s = 0; s <= 4; s++) ctx.fillText(String(T * s / 4), X(T * s / 4), H - 6);
+    function line(arr, style, w) {
+      ctx.strokeStyle = style; ctx.lineWidth = w; ctx.beginPath();
+      arr.forEach(function (v, t) { if (t) ctx.lineTo(X(t), Y(v)); else ctx.moveTo(X(t), Y(v)); });
+      ctx.stroke();
+    }
+    if (d > 0) line(base, 'rgba(212,175,55,0.45)', 1.5);
+    line(e, '#FF2D8A', 2);
+    ctx.fillStyle = '#FF2D8A';
+    e.forEach(function (v, t) { ctx.beginPath(); ctx.arc(X(t), Y(v), 2, 0, Math.PI * 2); ctx.fill(); });
+
+    var flips = 0, settle = -1;
+    for (var t = 1; t < e.length; t++) if ((e[t] > 0) !== (e[t - 1] > 0) && Math.abs(e[t]) > 1e-9) flips++;
+    for (t = e.length - 1; t >= 0; t--) if (Math.abs(e[t]) > 0.05) { settle = t + 1; break; }
+    var mode = k >= kmax ? 'unstable: swings grow' : (flips > 0 ? 'overshoots and rings' : 'closes the gap smoothly');
+    out('k', k.toFixed(2)); out('d', d);
+    out('mode', mode); out('kmax', kmax.toFixed(3));
+    out('settle', settle < 0 ? 'from the start' : (settle <= T ? 'after ' + settle + ' periods' : 'not within ' + T + ' periods'));
+  }
+  kIn.addEventListener('input', draw); dIn.addEventListener('input', draw);
+  window.addEventListener('resize', draw);
+  draw();
+})();
+</script>
