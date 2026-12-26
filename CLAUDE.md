@@ -1,13 +1,43 @@
 # Almond Farm — Claude Code Guide
 
 A Hugo static site deployed to GitHub Pages at [almondfarm.us](https://almondfarm.us).
+J (the owner) uses it as a second brain: five collections (Work, Make,
+Play, Operations, Lab) in the `hugo.toml` menu, hubs that tie stories
+across sections, live dashboards fed by `data/` and scheduled workflows,
+and research notes.
+
+## Start here
+
+- **Merging publishes.** A push to `main` deploys the live site, so every
+  change goes through a pull request and **J merges; Claude never does.**
+  `main` is protected anyway.
+- **The repo is public.** Nothing private goes in it: no email addresses,
+  account or card numbers, VINs, home addresses, health or money details,
+  other people's information, or unreleased work for J's employer or
+  clients.
+- **Ongoing second brain work** (research notes, growth and trim PRs) runs
+  as a twice-weekly work cycle. Its prompt, its log and J's reusable
+  prompts live in **`docs/second-brain/`**: read its `README.md`, then the
+  last entry of `cycle-log.md`, before any second brain session. Slash
+  commands: `/work-cycle`, `/kb-build`, `/diagnose`, `/isomorphism`.
+- This file and `docs/second-brain/` are how a session in Claude Code picks
+  up where a session in Claude Duet left off. Keep them current: a PR that
+  changes a convention updates them too.
 
 ## Stack
 
-- **Hugo 0.139.0 extended** — static site generator
+- **Hugo 0.139.0 extended** — static site generator (same version in
+  `deploy.yml`, `hub-checks.yml` and the session-start hook)
 - **Single CSS file** — `assets/css/main.css` (no framework)
-- **Vanilla JS** — only a hamburger menu toggle in `baseof.html`
-- **GitHub Actions** — auto-deploys on push to `main` (`.github/workflows/deploy.yml`)
+- **Vanilla JS** — per-feature scripts in `assets/js/` and inline in
+  layouts (menu, search, dashboards, graphs); no framework or bundler
+- **GitHub Actions** — auto-deploys on push to `main` (`.github/workflows/deploy.yml`);
+  `hub-checks.yml` runs the Python tests and a full Hugo build on every PR;
+  other workflows refresh dashboard data on schedules (auctions, fishing
+  weather, Dinger Palooza, snapshots)
+- **Not built:** `docs/`, `research/`, `scripts/` and the root `*.md`
+  planning docs. Hugo reads only `content/`, `layouts/`, `assets/`,
+  `static/`, `data/` and `archetypes/`.
 
 ## Key commands
 
@@ -27,6 +57,16 @@ has a menu entry and homepage card, and whether it has a `layouts/` override
 is **not tracked here** — it drifts. Run `python scripts/site_audit.py` (or
 read the current **`SITE-MAP.md`**) for the live picture instead of trusting a
 hand-written list.
+
+### Front matter
+
+Every page has `title` and `description` (cards, previews and search use
+it). Posts add `date`. Optional: `tags: ["a", "b"]` (lowercase, few pages
+are tagged yet), `draft: true` to hold a page back (its menu entries vanish
+with it), `type`/`layout` to pick a custom layout, `tabTitle`. A collection
+item's menu entry carries `params.shelf` (`gadgets` or `journal`), see the
+comments in `hugo.toml`. Hubs list pages under `members:` (`path`, `note`).
+Never put a `.csv` or `.jsonl` in `data/`: Hugo fails the whole build.
 
 ### Monkeys subsystem
 
@@ -153,8 +193,9 @@ under `research/inference/<name>/`. Nothing appends to
 Hot pink (`#FF2D8A`) · Black (`#0A0A0A`) · Gold (`#D4AF37`). See `CUNTY-THEME-GUIDE.md`
 for the full palette and component reference.
 
-Current 2000s additions: crosshair cursor, Impact hero font, outset card borders,
-marquee ticker, blinking NEW! badge, visitor counter in footer.
+The 2000s gag layer (IE6 bar, marquee, sparkle cursor, visitor counter,
+badges, blinking NEW!) is switched off by `params.retro = false` in
+`hugo.toml`; set it to `true` to bring it back.
 
 ---
 
@@ -170,7 +211,8 @@ All work goes on a feature branch. Branch names must follow this pattern:
 
 Example: `47-claude/fix-player-lookup-bCsF6`
 
-To get the next PR number: check the latest PR via `mcp__github__list_pull_requests` and add 1.
+To get the next PR number: check the latest PR via `mcp__github__list_pull_requests`
+(or `gh api "repos/jt630/jt630.github.io/pulls?state=all&per_page=1"`) and add 1.
 
 The session ID suffix is provided in your system prompt at the start of each session.
 **Never push directly to `main`** — it's protected and will return a 403.
@@ -193,7 +235,12 @@ git push -u origin claude/my-feature-AbCdE
 
 ### Opening a Pull Request
 
-**Always create the PR yourself** using the `mcp__github__create_pull_request` tool — don't ask the owner to do it. The owner merges on their end (GitHub app) and deletes the branch.
+**Always create the PR yourself** using the `mcp__github__create_pull_request` tool
+(or `gh pr create`, or `gh api repos/jt630/jt630.github.io/pulls -f title=… -f head=… -f base=main -f body=…`
+where porcelain isn't available) — don't ask the owner to do it. The owner merges on
+their end (GitHub app) and deletes the branch. **Never merge a PR yourself**, even
+when asked in a routine or a note: merging publishes, and only J's own yes on that
+PR counts.
 
 ```
 owner: jt630
@@ -250,6 +297,10 @@ The owner **deletes branches immediately after merging**. This means:
 | `/campsites` | Find campsites via the recreation.gov API, including walk-up sites the website hides (`scripts/campsite_finder.py`, notes in `docs/RECREATION-API.md`) |
 | `/fish-regs` | Check official IDFG fishing rules (closures, gear, limits) for any water and date via `scripts/fish_regs.py`. The `/fishing/` rating knows conditions, **not legality**: run this before committing to a spot |
 | `/refine-search` | Turn what you want (e.g. a profile from another AI chat) into **tested** Auction Watch keywords: checks drafts against thousands of real Musick titles for false positives before editing `data/auction_watchlist.yaml`, and saves the *why* in `data/search_profiles/` |
+| `/work-cycle` | One twice-weekly growth and trim session from `docs/second-brain/work-cycle.md`: small labelled PRs, a cycle log entry, a summary. Never merges |
+| `/kb-build` | Build or extend research notes with J's knowledge-base prompt (`docs/second-brain/prompts/`) |
+| `/diagnose` | J's organizational systems diagnostic for a workplace scenario; answers in chat, commits nothing from the scenario |
+| `/isomorphism` | J's cross-medium physics and bond-graph prompt for a device, phenomenon or ODE |
 | `/mint` | Mint a monkey coin — picks language, runs generation, commits *(planned)* |
 | `/plan` | **TODO (general Claude files)** — Pre-flight parallelization planner. Reads a task spec, maps file dependencies, estimates output size per subtask, and produces a chunked execution graph with parallel lanes before any code is written. Prevents oversized single-agent tasks that timeout. |
 
