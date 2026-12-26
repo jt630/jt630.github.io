@@ -1,0 +1,19 @@
+{{- /* Splits one wikilink match, "[[Target#Heading|Label]]", into its parts.
+       Input: the whole match. Returns dict target, anchor, label. */ -}}
+{{- $inner := strings.TrimSuffix "]]" (strings.TrimPrefix "[[" .) -}}
+{{- $target := $inner -}}
+{{- $label := "" -}}
+{{- if in $inner "|" -}}
+  {{- $parts := split $inner "|" -}}
+  {{- $target = index $parts 0 -}}
+  {{- $label = delimit (after 1 $parts) "|" -}}
+{{- end -}}
+{{- $anchor := "" -}}
+{{- if in $target "#" -}}
+  {{- $tp := split $target "#" -}}
+  {{- $target = index $tp 0 -}}
+  {{- $anchor = index $tp 1 -}}
+{{- end -}}
+{{- $target = strings.TrimSpace $target -}}
+{{- $label = strings.TrimSpace $label | default $target -}}
+{{- return (dict "target" $target "anchor" (strings.TrimSpace $anchor) "label" $label) -}}

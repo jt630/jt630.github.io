@@ -1,0 +1,83 @@
+{{- /* The site's link graph, built once per build (partialCached, site).
+       Edges come from three places in each page's source:
+         [[wikilinks]]            kind "link"
+         Markdown/HTML links to another page on the site ("/path/")
+                                  kind "link"
+         a hub's members list     kind "link"
+         a note's up: map         kind "link"
+       plus one "tree" edge from each page to its section, so the graph
+       shows where things live. Code blocks are skipped. A wikilink to a
+       page that doesn't exist yet becomes a ghost node ("not written yet").
+       Returns dict:
+         nodes — slice of dict id, t (title), g (collection), k (kind),
+                 d (description)
+         edges — slice of dict s, t, k
+         in    — scratch: Get "in:<url>" gives the URLs that link to it */ -}}
+{{- $idx := partialCached "wiki/index.html" site -}}
+{{- $in := newScratch -}}
+{{- $edges := slice -}}
+{{- $ghosts := dict -}}
+{{- range $idx.pages -}}
+  {{- $from := .RelPermalink -}}
+  {{- $raw := .RawContent -}}
+  {{- $raw = replaceRE "(?s)```.*?```" "" $raw -}}
+  {{- $raw = replaceRE "(?s)~~~.*?~~~" "" $raw -}}
+  {{- $raw = replaceRE "`[^`\n]*`" "" $raw -}}
+  {{- $targets := slice -}}
+  {{- range findRE `\[\[[^\[\]\n]+?\]\]` $raw -}}
+    {{- $p := partial "wiki/parse.html" . -}}
+    {{- with $p.target -}}
+      {{- $u := partial "wiki/resolve.html" . -}}
+      {{- if $u -}}
+        {{- $targets = $targets | append $u -}}
+      {{- else -}}
+        {{- $gk := partial "wiki/norm.html" . -}}
+        {{- $gid := printf "ghost:%s" $gk -}}
+        {{- $ghosts = merge $ghosts (dict $gid $p.target) -}}
+        {{- $targets = $targets | append $gid -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range findRE `\]\(/[^)\s]*\)|href="/[^"]*"` $raw -}}
+    {{- $path := replaceRE `^(?:\]\(|href=")(/[^)"\s#?]*).*$` "$1" . -}}
+    {{- if and (not (strings.HasSuffix $path "/")) (not (in (path.Base $path) ".")) -}}
+      {{- $path = printf "%s/" $path -}}
+    {{- end -}}
+    {{- if index $idx.byurl $path -}}{{- $targets = $targets | append $path -}}{{- end -}}
+  {{- end -}}
+  {{- with .Params.up -}}
+    {{- $p := partial "wiki/parse.html" (strings.TrimSpace (string .)) -}}
+    {{- with $p.target -}}{{- with partial "wiki/resolve.html" . -}}{{- $targets = $targets | append . -}}{{- end -}}{{- end -}}
+  {{- end -}}
+  {{- with .Params.members -}}
+    {{- range . -}}
+      {{- with .path -}}{{- with site.GetPage . -}}{{- $targets = $targets | append .RelPermalink -}}{{- end -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range uniq $targets -}}
+    {{- if ne . $from -}}
+      {{- $edges = $edges | append (dict "s" $from "t" . "k" "link") -}}
+      {{- $in.Add (printf "in:%s" .) (slice $from) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with .Parent -}}
+    {{- if and (index $idx.byurl .RelPermalink) (ne .RelPermalink $from) -}}
+      {{- $edges = $edges | append (dict "s" $from "t" .RelPermalink "k" "tree") -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $nodes := slice -}}
+{{- range $idx.pages -}}
+  {{- $kind := .Params.note | default (cond (eq .Kind "section") "section" "page") -}}
+  {{- $nodes = $nodes | append (dict
+      "id" .RelPermalink
+      "t" .Title
+      "g" (index $idx.groups .RelPermalink)
+      "k" $kind
+      "d" (.Description | default "" | plainify | htmlUnescape | truncate 140)) -}}
+{{- end -}}
+{{- range $gid, $label := $ghosts -}}
+  {{- $nodes = $nodes | append (dict "id" $gid "t" $label "g" "Not written yet" "k" "ghost" "d" "Linked to, not written yet") -}}
+{{- end -}}
+{{- return (dict "nodes" $nodes "edges" $edges "in" $in) -}}

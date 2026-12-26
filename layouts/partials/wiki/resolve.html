@@ -1,0 +1,7 @@
+{{- /* Resolves a wikilink target (the part before | and #) to a page URL.
+       Input: the target string. Returns the RelPermalink, or "" when no
+       page has that name yet. */ -}}
+{{- $idx := partialCached "wiki/index.html" site -}}
+{{- $k := partial "wiki/norm.html" . -}}
+{{- $k = strings.Trim $k "/" -}}
+{{- return (index $idx.keys $k | default "") -}}
