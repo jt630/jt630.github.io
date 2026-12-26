@@ -18,7 +18,7 @@ wikinames: ["Feedback delay", "Delay and oscillation"]
 
 {{< delayloop k="0.4" d="1" >}}
 
-Set d = 1 and raise k past 0.25: the gap starts to ring. Past 1 it never settles. Each extra period of delay pulls the safe gain down further.
+Set d = 1 and raise k: past 0.25 the gap overshoots (visible by about 0.4), and from 1 up it never settles. Each extra period of delay pulls the safe gain down further.
 
 ## Organizational translation
 
