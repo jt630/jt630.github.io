@@ -39,5 +39,6 @@ done December 16. Three things from that job are still open, listed below.
 
 - **New speakers.** The stock speakers need replacing. In keeping with "don't
   invest in what's expensive" on this car, budget speakers that drop into the
-  factory spots are the move. Check sizes for a 2011 Outback by trim before
-  buying, since the size differs by door position.
+  factory spots are the move. Look up the sizes for a 2011 Outback by trim
+  before buying, and check each spot (front doors, rear doors, dash), since
+  they may not all match.
