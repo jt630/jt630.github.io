@@ -17,17 +17,19 @@ ownership history so it's all in one place.
 
 ## Where it stands
 
-*Updated December 26, 2026.* Daily driver, no known problems. Last recorded
+*Updated December 27, 2026.* Daily driver, no known problems. Last recorded
 odometer is still the pre-purchase 34,728 miles (August 8, 2026), so the
 "due" dates below lean on time, not miles.
 
 **Next steps**
 
-1. **Oil and filter.** Subaru's interval is 6,000 miles or 6 months. The last
-   change on record is February 25, 2026, so it came due by time around
-   August 25, 2026. No change since then is recorded here, so unless one
-   happened at purchase or since, it's due now. Log the date and mileage below
-   when it's done.
+1. **Oil and filter.** Subaru's interval is 6,000 miles or 6 months. You
+   recall CarMax changing the oil when you bought the car on September 9,
+   2026 (no receipt seen), and there's been no change since. If that's right,
+   the next one is due by **early March 2027** or around **40,700 miles**,
+   whichever comes first. If CarMax didn't, the last one on record is February
+   25, 2026, and it's overdue. The CarMax paperwork from the purchase would
+   settle it.
 2. **Cabin air filter.** None recorded in the car's whole life. A 10-minute
    glovebox job.
 3. **Brake fluid.** Subaru says every 24,000 miles or 24 months, and none is
@@ -49,5 +51,6 @@ covers the seven years before.
 | Date | Odometer | What |
 |---|---|---|
 | 2026-09-09 | about 34,700 mi | Bought from CarMax Meridian. |
+| 2026-09-09 | about 34,700 mi | Oil and filter changed by CarMax at purchase, as best you recall. Not confirmed by a receipt. |
 | 2026-11-09 | not recorded | Windshield glass service by Safelite, arranged through insurance, $0 out of pocket. Safelite's notes mention a 30-minute adhesive cure and a recalibration, which points to a new windshield with the EyeSight cameras recalibrated. |
 | by 2026-12-11 | not recorded | New windshield wipers. |
