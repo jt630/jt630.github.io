@@ -8,8 +8,7 @@ tags: ["sewing", "quilts"]
 <!-- J: replace the two "to come" lines below with this quilt's story and
      photos. Photos go in static/images/sewing/quilts/ and show up with a
      line like ![Grandma's Quilt](/images/sewing/quilts/grandmas-quilt-1.jpg)
-     Also tick "Top sewn together" on whichever quilt's top is done, and
-     "Batting" on that one too (the Warm and Natural queen is for it). -->
+     Tick "Top sewn together" once this quilt's top is finished. -->
 
 **The story:** to come.
 
@@ -21,17 +20,16 @@ About 6 by 7 feet (72 by 84 inches).
 
 - [x] Squares made
 - [ ] Top sewn together
-- [ ] Batting
+- [x] Batting
 - [ ] Backing and binding fabric
 - [ ] Basted
 - [ ] Quilted (in the ditch, IDT on)
 - [ ] Trimmed
 - [ ] Bound
 
-**Up next:** the quilts are being finished one at a time, and the one whose top
-is already done goes first. If this is that quilt, its next steps are buying
-backing and binding fabric, then basting. If not, it waits its turn, and its
-next step is sewing the squares into rows.
+**Up next:** this quilt goes first, since its top is closest to done. Finish
+the top, buy the backing and binding fabric, then baste. Its batting (Warm and
+Natural, queen) is already bought.
 
 Materials, steps and where both quilts stand are on the
 [Quilts](/sewing/projects/quilts/) page.

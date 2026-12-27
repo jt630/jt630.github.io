@@ -5,35 +5,37 @@ description: "Two quilts, each about 6 by 7 feet, finished one at a time at home
 
 Two quilts, each about 6 by 7 feet (72 by 84 inches):
 [Grandma's Quilt](/sewing/projects/quilts/grandmas-quilt/) and
-[The Girls' Quilt](/sewing/projects/quilts/girls-quilt/). One top is basically
-done. The other has all its squares made, and the top still needs sewing
-together. Both get basted, quilted and bound at home on the
+[The Girls' Quilt](/sewing/projects/quilts/girls-quilt/). Neither top is
+fully finished yet. Grandma's is further along; the Girls' has its squares made
+and needs more work before its top is done. Both get basted, quilted and bound
+at home on the
 [Pfaff](/sewing/pfaff-1467/).
 
 ## Where things stand
 
-*Updated December 26, 2026.*
+*Updated December 27, 2026.*
 
-**The plan is one quilt at a time.** The quilt whose top is already done goes
-first, so the first one can skip straight to basting.
+**The plan is one quilt at a time, closest to done first.** That's Grandma's
+Quilt, so it goes first and gets the Warm and Natural batting already bought.
 
-| | Quilt #1 (top done) | Quilt #2 (squares made) |
+| | Grandma's Quilt (first) | The Girls' Quilt (second) |
 |---|---|---|
-| Top | Done | Sew squares into rows, then join rows |
+| Top | Nearly done: finish it | Squares made; more to do before it's done |
 | Batting | **Bought:** Warm and Natural, queen | Buy later, ideally with a coupon |
 | Backing | To buy | To buy |
 | Binding fabric | To buy | To buy |
 | Basted / quilted / bound | Not yet | Not yet |
 
-**Next steps for quilt #1**
+**Next steps for Grandma's Quilt**
 
-1. Buy the backing (2 1/2 yards of 108-inch wide) and 3/4 yard of binding
-   cotton. Wash or don't wash the backing to match how the top was made.
-2. Measure the top. Cut the backing and batting about 4 inches bigger than the
+1. Finish the top: sew the last rows, join them and press.
+2. Buy the backing (2 1/2 yards of 108-inch wide) and 3/4 yard of binding
+   cotton.
+3. Measure the top. Cut the backing and batting about 4 inches bigger than the
    top on every side.
-3. Clear enough floor for an 80 by 92 inch sandwich, then baste.
-4. Quilt in the ditch with IDT engaged, center out (see below).
-5. Trim, then bind.
+4. Clear enough floor for an 80 by 92 inch sandwich, then baste.
+5. Quilt in the ditch with IDT engaged, center out (see below).
+6. Trim, then bind.
 
 ## Materials for one quilt
 
@@ -42,7 +44,7 @@ first, so the first one can skip straight to basting.
   works and often costs less.
 - **Batting:** one queen pack (90 by 108 inches). A queen can't be split
   between both quilts, so each quilt needs its own.
-  - **Warm and Natural** (what quilt #1 has): 100% cotton, the classic first
+  - **Warm and Natural** (what Grandma's Quilt gets): 100% cotton, the classic first
     quilt batting, and it holds with stitching lines up to 10 inches apart.
     About $43 at Michaels in December 2026.
   - **Warm and White:** the same batting, bleached. Pick it if a quilt has
@@ -64,12 +66,12 @@ foot needed: the Pfaff's IDT does the same job.
 Rough cost per quilt in December 2026: about $60 to $70 with Hobbs batting from
 Hobby Lobby, or about $80 to $90 with Warm and Natural at Michaels' shelf price.
 Hobby Lobby's 40% off fabric weeks and the Michaels app coupons both bring
-that down, so buy quilt #2's batting and backing on one of those.
+that down, so buy the Girls' Quilt's batting and backing on one of those.
 
 ## Steps
 
 1. **Finish the top.** Lay out the squares, sew them into rows, press the seams,
-   then join the rows. (Quilt #2 only.)
+   then join the rows.
 2. **Press** the top and the backing.
 3. **Make the sandwich.** Tape the backing to the floor, right side down and
    pulled taut. Lay the batting on it, then center the top on that. From the

@@ -8,8 +8,7 @@ tags: ["sewing", "quilts"]
 <!-- J: replace the two "to come" lines below with this quilt's story and
      photos. Photos go in static/images/sewing/quilts/ and show up with a
      line like ![The Girls' Quilt](/images/sewing/quilts/girls-quilt-1.jpg)
-     Also tick "Top sewn together" on whichever quilt's top is done, and
-     "Batting" on that one too (the Warm and Natural queen is for it). -->
+     Tick "Top sewn together" once this quilt's top is finished. -->
 
 **The story:** to come.
 
@@ -28,10 +27,9 @@ About 6 by 7 feet (72 by 84 inches).
 - [ ] Trimmed
 - [ ] Bound
 
-**Up next:** the quilts are being finished one at a time, and the one whose top
-is already done goes first. If this is that quilt, its next steps are buying
-backing and binding fabric, then basting. If not, it waits its turn, and its
-next step is sewing the squares into rows.
+**Up next:** this quilt goes second, after Grandma's. Its squares are made;
+next is laying them out and sewing them into rows. Its batting gets bought
+later, ideally with a coupon.
 
 Materials, steps and where both quilts stand are on the
 [Quilts](/sewing/projects/quilts/) page.
