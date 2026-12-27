@@ -139,6 +139,22 @@ under `research/inference/<name>/`. Nothing appends to
 `data/hub/insights.yaml` automatically. Comparison and run commands:
 `research/inference/README.md`. Tests: `scripts/tests/test_inference.py`.
 
+### Second brain: notes, [[wikilinks]], backlinks, graph
+
+- **Wikilinks** work on any page rendered through
+  `partial "wiki/content.html"` (default single/list, hubs, notes):
+  `[[Title]]`, `[[Title|label]]`, `[[Title#Heading]]`, `[[section/slug]]`,
+  `[[slug]]`. Names resolve through `partials/wiki/index.html` (title,
+  `wikinames` front matter, path, slug; case and smart quotes ignored).
+  Unknown targets render dashed ("not written yet"). Text in code is left
+  alone. In a Markdown table write `[[Title\|label]]`.
+- **Backlinks**: `partials/wiki/backlinks.html` runs on every page from
+  `baseof.html` and lists pages that link here by wikilink, plain site link
+  (`](/path/)` or `href="/path/"`), hub membership or a note's `up:`.
+  `nobacklinks: true` hides it. Edges come from `partials/wiki/graph.html`,
+  cached once per build.
+- The site is public; private notes don't belong here.
+
 ## Layouts
 
 - `layouts/_default/baseof.html` — master shell (nav, marquee ticker, footer)
