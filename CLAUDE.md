@@ -141,6 +141,13 @@ under `research/inference/<name>/`. Nothing appends to
 
 ### Second brain: notes, [[wikilinks]], backlinks, graph
 
+`/notes/` (Lab menu) holds atomic notes; `/graph/` maps every page.
+
+- **Notes** live in `content/notes/` (`hugo new content/notes/x.md` uses
+  `archetypes/notes.md`). Front matter: `title` is the claim,
+  `description` the one-line thesis, `note: moc | concept | reference |
+  seed`, `wikinames` other names links can use, `up` the map it belongs
+  to. Never `type:` (that picks a Hugo layout). Layouts: `layouts/notes/`.
 - **Wikilinks** work on any page rendered through
   `partial "wiki/content.html"` (default single/list, hubs, notes):
   `[[Title]]`, `[[Title|label]]`, `[[Title#Heading]]`, `[[section/slug]]`,
