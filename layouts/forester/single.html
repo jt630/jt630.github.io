@@ -67,7 +67,6 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
   <!-- ─────────── VITALS ─────────── -->
   <h2>Vitals</h2>
   <div class="fst-vitals">
-    <div class="fst-vital"><div class="k">VIN</div><div class="v">{{ $h.vin }}</div></div>
     <div class="fst-vital"><div class="k">In service</div><div class="v">{{ $h.in_service_date }}</div></div>
     <div class="fst-vital"><div class="k">Bought</div><div class="v">{{ $h.purchase_date }} · {{ $h.purchased_from }}</div></div>
     <div class="fst-vital"><div class="k">Sold new by</div><div class="v">{{ $h.selling_dealer_new }}</div></div>
@@ -133,7 +132,7 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
 
   <h3>Do this week</h3>
   <ul class="fst-checklist">
-    <li><strong>Check for open recalls</strong> at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> by VIN ({{ $h.vin }}) — free, 30 seconds, and CarMax's own check only covers what's been reported to them.</li>
+    <li><strong>Check for open recalls</strong> at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> by VIN (it's on the driver's door jamb, the registration and the insurance card) — free, 30 seconds, and CarMax's own check only covers what's been reported to them.</li>
     <li><strong>Get a spare key cut now.</strong> Used cars often come with one fob. Losing your only key is a $300&ndash;400 dealer/locksmith job and you can't drive the car in the meantime. A Subaru dealer or a locksmith with the right equipment can cut and program a second one for less if you do it before you need it.</li>
     <li><strong>Transfer the MySubaru / Starlink account.</strong> Subaru renamed Starlink to <em>MySubaru Safety/Security</em>; it's tied to the VIN, not the car. Call Subaru with the VIN + your bill of sale — they detach it from the previous owner (occasionally needs a notarized affidavit if that owner is unreachable) and let you re-enroll. Do this early: remote lock/start and recall/service alerts route through it. Note that the original owner's free trial (3yr Safety / 6mo Security from new) is long expired on a 2019 car — you'll be buying a subscription, not getting a fresh trial.</li>
     <li><strong>Delete the previous owner's paired phone</strong> from Bluetooth before pairing your own — it's very likely still paired and may still be routing call/text notifications through the car.</li>
