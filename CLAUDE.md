@@ -153,6 +153,10 @@ under `research/inference/<name>/`. Nothing appends to
   (`](/path/)` or `href="/path/"`), hub membership or a note's `up:`.
   `nobacklinks: true` hides it. Edges come from `partials/wiki/graph.html`,
   cached once per build.
+- **Graph**: `/graph/` (Lab menu). `partials/wiki/graph-json.html`
+  publishes `/graph/data.json`; `assets/js/brain-graph.js` draws it (full
+  on `/graph/`, scoped with `data-mode="scope"`, local with
+  `data-mode="local"`). Unwritten wikilink targets are ghost nodes.
 - The site is public; private notes don't belong here.
 
 ## Layouts
