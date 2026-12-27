@@ -11,7 +11,7 @@
   </header>
 
   <section class="consult-block">
-    <h2>How I think AI should be used</h2>
+    <h2>{{ .Params.pillars_heading | default "How I think AI should be used" }}</h2>
     <div class="consult-pillars">
       {{ range .Params.pillars }}
       <div class="consult-pillar">

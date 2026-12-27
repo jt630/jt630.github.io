@@ -36,7 +36,7 @@ humans decide.
 
 ## Price
 
-Fixed price: [audit price], for one location and the four flows above. If you
+Fixed price: $950, for one location and the four flows above. If you
 hire me to build any fix within 60 days, the audit fee comes off the build.
 
 Afterward, do the fixes yourself or have me build them, like missed-call

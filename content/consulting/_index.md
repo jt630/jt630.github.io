@@ -11,38 +11,37 @@ menu:
     weight: 1
     params:
       icon: "&#128188;"
-      blurb: "How I think AI should be used, and how I can help"
+      blurb: "Find where work gets stuck in your business, fix it, then automate"
       tone: "gold"
       shelf: "gadgets"
 # The legal company name, shown above the headline on this page. No DBA yet.
 company: "JDT Consulting LLC"
-description: "How I think AI should be used for personal growth, organization and exploration, and how I can help you do the same."
-headline: "AI that helps you grow, get organized and go explore."
+description: "Systems and AI help for Treasure Valley businesses: find where calls, quotes and invoices get stuck, fix the flow, then let AI take over the repeat work."
+headline: "Find where work gets stuck. Fix it. Then automate it."
 intro: >-
-  I use AI every day to learn new skills, keep my life in order and chase
-  ideas I'd never have had time for. This page is how I think it should be
-  used, with real examples from this site, and how I can help you set it up
-  for yourself.
+  Missed calls, slow quotes, billing that runs behind the work, and know-how
+  that lives in one person's head. I help Treasure Valley owners find where
+  information gets stuck between the phone, the schedule and the invoice, fix
+  that flow, and then put AI to work on the repeat jobs. Plain language, no
+  tech team needed.
 
+pillars_heading: "My approach"
 pillars:
-  - icon: "&#127793;"
-    name: "Growth"
+  - icon: "&#128269;"
+    name: "Find the stuck point"
     text: >-
-      Use AI as a patient teacher, not a shortcut. Ask it to explain what it's
-      doing and why, so every project leaves you more capable than it found
-      you.
-  - icon: "&#128450;"
-    name: "Organization"
+      I spend time where the work happens and follow one job from first call
+      to paid invoice, so the fix aims at the real problem, not a guess.
+  - icon: "&#128295;"
+    name: "Fix the flow first"
     text: >-
-      Write things down so the AI can pick up where you left off. Good notes,
-      checklists and simple data files turn scattered effort into a system
-      that remembers for you.
-  - icon: "&#129517;"
-    name: "Exploration"
+      Automating a broken process only makes the mess faster. First the right
+      information reaches the right person at the right time.
+  - icon: "&#129302;"
+    name: "Then let AI do the repeat work"
     text: >-
-      Point AI at the questions you're curious about and let it do the
-      legwork of gathering and comparing. You keep the judgment; it does the
-      digging.
+      Once the flow is clean, AI and simple tools take over the follow-ups,
+      reminders, intake and paperwork, and you can see the hours it saves.
 
 principles:
   - name: "You stay in charge"
