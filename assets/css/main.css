@@ -4292,3 +4292,33 @@ a.wikilink:hover { color: var(--pink-light); border-bottom-color: var(--pink-lig
 }
 .graph-help { margin-top: 0.75rem; font-size: 0.8rem; color: var(--white-faint); }
 
+/* Playground widgets (layouts/shortcodes/oscillator.html) */
+.playground {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: var(--black-card);
+  border: 1px solid rgba(204, 255, 0, 0.3);
+  border-radius: var(--radius-lg);
+}
+.playground-head {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--acid);
+  margin-bottom: 0.6rem;
+}
+.playground canvas { width: 100%; height: 220px; display: block; background: rgba(10, 10, 10, 0.6); border-radius: var(--radius); }
+.playground-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.5rem 1.25rem; margin-top: 0.75rem; }
+.playground-controls label { display: grid; gap: 0.2rem; font-size: 0.85rem; color: var(--white-dim); }
+.playground-controls input[type=range] { width: 100%; accent-color: var(--pink); }
+.playground-readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-top: 0.6rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  color: var(--white);
+}
+.playground-readout b { color: var(--gold-light); font-weight: 400; }

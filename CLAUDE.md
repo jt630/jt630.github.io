@@ -157,6 +157,11 @@ under `research/inference/<name>/`. Nothing appends to
   publishes `/graph/data.json`; `assets/js/brain-graph.js` draws it (full
   on `/graph/`, scoped with `data-mode="scope"`, local with
   `data-mode="local"`). Unwritten wikilink targets are ghost nodes.
+- **Math**: KaTeX on any page with `math: true` (and every note).
+  `$$…$$` or `\[…\]` display, `\(…\)` inline, via goldmark passthrough.
+  Single `$` is not math, so prices elsewhere are safe.
+- **Playground**: `{{</* oscillator zeta="0.3" wn="2" */>}}` is a live
+  second-order step response. New demos go in `layouts/shortcodes/`.
 - The site is public; private notes don't belong here.
 
 ## Layouts
