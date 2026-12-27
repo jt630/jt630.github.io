@@ -6,7 +6,8 @@ description: "The old daily: a 2011 Subaru Outback 3.6R with the 5-speed automat
 tabTitle: "🚗 THE OUTBACK"
 ---
 
-The car before the [Forester](/forester/). A **2011 Outback 3.6R** — the
+The other Subaru, still in daily use alongside the
+[Forester](/forester/). A **2011 Outback 3.6R** — the
 six-cylinder one — with the 5-speed automatic, and **~267,000 miles** on it.
 
 Plan of record: keep it alive as the cheap second car (dirt roads, hauling,
