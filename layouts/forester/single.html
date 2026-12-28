@@ -67,7 +67,6 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
   <!-- ─────────── VITALS ─────────── -->
   <h2>Vitals</h2>
   <div class="fst-vitals">
-    <div class="fst-vital"><div class="k">VIN</div><div class="v">{{ $h.vin }}</div></div>
     <div class="fst-vital"><div class="k">In service</div><div class="v">{{ $h.in_service_date }}</div></div>
     <div class="fst-vital"><div class="k">Bought</div><div class="v">{{ $h.purchase_date }} · {{ $h.purchased_from }}</div></div>
     <div class="fst-vital"><div class="k">Sold new by</div><div class="v">{{ $h.selling_dealer_new }}</div></div>
@@ -127,13 +126,13 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
   <!-- ─────────── MIN-MAX CHECKLIST ─────────── -->
   <h2>The min-max checklist — first month</h2>
   <p class="prose">
-    Coming from a 2006 car, a lot of this generation's stuff didn't exist yet. None of it is
+    Next to the 2011 Outback, a lot of this generation's stuff is new. None of it is
     hard, all of it is worth doing in the first few weeks rather than discovering it by accident.
   </p>
 
   <h3>Do this week</h3>
   <ul class="fst-checklist">
-    <li><strong>Check for open recalls</strong> at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> by VIN ({{ $h.vin }}) — free, 30 seconds, and CarMax's own check only covers what's been reported to them.</li>
+    <li><strong>Check for open recalls</strong> at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> by VIN (it's on the driver's door jamb, the registration and the insurance card) — free, 30 seconds, and CarMax's own check only covers what's been reported to them.</li>
     <li><strong>Get a spare key cut now.</strong> Used cars often come with one fob. Losing your only key is a $300&ndash;400 dealer/locksmith job and you can't drive the car in the meantime. A Subaru dealer or a locksmith with the right equipment can cut and program a second one for less if you do it before you need it.</li>
     <li><strong>Transfer the MySubaru / Starlink account.</strong> Subaru renamed Starlink to <em>MySubaru Safety/Security</em>; it's tied to the VIN, not the car. Call Subaru with the VIN + your bill of sale — they detach it from the previous owner (occasionally needs a notarized affidavit if that owner is unreachable) and let you re-enroll. Do this early: remote lock/start and recall/service alerts route through it. Note that the original owner's free trial (3yr Safety / 6mo Security from new) is long expired on a 2019 car — you'll be buying a subscription, not getting a fresh trial.</li>
     <li><strong>Delete the previous owner's paired phone</strong> from Bluetooth before pairing your own — it's very likely still paired and may still be routing call/text notifications through the car.</li>
@@ -146,7 +145,7 @@ table.fst-tbl .due-now td:first-child { color: #ff6b6b; font-weight: 700; }
   <ul class="fst-checklist">
     <li><strong>All-weather floor liners</strong> (genuine Subaru or WeatherTech, by year/trim) &mdash; protects a genuinely clean interior through Boise winters and gravel-road mud.</li>
     <li><strong>Check the mirror for HomeLink before assuming you have it.</strong> Subaru's own equipment pages don't cleanly confirm whether HomeLink was standard on 2019 Limited or Premium-package-only, and owner reports disagree. Look at the bottom of the rearview mirror housing: three unlabeled buttons means the hardware's there and just needs pairing to your garage door; a plain mirror means it wasn't installed and can't be retrofitted without swapping the whole mirror assembly.</li>
-    <li><strong>Set the infotainment preferences</strong>: clock/date (this unit usually pulls time from GPS once nav gets a fix — check it indoors before that happens), backup-camera guideline lines on/off, auto lock-on-drive and unlock-on-park behavior &mdash; all buried in a settings menu that didn't exist in 2006.</li>
+    <li><strong>Set the infotainment preferences</strong>: clock/date (this unit usually pulls time from GPS once nav gets a fix — check it indoors before that happens), backup-camera guideline lines on/off, auto lock-on-drive and unlock-on-park behavior &mdash; all buried in a settings menu the Outback doesn't have.</li>
     <li><strong>Update the nav/map software</strong> the real way for this generation — it's USB-based, not over-the-air: on the head unit go to Settings → Navigation → Map Update Information to get a request code → create a free account at <strong>subaru-maps.com</strong> → enter the code for an activation code → install Subaru's "Map Downloader" app on a computer → download the update to a 16GB+ USB drive → plug into the front USB port with the engine running <em>outdoors</em> (never in a closed garage) and follow the prompts.</li>
     <li><strong>Look for a memory-seat button on the door armrest</strong> (numbered "1"/"2" near the window switches) before assuming you have seat-position-per-key-fob — two independent sources say that feature was Touring-exclusive in 2019, not included on the Limited. If the button's not there, this car doesn't have it, no matter what the generic owner's manual describes for the model line.</li>
   </ul>
