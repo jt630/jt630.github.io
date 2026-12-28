@@ -20,6 +20,54 @@ built-in walking foot), which makes it a great quilting machine.
 - **Manuals:** the 1467A owner's manual is free online; the nearest service
   manual is the 1473's, about $7 as a PDF.
 
+## Where it stands
+
+*Updated December 26, 2026.*
+
+**Sewing well.** The December 11 session fixed the two big problems: the
+needle rubbing the hook (it was too long a needle) and the stuck handwheel
+clutch (oil freed it). It's ready for the [quilts](/sewing/projects/quilts/).
+
+**Still open**
+
+- A few old thread strands are still in the take-up lever joint.
+- Whether this machine has a memory battery isn't confirmed. The base cover
+  came off on December 11 and showed only circuit boards.
+- The year isn't known (see "Still to find out" at the bottom).
+
+**Next steps**
+
+1. Pick the last strands out of the take-up lever joint before the quilting
+   starts (steps in the repair log below).
+2. Get fresh **130/705 H quilting needles, size 90/14**, for sewing through
+   the quilt layers.
+3. Optional, for sewing the second quilt's rows: the **1/4 inch IDT piecing
+   foot** (93-036927-91, about $15) gives exact 1/4 inch seams.
+4. Optional, about $4: a spare **handwheel spring** (93-040287-05) to have on
+   hand if the clutch starts slipping under a heavy quilt.
+
+## Before a quilting session
+
+A quilt is the heaviest, longest job this machine will do, so set it up first.
+
+1. **Clean and oil.** Brush the lint out of the hook area and feed dogs, then
+   one drop of oil in the hook raceway.
+2. **New needle.** A 90/14 quilting needle, flat side to the back, pushed all
+   the way up. Change it every 7 to 9 hours of sewing.
+3. **Wind several bobbins** before you start, so you aren't stopping
+   mid-line.
+4. **Engage IDT.** Lower the IDT arm at the back of the presser foot until it
+   clicks in. It feeds the top layer at the same speed as the feed dogs, so the
+   layers don't shift.
+5. **Lengthen the stitch** to about 3 mm for quilting through all three layers.
+6. **Turn on needle stop down**, so the needle holds the quilt when you stop to
+   shift it, and use the slow-speed button if the quilt fights you.
+7. **Test on a scrap sandwich** of backing, batting and fabric. Check the stitch
+   on both sides and adjust the top tension until neither thread shows on the
+   wrong side.
+8. **Hold up the weight.** Put a table or ironing board beside and behind the
+   machine so the quilt doesn't drag.
+
 ## Repair log
 
 **December 11, 2026**
@@ -297,7 +345,9 @@ Change needles often, about every 7 to 9 hours of sewing.
   found decodes the I94 label. It might be a 1994 date code, but that's a guess;
   the Pfaff groups are the place to ask.
 - **Memory batteries.** The 1471 keeps stitches on two AA cells in a bottom
-  compartment that can leak onto the board. Check whether the 1467 has one.
+  compartment that can leak onto the board. The 1467's base cover came off on
+  December 11 and showed only circuit boards; whether a battery sits on or
+  under a board is still unconfirmed.
 - **Clutch or belt.** If the shriek comes back, only opening the machine will
   show whether it's the clutch or a glazed belt.
 

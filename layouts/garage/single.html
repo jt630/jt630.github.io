@@ -118,7 +118,20 @@ table.gar-tbl tr:hover td { background: rgba(255,45,138,0.06); }
   </div>
 
   <!-- ─────────── LIVE LISTINGS ─────────── -->
+  {{ $ageDays := 0 }}
+  {{ with $L }}{{ with .generated }}{{ $ageDays = int (div (now.Sub (time.AsTime .)).Hours 24) }}{{ end }}{{ end }}
+  {{ if gt $ageDays 14 }}
+  <h2>Listings snapshot — Boise metro</h2>
+  <div class="gar-callout">
+    <strong>These listings are {{ $ageDays }} days old</strong> (scraped {{ $L.generated }}).
+    Old trucks at these prices usually sell within a couple of weeks, so treat
+    the cards below as examples of asking prices, not a live board. To refresh,
+    run <code>python scripts/garage_finder.py</code> from a home computer and
+    commit <code>data/garage_listings.yaml</code>.
+  </div>
+  {{ else }}
   <h2>Live listings — Boise metro</h2>
+  {{ end }}
   <p class="prose">
     {{ with $L }}Scraped {{ .generated }} by <code>scripts/garage_finder.py</code>.
     Current lean: a <strong>manual, 4x4 pickup</strong> — still picked on price,
@@ -130,14 +143,12 @@ table.gar-tbl tr:hover td { background: rgba(255,45,138,0.06); }
     {{ else }}Run <code>python scripts/garage_finder.py</code> to populate <code>data/garage_listings.yaml</code>.{{ end }}
   </p>
   <div class="gar-callout">
-    <strong>Honest read on today's inventory: thin.</strong> Three listings total
-    across all of the Treasure Valley right now — a $1,250 '89 Toyota pickup with
-    no listed mileage, a 4x4 '94 Cherokee Sport at $9,999, and a 2wd '99 Cherokee
-    at $2,200. None of them is a confirmed manual, and none is the genuine
-    low-miles find this hunt is looking for. These vehicles trade mostly on
-    Facebook Marketplace and by word of mouth, not dealer lots — re-run the
-    scraper periodically and check the FB links below rather than treating
-    today's list as the field.
+    <strong>Honest read: this inventory is always thin.</strong> Most scrapes turn
+    up only a handful of listings across the whole Treasure Valley, rarely a
+    confirmed manual, and almost never the genuine low-miles find this hunt is
+    after. These vehicles trade mostly on Facebook Marketplace and by word of
+    mouth, not dealer lots, so check the FB links below rather than treating
+    any one scrape as the field.
   </div>
   {{ with $L }}
   {{ $cats := slice

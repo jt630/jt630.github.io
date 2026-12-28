@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{- $data := partialCached "wiki/graph-json.html" site -}}
+<div class="page-wrap graph-page">
+  <div class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+  </div>
+  <div class="graph-controls">
+    <input type="search" class="graph-search" placeholder="Find a page or note…" aria-label="Find a page or note">
+    <label><input type="checkbox" class="graph-tree" checked> Show where pages live</label>
+    <label><input type="checkbox" class="graph-notes-only"> Notes only</label>
+    <label><input type="checkbox" class="graph-ghosts" checked> Not written yet</label>
+  </div>
+  <div class="brain-graph brain-graph-full" data-src="{{ $data.RelPermalink }}" data-mode="full">
+    <canvas></canvas>
+    <div class="brain-graph-tip" hidden></div>
+  </div>
+  <div class="graph-legend"></div>
+  <p class="graph-help">Bigger dots have more links. Solid lines are links written in a page; faint lines join a page to its section. Dashed dots are notes that are linked to but not written yet.</p>
+</div>
+{{ $js := resources.Get "js/brain-graph.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

@@ -4,8 +4,8 @@
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
   </div>
-  {{ with .Content }}
-    <div style="margin-bottom: 2rem;">{{ . }}</div>
+  {{ if .Content }}
+    <div style="margin-bottom: 2rem;">{{ partial "wiki/content.html" . }}</div>
   {{ end }}
   <div class="post-list">
     {{ range .Pages.ByDate.Reverse }}
