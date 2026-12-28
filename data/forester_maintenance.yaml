@@ -11,8 +11,8 @@ last_oil_change: {odometer: 32844, date: "2026-02-25"}
 schedule:
   - item: "Engine oil & filter"
     interval: "Every 6,000 mi / 6 months (0W-20 synthetic)"
-    next_due: "~38,844 mi"
-    note: "No shorter break-in interval on this generation -- 6,000 mi applied from new."
+    next_due: "~40,700 mi or early Mar 2027, if CarMax changed it at purchase (owner's recollection, 2026-09-09); otherwise past due since ~Aug 2026"
+    note: "No shorter break-in interval on this generation -- 6,000 mi applied from new. No change since purchase as of 2026-12-27."
   - item: "Tire rotation"
     interval: "Every 6,000 mi (bundled with oil change)"
     next_due: "~38,844 mi"
