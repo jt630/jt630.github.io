@@ -24,7 +24,10 @@ title = "Almond Farm"
   # Lab items have no shelf. Page URLs did not change when items moved
   # between groups; only this menu did. Hidden stubs (art, gaming, body,
   # movies, gallery) are draft: true until they have content; Car Hunt is
-  # retired here and lives on in the Wheels hub.
+  # retired here and lives on in the Wheels hub. Music and Books are
+  # draft: true too (December 2026): both were "coming soon" placeholders
+  # with no data behind them. Their old menu entries were Play weights 7
+  # and 8, shelf journal.
 
   # Work (AI Consulting) is defined in front matter, not here: the group
   # in content/work/_index.md and its one item in
@@ -209,26 +212,6 @@ title = "Almond Farm"
       icon = "&#9997;"
       blurb = "Tales from the fire line & beyond"
       tone = "pink"
-      shelf = "journal"
-  [[menu.main]]
-    name = "Music"
-    url = "/music/"
-    parent = "play"
-    weight = 7
-    [menu.main.params]
-      icon = "&#127925;"
-      blurb = "The rotation"
-      tone = "pink-light"
-      shelf = "journal"
-  [[menu.main]]
-    name = "Books"
-    url = "/books/"
-    parent = "play"
-    weight = 8
-    [menu.main.params]
-      icon = "&#128218;"
-      blurb = "What we're reading"
-      tone = "gold-light"
       shelf = "journal"
   [[menu.main]]
     name = "Videos"
