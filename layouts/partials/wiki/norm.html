@@ -1,0 +1,9 @@
+{{- /* Normalizes a wikilink target or a page name so the two can be compared:
+       HTML entities and smart quotes from the Markdown renderer are undone,
+       spaces collapsed, case dropped. Input: a string. Returns a string. */ -}}
+{{- $s := . | string | htmlUnescape -}}
+{{- $s = replaceRE `[‘’]` "'" $s -}}
+{{- $s = replaceRE `[“”]` "\"" $s -}}
+{{- $s = replaceRE `[–—]` "-" $s -}}
+{{- $s = replaceRE `\s+` " " $s | strings.TrimSpace | lower -}}
+{{- return $s -}}
