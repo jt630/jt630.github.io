@@ -16,6 +16,10 @@ wikinames: ["Feedback delay", "Delay and oscillation"]
   - General result (Levin & May, 1976): stable iff 0 < k < 2·sin(π / (2(2d + 1))). Upper bound on k: 2 at d = 0, 1 at d = 1, 0.618 at d = 2, 0.445 at d = 3.
 - **Continuous second-order view:** ẍ + 2ζωₙẋ + ωₙ²x = ωₙ²u. For ζ < 1, overshoot = exp(−πζ/√(1 − ζ²)): 16% at ζ = 0.5, 4.6% at ζ = 0.7. A pure delay e^(−sτ) adds phase lag ωτ with no change in gain, eating phase margin until the loop rings or goes unstable.
 
+{{< delayloop k="0.4" d="1" >}}
+
+Set d = 1 and raise k: past 0.25 the gap overshoots (visible by about 0.4), and from 1 up it never settles. Each extra period of delay pulls the safe gain down further.
+
 ## Organizational translation
 
 - **Forrester (1961), *Industrial Dynamics*:** small changes in retail demand produced large swings in factory orders because each stage ordered against delayed, amplified signals. This is the bullwhip effect.
