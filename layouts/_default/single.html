@@ -10,7 +10,7 @@
       {{ with .Params.author }} &middot; {{ . }}{{ end }}
     </div>
     <div class="content">
-      {{ .Content }}
+      {{ partial "wiki/content.html" . }}
     </div>
   </article>
 </div>
