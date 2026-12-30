@@ -1,7 +1,8 @@
 ---
 title: "Backpacking Trips"
 date: 2026-08-05
-description: "Planning notes for upcoming backpacking trips near Boise, Idaho"
+description: "Backpacking ranges within a few hours of Boise, the White Clouds trip report, and the pack list we reuse every trip."
+tags: ["backpacking", "idaho", "fishing", "checklist"]
 draft: false
 ---
 

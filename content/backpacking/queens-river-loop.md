@@ -2,6 +2,7 @@
 title: "Queens River Loop"
 date: 2026-08-18
 description: "Trip plan for the Queens River / Little Queens lake loop out of Atlanta, Idaho"
+tags: ["backpacking", "idaho", "trip-planning"]
 draft: false
 ---
 

@@ -2,6 +2,7 @@
 title: "Happy Wednesday"
 date: 2026-04-16
 description: "First hot day of the year, AC is out, Downeast ciders and a whiskey, Yankees down by one."
+tags: ["baseball", "life"]
 draft: false
 ---
 

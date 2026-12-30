@@ -2,6 +2,7 @@
 title: "Car Camping Checklist"
 date: 2026-08-31
 description: "Durable pack list for car camping trips — two pre-loaded boxes that stay ready to go, plus what to add each trip."
+tags: ["camping", "checklist"]
 draft: false
 ---
 

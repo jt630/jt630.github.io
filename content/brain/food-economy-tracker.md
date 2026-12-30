@@ -2,6 +2,7 @@
 title: "The Historical Food Economy Tracker"
 date: 2026-08-04
 description: "Ranking Anomalocaris, T. rex, Smilodon, and modern humans on energy economics instead of raw calories — and why humans are the biggest anomaly on the chart"
+tags: ["ecology", "data-viz", "thought-experiment"]
 draft: false
 ---
 

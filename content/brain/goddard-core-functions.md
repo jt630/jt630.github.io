@@ -2,6 +2,7 @@
 title: "Goddard — Core Functions"
 date: 2026-04-19
 description: "Wave 0 decisions: what Goddard's core actually does — reflex loop, safety monitor, skill registry"
+tags: ["robots", "goddard", "design", "safety"]
 draft: false
 ---
 
