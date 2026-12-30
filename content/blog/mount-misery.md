@@ -6,6 +6,8 @@ description: "Day two at the Mount Misery Warming Hut — cards, the 40 road, an
 tags: ["wildfire", "dispatch"]
 ---
 
+*Day two of the Cougar Creek roll. Day one: [Tuzaga, was it?](/blog/cougar-creek-day-1/)*
+
 Waking up on day two next to the Mount Misery Warming Hut in the driver's seat of 4501, our mission was unclear. Four hours of consecutive rain restricted the fire behavior and our accessibility to various spots on the fire within Division Golf.
 
 Given that the mission was unclear, the 4501 crew began the day by playing cards while waiting for instruction. Warrior is our game of choice, with 31 occasionally being mixed in ever since the Pomeroy Forest Crew taught us the game on the Gooseneck Fire. Warrior is a simple game, where the goal is to get rid of all your cards. Jake's on a hot streak right now, winning the majority of the games through the first two days of the Cougar Creek Fire.

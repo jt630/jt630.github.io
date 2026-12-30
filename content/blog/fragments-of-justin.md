@@ -13,3 +13,5 @@ tags: ["wildfire", "people", "quotes"]
 > "I like watching paint dry as much as I enjoy going to a ball game."
 
 > "I introduced those Montana folks to tea so sweet they could see sound."
+
+*Justin was on the Cougar Creek roll. How we met him: [Tuzaga, was it?](/blog/cougar-creek-day-1/)*

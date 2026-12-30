@@ -12,3 +12,6 @@ National Weather Service forecast (wind, cloud, rain, air temp, pressure
 trend), plus the best window of the day and what to throw for the season and
 conditions. Tailwaters like the South Fork Boise are driven by dam releases,
 not weather, so flow and stability carry the most weight.
+
+What actually worked on alpine lakes, flies included, is in the
+[White Clouds trip report](/backpacking/backpacking-trips/#trip-report-white-clouds-loop-modified).
