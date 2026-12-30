@@ -112,6 +112,16 @@ title = "Almond Farm"
       tone = "gold-light"
       shelf = "gadgets"
   [[menu.main]]
+    name = "Patent Lab"
+    url = "/patents/"
+    parent = "make"
+    weight = 7
+    [menu.main.params]
+      icon = "&#128220;"
+      blurb = "Old patents, reviewed and recombined"
+      tone = "cyan"
+      shelf = "gadgets"
+  [[menu.main]]
     name = "Farming"
     url = "/farming/"
     parent = "make"
