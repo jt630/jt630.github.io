@@ -71,3 +71,19 @@ Entry template:
   - Trim: look for the site's many root-level planning docs and empty
     stub sections (`docs/prompts/site-wave-1-structure.yaml` already
     describes that clean-up).
+
+### What happened to cycle 0's PRs (checked 2026-12-31)
+
+- Merged Dec 27 to 31: #186, #188 to #202 except #203, plus the research
+  notes #206 to #211 and the project fixes #212, #213 and #215. None was
+  closed unmerged.
+- Still open on Dec 31: #187 (consulting page), #203 (this handoff),
+  #204 (trim: hide Books and Music placeholders), #205 (About page),
+  #214 (archive the consulting page and Work collection).
+- What that suggests: J merges notes, features and project-page fixes
+  readily, in batches a day or two later. The PRs left open are the ones
+  about how the site presents J (About, consulting, hiding sections) and
+  this process PR: those likely want a word from J, so the next cycle
+  should ask about them rather than pile more on top.
+- The Dec 29 cycle ran before this log reached `main`, so it has no
+  entry of its own here.

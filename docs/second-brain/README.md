@@ -39,7 +39,7 @@ almondfarm.us. It is still visible to anyone who opens the public repo.
 
 - Site conventions, build, deploy and PR rules: `CLAUDE.md` at the repo
   root.
-- The notes themselves: `content/notes/` (once PR #190 merges).
+- The notes themselves: `content/notes/`.
 - Things that never belong in this public repo: anything private, and
   real workplace scenarios from J's job. Those stay in the conversation
   or in a private repo.
