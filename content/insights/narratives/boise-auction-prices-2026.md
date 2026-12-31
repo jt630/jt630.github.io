@@ -6,7 +6,7 @@ author: "The Lab"
 tags: ["auctions", "price discovery"]
 ---
 
-Since late July the Auction Watch pipeline has recorded the closing price of
+Since late July the [Auction Watch](/auctions/) pipeline has recorded the closing price of
 every lot it sees at Musick Auction in Nampa. That archive now holds **33,777
 closed sales**, and it is the longest price series anywhere on the site. Here
 is what it says so far.

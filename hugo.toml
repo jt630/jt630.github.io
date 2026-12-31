@@ -112,6 +112,16 @@ title = "Almond Farm"
       tone = "gold-light"
       shelf = "gadgets"
   [[menu.main]]
+    name = "Patent Lab"
+    url = "/patents/"
+    parent = "make"
+    weight = 7
+    [menu.main.params]
+      icon = "&#128220;"
+      blurb = "Old patents, reviewed and recombined"
+      tone = "cyan"
+      shelf = "gadgets"
+  [[menu.main]]
     name = "Farming"
     url = "/farming/"
     parent = "make"
@@ -328,11 +338,33 @@ title = "Almond Farm"
     [menu.main.params]
       blurb = "A sandbox for experiments that haven't found a home yet"
       page = "/lab/"
+  # Notes is the second brain's atomic notes (content/notes/,
+  # layouts/notes/), linked by [[wikilinks]].
+  [[menu.main]]
+    name = "Notes"
+    url = "/notes/"
+    parent = "lab"
+    weight = 1
+    [menu.main.params]
+      icon = "&#128221;"
+      blurb = "The second brain: linked notes"
+      tone = "gold"
+  # Graph is the site-wide link graph of the second brain
+  # (content/graph.md, layouts/page/graph.html, assets/js/brain-graph.js).
+  [[menu.main]]
+    name = "Graph"
+    url = "/graph/"
+    parent = "lab"
+    weight = 2
+    [menu.main.params]
+      icon = "&#128376;"
+      blurb = "Every page and how they link"
+      tone = "pink-light"
   [[menu.main]]
     name = "Brain Lab"
     url = "/brain/"
     parent = "lab"
-    weight = 1
+    weight = 3
     [menu.main.params]
       icon = "&#129504;"
       blurb = "Experiments & WIP"
@@ -341,7 +373,7 @@ title = "Almond Farm"
     name = "Monkeys"
     url = "/monkeys/"
     parent = "lab"
-    weight = 2
+    weight = 4
     [menu.main.params]
       icon = "&#128018;"
       blurb = "Infinite Monkey Theorem"
@@ -350,7 +382,7 @@ title = "Almond Farm"
     name = "Public Health"
     url = "/public-health/"
     parent = "lab"
-    weight = 3
+    weight = 5
     [menu.main.params]
       icon = "&#128300;"
       blurb = "Hidden health–environment links"
@@ -367,3 +399,12 @@ title = "Almond Farm"
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+    # Math for the notes: $$ … $$ and \[ … \] for display, \( … \) inline.
+    # Passthrough keeps them out of the Markdown renderer; KaTeX draws them
+    # (layouts/partials/math.html). Single $ is deliberately not a
+    # delimiter, so prices on other pages are untouched.
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['\[', '\]'], ['$$', '$$']]
+        inline = [['\(', '\)']]

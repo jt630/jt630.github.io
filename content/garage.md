@@ -21,3 +21,21 @@ body style is deliberately excluded). For that category, manual floats to the to
 (no 4x4 needed), and Cars.com is skipped because its cards don't carry the
 trim — a GT looks the same as a V6 there. Live listings + the buying guide below re-derive
 from `scripts/garage_finder.py` → `data/garage_listings.yaml`.
+
+## Where it stands
+
+*Updated December 26, 2026.* **Still hunting; nothing bought.** The lean since
+October is a **manual, 4x4 pickup**, picked on price. The Forester covers daily
+driving and the [Outback](/outback/) covers dirt roads and hauling until it
+quits, so there's no deadline on this one.
+
+**Next steps**
+
+1. **Set a ceiling.** The category caps below run $10,000 to $16,000; a number
+   for "all in, including the first round of fixes" makes it easy to say no.
+2. **Refresh the listings** from a home computer (the scraper's sources don't
+   answer cloud servers), or browse Facebook Marketplace, where most of these
+   trucks actually sell.
+3. **Before any test drive,** use the frame-rust warning and the inspection
+   checklist on this page, and run the VIN through the free check:
+   `python scripts/vin_check.py VIN YEAR`.

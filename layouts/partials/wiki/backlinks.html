@@ -1,0 +1,20 @@
+{{- /* "Linked from" panel under every page: the pages whose source links
+       here by [[wikilink]], a plain site link or a hub's members list.
+       Included once in baseof.html. */ -}}
+{{- if and (in (slice "page" "section") .Kind) (ne .RelPermalink "/") (not .Params.noindex) (not .Params.nobacklinks) -}}
+  {{- $g := partialCached "wiki/graph.html" site -}}
+  {{- $idx := partialCached "wiki/index.html" site -}}
+  {{- $from := $g.in.Get (printf "in:%s" .RelPermalink) | default slice | uniq -}}
+  {{- if $from -}}
+<aside class="page-wrap backlinks" aria-label="Linked from">
+  <h2 class="backlinks-title">Linked from <span>{{ len $from }}</span></h2>
+  <ul class="backlinks-list">
+    {{- range $from -}}
+      {{- with index $idx.byurl . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<span class="backlinks-desc">{{ . | plainify | htmlUnescape | truncate 110 }}</span>{{ end }}</li>
+      {{- end -}}
+    {{- end }}
+  </ul>
+</aside>
+  {{- end -}}
+{{- end -}}

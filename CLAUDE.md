@@ -179,6 +179,40 @@ under `research/inference/<name>/`. Nothing appends to
 `data/hub/insights.yaml` automatically. Comparison and run commands:
 `research/inference/README.md`. Tests: `scripts/tests/test_inference.py`.
 
+### Second brain: notes, [[wikilinks]], backlinks, graph
+
+`/notes/` (Lab menu) holds atomic notes; `/graph/` maps every page.
+
+- **Notes** live in `content/notes/` (`hugo new content/notes/x.md` uses
+  `archetypes/notes.md`). Front matter: `title` is the claim,
+  `description` the one-line thesis, `note: moc | concept | reference |
+  seed`, `wikinames` other names links can use, `up` the map it belongs
+  to. Never `type:` (that picks a Hugo layout). Layouts: `layouts/notes/`.
+- **Wikilinks** work on any page rendered through
+  `partial "wiki/content.html"` (default single/list, hubs, notes):
+  `[[Title]]`, `[[Title|label]]`, `[[Title#Heading]]`, `[[section/slug]]`,
+  `[[slug]]`. Names resolve through `partials/wiki/index.html` (title,
+  `wikinames` front matter, path, slug; case and smart quotes ignored).
+  Unknown targets render dashed ("not written yet"). Text in code is left
+  alone. In a Markdown table write `[[Title\|label]]`.
+- **Backlinks**: `partials/wiki/backlinks.html` runs on every page from
+  `baseof.html` and lists pages that link here by wikilink, plain site link
+  (`](/path/)` or `href="/path/"`), hub membership or a note's `up:`.
+  `nobacklinks: true` hides it. Edges come from `partials/wiki/graph.html`,
+  cached once per build.
+- **Graph**: `/graph/` (Lab menu). `partials/wiki/graph-json.html`
+  publishes `/graph/data.json`; `assets/js/brain-graph.js` draws it (full
+  on `/graph/`, scoped with `data-mode="scope"`, local with
+  `data-mode="local"`). Unwritten wikilink targets are ghost nodes.
+- **Math**: KaTeX on any page with `math: true` (and every note).
+  `$$…$$` or `\[…\]` display, `\(…\)` inline, via goldmark passthrough.
+  Single `$` is not math, so prices elsewhere are safe.
+- **Playground**: `{{</* oscillator zeta="0.3" wn="2" */>}}` is a live
+  second-order step response; `{{</* delayloop k="0.4" d="1" */>}}` is
+  discrete correction with a reporting delay. New demos go in
+  `layouts/shortcodes/` and reuse the `.playground` styles.
+- The site is public; private notes don't belong here.
+
 ## Layouts
 
 - `layouts/_default/baseof.html` — master shell (nav, marquee ticker, footer)

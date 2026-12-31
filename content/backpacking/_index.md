@@ -1,5 +1,5 @@
 ---
 title: "Backpacking"
-description: "Trip planning for upcoming backpacking adventures"
+description: "Trip plans, trip reports and pack lists for backpacking and car camping around Idaho."
 tabTitle: "Backpacking"
 ---

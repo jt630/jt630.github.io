@@ -2,8 +2,14 @@
 title: "Goddard — Core Functions"
 date: 2026-04-19
 description: "Wave 0 decisions: what Goddard's core actually does — reflex loop, safety monitor, skill registry"
+tags: ["robots", "goddard", "design", "safety"]
 draft: false
 ---
+
+*Companion to [Robot Organs](/brain/robot-organs/), which lays out the
+organs-as-skills design. The full agent spec is
+[`GODDARD.md`](https://github.com/jt630/jt630.github.io/blob/main/GODDARD.md), with design notes in
+[`docs/goddard/`](https://github.com/jt630/jt630.github.io/tree/main/docs/goddard).*
 
 ## Mission
 
@@ -64,7 +70,7 @@ three powers:
 
 ## Skill registry
 
-At boot, Goddard file-scans `data/robots/organs/` and builds the registry
+At boot, Goddard file-scans [`data/robots/organs/`](https://github.com/jt630/jt630.github.io/tree/main/data/robots/organs) and builds the registry
 from every YAML manifest it finds. The registry is the planner's menu of
 callable skills.
 
@@ -77,7 +83,7 @@ require changing the schema, just adding a file-watcher.
 service. A file-scan at boot, loaded into memory. Simple enough to reason
 about, robust enough to ship.
 
-The skill-directory priority tiers (see `docs/goddard/SKILL-DIRECTORY.md`)
+The skill-directory priority tiers (see [`docs/goddard/SKILL-DIRECTORY.md`](https://github.com/jt630/jt630.github.io/blob/main/docs/goddard/SKILL-DIRECTORY.md))
 give the planner an ordering hint — embedded skills first, stored tools
 last — but the registry itself doesn't enforce tiers. That's the planner's
 job.

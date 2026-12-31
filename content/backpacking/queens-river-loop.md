@@ -2,6 +2,7 @@
 title: "Queens River Loop"
 date: 2026-08-18
 description: "Trip plan for the Queens River / Little Queens lake loop out of Atlanta, Idaho"
+tags: ["backpacking", "idaho", "trip-planning"]
 draft: false
 ---
 
@@ -81,7 +82,7 @@ Budget 3–4 hours from Boise, not the 2 the distance implies. FSR 268 is narrow
 ## Logistics
 
 - **Permit** — free, self-issued at the registration box at the trailhead or wilderness boundary. No quota, no reservation, no fee.
-- **Fire restrictions** — Boise NF was at **Stage 1** as of writing, which means no campfires at the lake camps. Stove only.
+- **Fire restrictions** — Boise NF was at **Stage 1** in August 2026 (check the current stage before you go), which means no campfires at the lake camps. Stove only.
 - **Water** — abundant at every lake and above the burn. Dry stretches are the lower Little Queens (Day 1) and lower Queens (Day 5).
 - **Bears** — black bear only, no grizzlies. Hang or canister.
 - **Navigation** — download offline maps before leaving pavement. No cell service in Atlanta, let alone the wilderness. The two spots the tread genuinely disappears: marshy ground below High Pass, and the deadfall on the Queens River side.
@@ -92,6 +93,7 @@ Budget 3–4 hours from Boise, not the 2 the distance implies. FSR 268 is narrow
 - [ ] Call Idaho City Ranger District — **(208) 392-6681** — for FSR 268 / FSR 206 conditions, current fire restriction stage, new closures
 - [ ] Confirm the Wapiti Fire closure doesn't reach this loop (it's affected the Grandjean side, far north end — shouldn't touch us, but confirm)
 - [ ] Lock dates and group size
+- [ ] Pack from the [Backpacking Trips checklist](/backpacking/backpacking-trips/#packing-checklist)
 - [ ] Verify Day 2 / Day 3 mileages against a real topo — those two are estimated from surrounding segments and mapped lake positions, unlike Days 1/4/5 which come from a logged trip report
 - [ ] Fishing licenses — no idea what's in these lakes yet, worth asking the ranger district
 

@@ -1,0 +1,51 @@
+{{- /* The wikilink index, built once per build (call with partialCached and
+       site as the context). Every published page and section can be linked
+       as [[Title]], [[a name from its wikinames front matter]],
+       [[section/slug]] or [[slug]]. When two pages share a name, a title
+       beats a slug, and the later page wins; keep titles distinct.
+       Returns a dict:
+         pages  — the linkable pages
+         keys   — normalized name → RelPermalink
+         byurl  — RelPermalink → page
+         groups — RelPermalink → collection name (Make, Play, Lab…) */ -}}
+{{- $s := newScratch -}}
+{{- $pages := slice -}}
+{{- range site.Pages -}}
+  {{- if and (in (slice "page" "section") .Kind) .RelPermalink (ne .RelPermalink "/") (not .Params.noindex) -}}
+    {{- $pages = $pages | append . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Collections from the main menu, as the search index does. */ -}}
+{{- $menuGroups := dict -}}
+{{- range site.Menus.main -}}
+  {{- $g := .Name -}}
+  {{- range .Children -}}{{- $menuGroups = merge $menuGroups (dict .URL $g) -}}{{- end -}}
+  {{- with .Params.page -}}{{- $menuGroups = merge $menuGroups (dict . $g) -}}{{- end -}}
+{{- end -}}
+
+{{- /* Slugs first, so titles and wikinames override them. */ -}}
+{{- range $pages -}}
+  {{- $u := .RelPermalink -}}
+  {{- $path := strings.Trim $u "/" -}}
+  {{- $s.SetInMap "keys" (lower $path) $u -}}
+  {{- $parts := split $path "/" -}}
+  {{- $s.SetInMap "keys" (lower (index $parts (sub (len $parts) 1))) $u -}}
+{{- end -}}
+{{- range $pages -}}
+  {{- $u := .RelPermalink -}}
+  {{- $s.SetInMap "byurl" $u . -}}
+  {{- $names := slice .Title -}}
+  {{- with .Params.wikinames -}}{{- $names = $names | append . -}}{{- end -}}
+  {{- range $names -}}
+    {{- $k := partial "wiki/norm.html" . -}}
+    {{- if $k -}}{{- $s.SetInMap "keys" $k $u -}}{{- end -}}
+  {{- end -}}
+  {{- $sec := printf "/%s/" .Section -}}
+  {{- $s.SetInMap "groups" $u (index $menuGroups $u | default (index $menuGroups $sec) | default "Other") -}}
+{{- end -}}
+{{- return (dict
+    "pages" $pages
+    "keys" ($s.Get "keys")
+    "byurl" ($s.Get "byurl")
+    "groups" ($s.Get "groups")) -}}

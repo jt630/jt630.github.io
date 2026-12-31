@@ -2,12 +2,16 @@
 title: "Car Camping Checklist"
 date: 2026-08-31
 description: "Durable pack list for car camping trips — two pre-loaded boxes that stay ready to go, plus what to add each trip."
+tags: ["camping", "checklist"]
 draft: false
 ---
 
 Two boxes stay packed and ready — the **Bedroom Box** and the **Kitchen Box**.
 Everything under **To Pack Each Trip** gets added fresh every time. Check the
 boxes against this list when you get home so they're whole for the next trip.
+
+A full trip plan that uses these boxes, with the reasoning for each glamping extra:
+[Car Camping — Aug 28–30, 2026](/backpacking/car-camping-aug-28-2026/).
 
 ## Bedroom Box
 
