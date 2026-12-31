@@ -114,11 +114,6 @@ Other decisions in that pass:
 
 ## December 2026 cleanup
 
-- **AI Consulting** (`/consulting/`) is the Work collection's gadget.
-  All its copy is front matter in `content/consulting/_index.md`; the
-  layout is `layouts/consulting/list.html`. The homepage shows it as one
-  banner above the groups (counted as its card by `site_audit.py`).
-  Showcase paths fail the build if a page is renamed, like hub members.
 - **Retro gag layer** (IE6 bar, marquee, sparkle cursor, click beep, fake
   visitor counter, 88x31 badges, blinking NEW!, outset card borders) is
   behind `params.retro` in `hugo.toml`, off by default. Flip it to `true`
@@ -131,16 +126,11 @@ Other decisions in that pass:
 
 ## December 2026: collections (Work, Make, Play, Operations, Lab)
 
-**Work is held back.** J wants the consulting page live after Christmas
-2026, so `content/work/_index.md` and `content/consulting/_index.md` are
-`draft: true`, and Work's group and item are declared in their front
-matter rather than hugo.toml. A draft page's menu entries vanish with
-it, and the homepage banner checks the page is published, so the site
-builds with no Work menu, banner or links. To launch, delete both draft
-lines; verified with `hugo -D`, which renders the full Work collection
-with no broken links. `site_audit.py` reads front-matter menus too.
+**Work is archived.** The consulting page and the Work collection were
+taken off the site in December 2026 and kept privately, so there is no
+Work menu, banner or page.
 
-The menu mirrors J's channels: four collections plus Lab as a temporary
+The menu mirrors J's channels: three collections plus Lab as a temporary
 sandbox. This supersedes the six groups in "Grouping rationale" above.
 Each collection has a landing page at `/<identifier>/`
 (`content/<id>/_index.md` with `type: collection`, rendered by
@@ -157,7 +147,6 @@ page also lists the latest posts from every section on its shelves.
 
 | Collection | Gadgets | Journal |
 |---|---|---|
-| Work (held back until after Christmas) | AI Consulting | — |
 | Make | Machines & Inventions (`/gadgets/`), Project Truck, The Forester, Grandpa's Shop, Auction Watch, Home Theater, Sewing (`/sewing/`: the Pfaff 1467 and the quilts) | Farming, Cooking, Drinks |
 | Play | Fishing Report, Coasters, Dinger Palooza, Beer Sheet | Backpacking, Blog, Music, Books, Videos |
 | Operations | Markets, News, Calendar, API Map, Data Hub | Hubs |
