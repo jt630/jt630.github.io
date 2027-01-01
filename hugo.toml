@@ -201,6 +201,16 @@ title = "Almond Farm"
       tone = "gold"
       shelf = "gadgets"
   [[menu.main]]
+    name = "Coins"
+    url = "/coins/"
+    parent = "play"
+    weight = 5
+    [menu.main.params]
+      icon = "&#129689;"
+      blurb = "The collection, catalogued"
+      tone = "gold"
+      shelf = "gadgets"
+  [[menu.main]]
     name = "Backpacking"
     url = "/backpacking/"
     parent = "play"

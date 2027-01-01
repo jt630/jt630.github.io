@@ -1,0 +1,17 @@
+# The coin catalog, shown on /coins/. One list per denomination.
+# Copy the example, delete the leading "# ", and fill in what you can read.
+# Only year is required; leave anything you're unsure of as "".
+#
+# dollars:
+#   - year: 1921
+#     mint: "D"          # letter on the coin: P, D, S, O, CC, W, or "none"
+#     series: "Morgan"   # design name
+#     qty: 1
+#     grade: "circulated" # your rough call; see /coins/
+#     notes: "scratch on cheek, dark toning"
+
+dollars: []
+
+half_dollars: []
+
+quarters: []
