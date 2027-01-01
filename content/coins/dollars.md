@@ -4,6 +4,10 @@ description: "Dollar coins in the collection."
 date: 2027-01-01T00:00:03Z
 ---
 
+Most are in hard capsules. The exceptions are the Susan B. Anthonys, the
+Sacagaweas, four Eisenhowers (D-003 to D-006) and the Peace dollar in a
+necklace holder (D-001).
+
 ## Catalog
 
 {{< coin-table "dollars" >}}
