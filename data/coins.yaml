@@ -19,7 +19,7 @@ dollars:
   - {id: "D-005", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
   - {id: "D-006", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: 'Heavy green and black tarnish'}
   - {id: "D-007", year: 1979, mint: "D", series: "Susan B. Anthony", qty: 20, silver: "none", notes: ""}
-  - {id: "D-008", year: 2000, mint: "P", series: "Sacagawea", qty: 12, silver: "none", notes: ""}
+  - {id: "D-008", year: 2000, mint: "P", series: "Sacagawea", qty: 12, grade: "good, some uncirculated", silver: "none", notes: "Checked for Wounded Eagle and Cheerios: look normal"}
 
 half_dollars: []
 
