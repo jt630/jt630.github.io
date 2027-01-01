@@ -14,7 +14,7 @@
 dollars:
   - {id: "D-001", year: 1926, mint: "none", series: "Peace", silver: "90%", notes: 'In a necklace holder'}
   - {id: "D-002", year: 1881, mint: "O", series: "Morgan", silver: "90%", notes: 'Square hard plastic holder'}
-  - {id: "D-003", year: 1976, mint: "?", series: "Eisenhower (Bicentennial)", silver: "check", notes: 'Marked "michael". Mint mark hidden from view, still to check'}
+  - {id: "D-003", year: 1976, mint: "?", series: "Eisenhower (Bicentennial)", silver: "none", notes: 'Copper visible on the edge. Tape reading "michael" from my late grandmother stays on, so the mint mark is hidden\'}
   - {id: "D-004", year: 1974, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
   - {id: "D-005", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
   - {id: "D-006", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: 'Heavy green and black tarnish'}
@@ -33,14 +33,14 @@ dollars:
   - {id: "D-019", year: 1889, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
   - {id: "D-020", year: 1891, mint: "S", series: "Morgan", grade: "", silver: "90%", notes: ""}
   - {id: "D-021", year: 1977, mint: "", series: "Eisenhower", grade: "uncirculated", silver: "none", notes: ""}
-  - {id: "D-022", year: 1922, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-022", year: 1922, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-023", year: 1934, mint: "D", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-024", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: "S is small and low; what looks like 21 is imprinted. Look again under magnification"}
   - {id: "D-025", year: 1922, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
-  - {id: "D-026", year: 1922, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
-  - {id: "D-027", year: 1925, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-026", year: 1922, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-027", year: 1925, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-028", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
-  - {id: "D-029", year: 1926, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-029", year: 1926, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-030", year: 1926, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-031", year: 1901, mint: "O", series: "Morgan", grade: "", silver: "90%", notes: "Favourite, sometimes carried"}
 
