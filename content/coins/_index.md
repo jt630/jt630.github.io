@@ -38,6 +38,7 @@ Cleaning usually lowers what a coin is worth to collectors.
 | Mint mark | A small letter: P, D, S, O or CC. Often none. Position varies by design | Same year, different mint can mean a very different price |
 | Series | The design (the pages below list them) | Identifies the type |
 | Condition | See the rough grades below | The other big driver of value |
+| Quantity | 1, unless identical common coins are stored together | Saves a holder and a row per duplicate |
 | Silver | Filled in from the year and series | Sets a floor on what it's worth |
 | Notes | Scratches, cleaning, toning, doubled lettering, odd colour or edge | Flags coins to look at again |
 
