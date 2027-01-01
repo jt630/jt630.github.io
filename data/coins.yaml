@@ -32,7 +32,7 @@ dollars:
   - {id: "D-018", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
   - {id: "D-019", year: 1889, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
   - {id: "D-020", year: 1891, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
-  - {id: "D-021", year: 1977, mint: "", series: "Eisenhower", grade: "", silver: "none", notes: "Read as 1997; Eisenhowers end in 1978, so check the date"}
+  - {id: "D-021", year: 1977, mint: "", series: "Eisenhower", grade: "uncirculated", silver: "none", notes: ""}
   - {id: "D-022", year: 1922, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-023", year: 1934, mint: "D", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-024", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: "S is small and low; what looks like 21 is imprinted. Look again under magnification"}
