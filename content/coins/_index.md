@@ -33,11 +33,12 @@ Cleaning usually lowers what a coin is worth to collectors.
 
 | Field | Where to look | Why it matters |
 |-------|---------------|----------------|
+| ID | You assign it: D-001, H-001, Q-001 | Ties the row to the holder |
 | Year | Usually the front | Required |
 | Mint mark | A small letter: P, D, S, O or CC. Often none. Position varies by design | Same year, different mint can mean a very different price |
 | Series | The design (the pages below list them) | Identifies the type |
 | Condition | See the rough grades below | The other big driver of value |
-| Quantity | Count duplicates | One row per year, mint and condition |
+| Quantity | Normally 1, one coin per holder | Use more only for a group stored together |
 | Notes | Scratches, cleaning, toning, doubled lettering, odd colour or edge | Flags coins to look at again |
 
 **Rough grades**, which are plenty for a first pass:

@@ -3,10 +3,11 @@
 {{ if $coins }}
 <div class="coin-table-wrap" style="overflow-x:auto">
 <table>
-  <thead><tr><th>Year</th><th>Mint</th><th>Series</th><th>Qty</th><th>Grade</th><th>Notes</th></tr></thead>
+  <thead><tr><th>ID</th><th>Year</th><th>Mint</th><th>Series</th><th>Qty</th><th>Grade</th><th>Notes</th></tr></thead>
   <tbody>
     {{ range sort $coins "year" }}
     <tr>
+      <td>{{ .id }}</td>
       <td>{{ .year }}</td>
       <td>{{ .mint }}</td>
       <td>{{ .series }}</td>
