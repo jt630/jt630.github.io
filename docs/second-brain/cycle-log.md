@@ -87,3 +87,28 @@ Entry template:
   should ask about them rather than pile more on top.
 - The Dec 29 cycle (likely the source of #204 and #205) ran before this
   log reached `main`, so it has no entry of its own here.
+
+## 2027-01-01: cycle 2 (Thursday night run)
+
+- Usage at start: not readable from the routine this run.
+- Repo access: read only. The session could clone and read the public
+  repo but could not push branches or open PRs (the git proxy has no
+  credential for this repo). Second run in a row with this problem. The
+  work below was committed on local branches and handed over as patches.
+- Lean: depth, because the last cycle asked for it and a wikilink audit
+  found 70 unwritten targets, five of them linked from three or four notes
+  each. Writing those five closes the densest gaps first.
+- Changes prepared (one branch each): growth notes price-book,
+  lead-source-attribution, job-ticket-design, design-structure-matrix,
+  attribute-charts-for-small-counts; trim: move those five out of
+  "Not written yet" lines in 13 notes.
+- What J did with the last cycle's PRs: merged #215 (Patent Lab) on Dec 30;
+  #187, #203, #204, #205 and #214 still open. Nothing closed unmerged.
+- What that suggests: usable pages and notes get merged; PRs about how the
+  site presents J (consulting, About, hiding sections) wait for a word.
+  This cycle added no presentation PRs.
+- Try next cycle: confirm push access before doing work; next depth
+  targets by link count are seasonal-baselines, independent-measurement-
+  channels, port-hamiltonian-systems, server-vacations, after-hours-triage;
+  add a small script (scripts/wiki_audit.py) so any cycle can list ghosts
+  and orphans without Hugo.
