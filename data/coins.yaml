@@ -1,0 +1,49 @@
+# The coin catalog, shown on /coins/. One list per denomination.
+# Copy the example, delete the leading "# ", and fill in what you can read.
+# Only year is required; leave anything you're unsure of as "".
+#
+# dollars:
+#   - id: "D-001"      # same code you write on the holder (D, H or Q)
+#     year: 1921
+#     mint: "D"          # letter on the coin: P, D, S, O, CC, W, or "none"
+#     series: "Morgan"   # design name
+#     grade: "circulated" # your rough call; see /coins/
+#     silver: "90%"      # 90%, 40% or none
+#     notes: "scratch on cheek, dark toning"
+
+dollars:
+  - {id: "D-001", year: 1926, mint: "none", series: "Peace", silver: "90%", notes: 'In a necklace holder'}
+  - {id: "D-002", year: 1881, mint: "O", series: "Morgan", silver: "90%", notes: 'Square hard plastic holder'}
+  - {id: "D-003", year: 1976, mint: "?", series: "Eisenhower (Bicentennial)", silver: "none", notes: 'Copper visible on the edge. Tape reading "michael" from my late grandmother stays on, so the mint mark is hidden'}
+  - {id: "D-004", year: 1974, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
+  - {id: "D-005", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
+  - {id: "D-006", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: 'Heavy green and black tarnish'}
+  - {id: "D-007", year: 1979, mint: "D", series: "Susan B. Anthony", qty: 20, silver: "none", notes: ""}
+  - {id: "D-008", year: 2000, mint: "P", series: "Sacagawea", qty: 12, grade: "good, some uncirculated", silver: "none", notes: "Checked for Wounded Eagle and Cheerios: look normal"}
+  - {id: "D-009", year: 1921, mint: "S", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-010", year: 1885, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-011", year: 1878, mint: "S", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-012", year: 1921, mint: "D", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-013", year: 1921, mint: "D", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-014", year: 1921, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-015", year: 1921, mint: "none", series: "Morgan", grade: "worn", silver: "90%", notes: ""}
+  - {id: "D-016", year: 1921, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-017", year: 1921, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-018", year: 1921, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-019", year: 1889, mint: "none", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-020", year: 1891, mint: "S", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-021", year: 1977, mint: "", series: "Eisenhower", grade: "uncirculated", silver: "none", notes: ""}
+  - {id: "D-022", year: 1922, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-023", year: 1934, mint: "D", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-024", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: "S is small and low; what looks like 21 is imprinted. Look again under magnification"}
+  - {id: "D-025", year: 1922, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-026", year: 1922, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-027", year: 1925, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-028", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-029", year: 1926, mint: "none", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-030", year: 1926, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-031", year: 1901, mint: "O", series: "Morgan", grade: "", silver: "90%", notes: "Favourite, sometimes carried"}
+
+half_dollars: []
+
+quarters: []

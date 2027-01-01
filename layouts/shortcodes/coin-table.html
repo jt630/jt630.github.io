@@ -1,0 +1,23 @@
+{{/* {{< coin-table "dollars" >}} renders that list from data/coins.yaml, oldest first. */}}
+{{ $coins := index site.Data.coins (.Get 0) }}
+<div class="coin-table-wrap" style="overflow-x:auto">
+<table>
+  <thead><tr><th>ID</th><th>Year</th><th>Mint</th><th>Series</th><th>Qty</th><th>Grade</th><th>Silver</th><th>Notes</th></tr></thead>
+  <tbody>
+    {{ range sort $coins "year" }}
+    <tr>
+      <td>{{ .id }}</td>
+      <td>{{ .year }}</td>
+      <td>{{ .mint }}</td>
+      <td>{{ .series }}</td>
+      <td>{{ .qty | default 1 }}</td>
+      <td>{{ .grade }}</td>
+      <td>{{ .silver }}</td>
+      <td>{{ .notes }}</td>
+    </tr>
+    {{ else }}
+    <tr><td colspan="8"><em>Nothing catalogued yet.</em></td></tr>
+    {{ end }}
+  </tbody>
+</table>
+</div>
