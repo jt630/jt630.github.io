@@ -14,7 +14,7 @@
 dollars:
   - {id: "D-001", year: 1926, mint: "none", series: "Peace", silver: "90%", notes: 'In a necklace holder'}
   - {id: "D-002", year: 1881, mint: "O", series: "Morgan", silver: "90%", notes: 'Square hard plastic holder'}
-  - {id: "D-003", year: 1976, mint: "?", series: "Eisenhower (Bicentennial)", silver: "none", notes: 'Copper visible on the edge. Tape reading "michael" from my late grandmother stays on, so the mint mark is hidden\'}
+  - {id: "D-003", year: 1976, mint: "?", series: "Eisenhower (Bicentennial)", silver: "none", notes: 'Copper visible on the edge. Tape reading "michael" from my late grandmother stays on, so the mint mark is hidden'}
   - {id: "D-004", year: 1974, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
   - {id: "D-005", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: ''}
   - {id: "D-006", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: 'Heavy green and black tarnish'}
