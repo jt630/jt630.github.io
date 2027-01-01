@@ -7,8 +7,8 @@
 #     year: 1921
 #     mint: "D"          # letter on the coin: P, D, S, O, CC, W, or "none"
 #     series: "Morgan"   # design name
-#     qty: 1
 #     grade: "circulated" # your rough call; see /coins/
+#     silver: "90%"      # 90%, 40% or none
 #     notes: "scratch on cheek, dark toning"
 
 dollars: []
