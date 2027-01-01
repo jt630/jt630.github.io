@@ -37,6 +37,11 @@ dollars:
   - {id: "D-023", year: 1934, mint: "D", series: "Peace", grade: "", silver: "90%", notes: ""}
   - {id: "D-024", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: "S is small and low; what looks like 21 is imprinted. Look again under magnification"}
   - {id: "D-025", year: 1922, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-026", year: 1922, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-027", year: 1925, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-028", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-029", year: 1926, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-030", year: 1926, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
 
 half_dollars: []
 
