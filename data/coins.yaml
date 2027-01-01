@@ -20,6 +20,23 @@ dollars:
   - {id: "D-006", year: 1972, mint: "D", series: "Eisenhower", silver: "none", notes: 'Heavy green and black tarnish'}
   - {id: "D-007", year: 1979, mint: "D", series: "Susan B. Anthony", qty: 20, silver: "none", notes: ""}
   - {id: "D-008", year: 2000, mint: "P", series: "Sacagawea", qty: 12, grade: "good, some uncirculated", silver: "none", notes: "Checked for Wounded Eagle and Cheerios: look normal"}
+  - {id: "D-009", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-010", year: 1885, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-011", year: 1878, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-012", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-013", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-014", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-015", year: 1921, mint: "", series: "Morgan", grade: "worn", silver: "90%", notes: ""}
+  - {id: "D-016", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-017", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-018", year: 1921, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-019", year: 1889, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-020", year: 1891, mint: "", series: "Morgan", grade: "", silver: "90%", notes: ""}
+  - {id: "D-021", year: 1977, mint: "", series: "Eisenhower", grade: "", silver: "none", notes: "Read as 1997; Eisenhowers end in 1978, so check the date"}
+  - {id: "D-022", year: 1922, mint: "", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-023", year: 1934, mint: "D", series: "Peace", grade: "", silver: "90%", notes: ""}
+  - {id: "D-024", year: 1923, mint: "S", series: "Peace", grade: "", silver: "90%", notes: "S is small and low; what looks like 21 is imprinted. Look again under magnification"}
+  - {id: "D-025", year: 1922, mint: "S", series: "Peace", grade: "", silver: "90%", notes: ""}
 
 half_dollars: []
 
